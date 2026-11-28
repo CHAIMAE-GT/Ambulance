@@ -288,6 +288,15 @@ export function ServiceBody({ service }: { service: Service }) {
                   ))}
                 </ul>
               ) : null}
+              {section.steps ? (
+                <ol className="mt-4 list-decimal space-y-2 pl-5">
+                  {section.steps.map((step) => (
+                    <li key={step} className="text-ink">
+                      {step}
+                    </li>
+                  ))}
+                </ol>
+              ) : null}
             </section>
           ))}
         </div>

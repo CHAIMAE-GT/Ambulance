@@ -23,6 +23,8 @@ export const sitemapPaths = [
   "/contact",
   "/mentions-legales",
   "/politique-confidentialite",
+  "/blog",
+  "/blog/ambulance-privee-ou-samu",
 ];
 
 export function normalizeSiteUrl(value) {

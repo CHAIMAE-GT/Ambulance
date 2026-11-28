@@ -54,6 +54,16 @@ function Page() {
               Contacter l'entreprise
             </Link>
           </li>
+          {service.slug === "urgences-secours" ? (
+            <li>
+              <Link
+                to="/blog/ambulance-privee-ou-samu"
+                className="font-semibold underline decoration-red underline-offset-4"
+              >
+                Article : ambulance privée ou SAMU ?
+              </Link>
+            </li>
+          ) : null}
         </ul>
       </section>
     </main>

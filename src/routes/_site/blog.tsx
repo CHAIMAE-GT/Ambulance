@@ -1,6 +1,5 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { bounce } from "@/lib/redirects";
+import { createFileRoute, Outlet } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/_site/blog")({
-  beforeLoad: () => bounce("/faq"),
+  component: () => <Outlet />,
 });

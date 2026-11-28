@@ -74,7 +74,7 @@ export type Service = {
   image: string;
   imageAlt: string;
   intro: string[];
-  sections: { heading: string; paragraphs: string[]; points?: string[] }[];
+  sections: { heading: string; paragraphs: string[]; points?: string[]; steps?: string[] }[];
   secondary?: { src: string; alt: string; caption: string };
   faqs: Faq[];
 };
@@ -126,6 +126,41 @@ export const services: Service[] = [
         heading: "Ce que cette page n’est pas",
         paragraphs: [
           "Elle ne remplace pas les secours publics. En cas d’urgence vitale au Maroc, il faut appeler le 15 (Protection civile) ou le 141 (SAMU). Si le 141 ne répond pas, rappelez le 15. Le transport sanitaire de TAMUDA INJAD est une prestation privée, distincte de ces numéros.",
+        ],
+      },
+      {
+        heading: "Allongée ou assise : la question qui cadre le trajet",
+        paragraphs: [
+          "Parmi les informations utiles à l’appel, une compte plus que les autres : la personne sera-t-elle allongée ou assise pendant le trajet. La réponse oriente le véhicule et l’aménagement nécessaires, et elle évite les mauvaises surprises le jour du déplacement. Ce n’est pas une question médicale, c’est une question d’organisation : elle aide l’entreprise à dire quel véhicule correspond à la demande.",
+          "Si vous ne savez pas, dites-le simplement. L’échange permet de trancher avec vous : une personne qui tient assise tout du long et une personne qui doit rester allongée n’appellent pas le même véhicule. Ce détail, fixé à l’avance, rend le trajet plus simple pour tout le monde.",
+        ],
+      },
+      {
+        heading: "Comment le prix est-il fixé ?",
+        paragraphs: [
+          "TAMUDA INJAD ne publie pas de barème, et cette page n’en invente pas. Un prix se construit à partir d’éléments concrets, puis il est confirmé par téléphone avant le départ : c’est à ce moment-là qu’un montant est évoqué, pour le trajet décrit, jamais à l’avance sur une page web.",
+          "Les facteurs qui entrent dans cette évaluation sont simples : la distance entre le départ et l’arrivée, le type de trajet — aller simple, aller-retour, attente sur place —, le moment de la journée, le véhicule et le matériel nécessaires, et la durée totale de la mission, attentes comprises. Un trajet de nuit ou une longue attente à l’hôpital ne se discutent pas comme un trajet simple en journée.",
+          "Pour obtenir un chiffrage, décrivez la demande par téléphone ou par e-mail. La réponse porte sur votre trajet à vous, avec ses conditions et ses modalités. Tant que la confirmation n’est pas donnée, rien n’est engagé, et aucun montant n’a été promis.",
+        ],
+        points: [
+          "Distance entre le départ et la destination.",
+          "Type de trajet : aller simple, aller-retour, attente sur place.",
+          "Moment de la journée : jour, nuit, week-end, jour férié.",
+          "Véhicule et matériel nécessaires au transport.",
+          "Durée totale de la mission, attentes comprises.",
+        ],
+      },
+      {
+        heading: "Comment faire votre demande",
+        paragraphs: [
+          "La demande suit toujours le même chemin chez TAMUDA INJAD : un premier contact, une description claire, puis une confirmation explicite avant tout départ. Voici les étapes, dans l’ordre.",
+        ],
+        steps: [
+          "Appelez l’un des trois numéros — +212 667 082 907, +212 539 962 323 ou +212 539 965 656 — ou écrivez à tamuda.injad@gmail.com.",
+          "Décrivez le trajet : adresse de départ, destination, date et créneau souhaités.",
+          "Précisez l’accès et le contexte : étage, ascenseur, code, point de rendez-vous, personne joignable sur place.",
+          "Attendez la confirmation : l’entreprise dit si le transport peut être organisé et dans quelles conditions.",
+          "Le jour du trajet, restez joignable et signalez tout changement par téléphone.",
         ],
       },
     ],
@@ -192,6 +227,41 @@ export const services: Service[] = [
         heading: "La nuit n’est pas une urgence vitale",
         paragraphs: [
           "Un appel tardif peut concerner un retour à domicile, un transfert prévu à une heure inhabituelle ou une demande qui ne peut pas attendre le matin. Cela reste distinct d’une détresse immédiate. Douleur thoracique, perte de connaissance, accident, incendie : ce sont les numéros publics qu’il faut composer en premier.",
+        ],
+      },
+      {
+        heading: "La nuit, le week-end, les jours fériés",
+        paragraphs: [
+          "L’intervention annoncée 24h/24 couvre aussi les heures où l’on hésite à déranger : la nuit, le dimanche, les jours fériés. Les trois numéros publiés sur cette page sont ceux de l’entreprise à toute heure ; il n’existe pas de numéro de nuit séparé.",
+          "Ce qui ne change pas la nuit : la règle de la confirmation. Un appel nocturne décrit un trajet, l’entreprise dit ce qu’elle peut organiser, et le transport n’est engagé qu’après cet échange. Ce qui reste prioritaire à toute heure : un danger immédiat se signale d’abord au 15 ou au 141, avant tout appel à une entreprise privée.",
+        ],
+      },
+      {
+        heading: "Comment le prix est-il fixé ?",
+        paragraphs: [
+          "TAMUDA INJAD ne publie pas de barème, et cette page n’en invente pas. Un prix se construit à partir d’éléments concrets, puis il est confirmé par téléphone avant le départ : c’est à ce moment-là qu’un montant est évoqué, pour le trajet décrit, jamais à l’avance sur une page web.",
+          "Les facteurs qui entrent dans cette évaluation sont simples : la distance entre le départ et l’arrivée, le type de trajet — aller simple, aller-retour, attente sur place —, le moment de la journée, le véhicule et le matériel nécessaires, et la durée totale de la mission, attentes comprises. Un trajet de nuit ou une longue attente à l’hôpital ne se discutent pas comme un trajet simple en journée.",
+          "Pour obtenir un chiffrage, décrivez la demande par téléphone ou par e-mail. La réponse porte sur votre trajet à vous, avec ses conditions et ses modalités. Tant que la confirmation n’est pas donnée, rien n’est engagé, et aucun montant n’a été promis.",
+        ],
+        points: [
+          "Distance entre le départ et la destination.",
+          "Type de trajet : aller simple, aller-retour, attente sur place.",
+          "Moment de la journée : jour, nuit, week-end, jour férié.",
+          "Véhicule et matériel nécessaires au transport.",
+          "Durée totale de la mission, attentes comprises.",
+        ],
+      },
+      {
+        heading: "Comment faire votre demande",
+        paragraphs: [
+          "La demande suit toujours le même chemin chez TAMUDA INJAD : un premier contact, une description claire, puis une confirmation explicite avant tout départ. Voici les étapes, dans l’ordre.",
+        ],
+        steps: [
+          "Appelez l’un des trois numéros — +212 667 082 907, +212 539 962 323 ou +212 539 965 656 — ou écrivez à tamuda.injad@gmail.com.",
+          "Décrivez le trajet : adresse de départ, destination, date et créneau souhaités.",
+          "Précisez l’accès et le contexte : étage, ascenseur, code, point de rendez-vous, personne joignable sur place.",
+          "Attendez la confirmation : l’entreprise dit si le transport peut être organisé et dans quelles conditions.",
+          "Le jour du trajet, restez joignable et signalez tout changement par téléphone.",
         ],
       },
     ],
@@ -261,6 +331,41 @@ export const services: Service[] = [
           "Aucun équipement n’est listé comme présent à bord, aucune qualification n’est affichée, aucun geste de soin n’est expliqué. Publier ces éléments sans source serait inexact. La page reste donc sur ce qui est vérifié : le nom de la prestation, les coordonnées, et le principe d’une confirmation avant le départ.",
         ],
       },
+      {
+        heading: "Demander l’accompagnement dès le premier appel",
+        paragraphs: [
+          "L’accompagnement se demande en même temps que le trajet, pas après. Dès le premier échange, dites que vous souhaitez une présence pendant le transport : cela permet à TAMUDA INJAD d’étudier la demande complète, plutôt que de recomposer le trajet en deux fois.",
+          "La famille a aussi un rôle à cette étape : poser les questions pratiques qui préoccupent — qui sera présent, comment la personne est installée, ce qu’il faut prévoir à l’arrivée. Le site n’y répond pas, parce qu’il ne décrit pas de protocole de soins ; l’entreprise, elle, répond au cas par cas, dans les limites de ce qu’elle organise.",
+        ],
+      },
+      {
+        heading: "Comment le prix est-il fixé ?",
+        paragraphs: [
+          "TAMUDA INJAD ne publie pas de barème, et cette page n’en invente pas. Un prix se construit à partir d’éléments concrets, puis il est confirmé par téléphone avant le départ : c’est à ce moment-là qu’un montant est évoqué, pour le trajet décrit, jamais à l’avance sur une page web.",
+          "Les facteurs qui entrent dans cette évaluation sont simples : la distance entre le départ et l’arrivée, le type de trajet — aller simple, aller-retour, attente sur place —, le moment de la journée, le véhicule et le matériel nécessaires, et la durée totale de la mission, attentes comprises. Un trajet de nuit ou une longue attente à l’hôpital ne se discutent pas comme un trajet simple en journée.",
+          "Pour obtenir un chiffrage, décrivez la demande par téléphone ou par e-mail. La réponse porte sur votre trajet à vous, avec ses conditions et ses modalités. Tant que la confirmation n’est pas donnée, rien n’est engagé, et aucun montant n’a été promis.",
+        ],
+        points: [
+          "Distance entre le départ et la destination.",
+          "Type de trajet : aller simple, aller-retour, attente sur place.",
+          "Moment de la journée : jour, nuit, week-end, jour férié.",
+          "Véhicule et matériel nécessaires au transport.",
+          "Durée totale de la mission, attentes comprises.",
+        ],
+      },
+      {
+        heading: "Comment faire votre demande",
+        paragraphs: [
+          "La demande suit toujours le même chemin chez TAMUDA INJAD : un premier contact, une description claire, puis une confirmation explicite avant tout départ. Voici les étapes, dans l’ordre.",
+        ],
+        steps: [
+          "Appelez l’un des trois numéros — +212 667 082 907, +212 539 962 323 ou +212 539 965 656 — ou écrivez à tamuda.injad@gmail.com.",
+          "Décrivez le trajet : adresse de départ, destination, date et créneau souhaités.",
+          "Précisez l’accès et le contexte : étage, ascenseur, code, point de rendez-vous, personne joignable sur place.",
+          "Attendez la confirmation : l’entreprise dit si le transport peut être organisé et dans quelles conditions.",
+          "Le jour du trajet, restez joignable et signalez tout changement par téléphone.",
+        ],
+      },
     ],
     secondary: {
       src: "/photos/interieur.jpg",
@@ -324,6 +429,47 @@ export const services: Service[] = [
         heading: "Ce qui reste du ressort des soignants",
         paragraphs: [
           "La décision de sortir, le mode de transport indiqué par l’équipe soignante et les documents qu’elle remet ne sont pas décidés par ce site. TAMUDA INJAD transporte selon la demande qui lui est confirmée. Pour une aggravation brutale avant le départ, les secours publics (15 ou 141) priment sur un transfert déjà envisagé.",
+        ],
+      },
+      {
+        heading: "Les informations qui accélèrent l’organisation",
+        paragraphs: [
+          "Un transfert se prépare à deux bouts : celui qui libère la personne et celui qui la reçoit. Plus les éléments ci-dessous sont clairs dès le premier appel, plus l’organisation de TAMUDA INJAD est rapide, et moins il y a d’allers-retours téléphoniques.",
+        ],
+        points: [
+          "Le nom de l’établissement de départ et, si possible, du service.",
+          "L’heure de sortie annoncée par l’établissement, même approximative.",
+          "La destination complète, avec l’accès : étage, ascenseur, code.",
+          "Un téléphone qui répond au départ et un autre à l’arrivée.",
+          "Le souhait d’un accompagnement, si la prestation est envisagée.",
+        ],
+      },
+      {
+        heading: "Comment le prix est-il fixé ?",
+        paragraphs: [
+          "TAMUDA INJAD ne publie pas de barème, et cette page n’en invente pas. Un prix se construit à partir d’éléments concrets, puis il est confirmé par téléphone avant le départ : c’est à ce moment-là qu’un montant est évoqué, pour le trajet décrit, jamais à l’avance sur une page web.",
+          "Les facteurs qui entrent dans cette évaluation sont simples : la distance entre le départ et l’arrivée, le type de trajet — aller simple, aller-retour, attente sur place —, le moment de la journée, le véhicule et le matériel nécessaires, et la durée totale de la mission, attentes comprises. Un trajet de nuit ou une longue attente à l’hôpital ne se discutent pas comme un trajet simple en journée.",
+          "Pour obtenir un chiffrage, décrivez la demande par téléphone ou par e-mail. La réponse porte sur votre trajet à vous, avec ses conditions et ses modalités. Tant que la confirmation n’est pas donnée, rien n’est engagé, et aucun montant n’a été promis.",
+        ],
+        points: [
+          "Distance entre le départ et la destination.",
+          "Type de trajet : aller simple, aller-retour, attente sur place.",
+          "Moment de la journée : jour, nuit, week-end, jour férié.",
+          "Véhicule et matériel nécessaires au transport.",
+          "Durée totale de la mission, attentes comprises.",
+        ],
+      },
+      {
+        heading: "Comment faire votre demande",
+        paragraphs: [
+          "La demande suit toujours le même chemin chez TAMUDA INJAD : un premier contact, une description claire, puis une confirmation explicite avant tout départ. Voici les étapes, dans l’ordre.",
+        ],
+        steps: [
+          "Appelez l’un des trois numéros — +212 667 082 907, +212 539 962 323 ou +212 539 965 656 — ou écrivez à tamuda.injad@gmail.com.",
+          "Décrivez le trajet : adresse de départ, destination, date et créneau souhaités.",
+          "Précisez l’accès et le contexte : étage, ascenseur, code, point de rendez-vous, personne joignable sur place.",
+          "Attendez la confirmation : l’entreprise dit si le transport peut être organisé et dans quelles conditions.",
+          "Le jour du trajet, restez joignable et signalez tout changement par téléphone.",
         ],
       },
     ],
@@ -390,6 +536,46 @@ export const services: Service[] = [
         heading: "Ce que le site ne fera pas",
         paragraphs: [
           "Aucun symptôme n’est interprété ici, aucun médicament n’est conseillé, aucune manœuvre de secourisme n’est enseignée. Pour cela, les régulateurs du 15 et du 141 sont les interlocuteurs. La page se limite à orienter l’appel vers le bon numéro et à expliquer le rôle de l’entreprise.",
+        ],
+      },
+      {
+        heading: "En résumé : qui appeler, quand",
+        paragraphs: [
+          "Le réflexe tient en une phrase : le danger immédiat va aux secours publics, le transport organisé va à l’entreprise privée. Tout le reste — l’hésitation, le doute sur la gravité, une situation qui dégénère pendant l’attente — se règle en appelant le 15 ou le 141 d’abord.",
+          "L’article « Ambulance privée ou SAMU : qui appeler, quand ? » du blog reprend ce choix en détail, avec un tableau comparatif des deux circuits.",
+        ],
+        points: [
+          "Danger immédiat, détresse vitale : 15 ou 141, avant tout autre appel.",
+          "Trajet organisé — rendez-vous, sortie d’hôpital, transfert, retour à domicile : les numéros de TAMUDA INJAD.",
+          "Situation grave dont vous doutez : les secours publics, pas une entreprise privée.",
+        ],
+      },
+      {
+        heading: "Comment le prix est-il fixé ?",
+        paragraphs: [
+          "TAMUDA INJAD ne publie pas de barème, et cette page n’en invente pas. Un prix se construit à partir d’éléments concrets, puis il est confirmé par téléphone avant le départ : c’est à ce moment-là qu’un montant est évoqué, pour le trajet décrit, jamais à l’avance sur une page web.",
+          "Les facteurs qui entrent dans cette évaluation sont simples : la distance entre le départ et l’arrivée, le type de trajet — aller simple, aller-retour, attente sur place —, le moment de la journée, le véhicule et le matériel nécessaires, et la durée totale de la mission, attentes comprises. Un trajet de nuit ou une longue attente à l’hôpital ne se discutent pas comme un trajet simple en journée.",
+          "Pour obtenir un chiffrage, décrivez la demande par téléphone ou par e-mail. La réponse porte sur votre trajet à vous, avec ses conditions et ses modalités. Tant que la confirmation n’est pas donnée, rien n’est engagé, et aucun montant n’a été promis.",
+        ],
+        points: [
+          "Distance entre le départ et la destination.",
+          "Type de trajet : aller simple, aller-retour, attente sur place.",
+          "Moment de la journée : jour, nuit, week-end, jour férié.",
+          "Véhicule et matériel nécessaires au transport.",
+          "Durée totale de la mission, attentes comprises.",
+        ],
+      },
+      {
+        heading: "Comment faire votre demande",
+        paragraphs: [
+          "La demande suit toujours le même chemin chez TAMUDA INJAD : un premier contact, une description claire, puis une confirmation explicite avant tout départ. Voici les étapes, dans l’ordre.",
+        ],
+        steps: [
+          "Appelez l’un des trois numéros — +212 667 082 907, +212 539 962 323 ou +212 539 965 656 — ou écrivez à tamuda.injad@gmail.com.",
+          "Décrivez le trajet : adresse de départ, destination, date et créneau souhaités.",
+          "Précisez l’accès et le contexte : étage, ascenseur, code, point de rendez-vous, personne joignable sur place.",
+          "Attendez la confirmation : l’entreprise dit si le transport peut être organisé et dans quelles conditions.",
+          "Le jour du trajet, restez joignable et signalez tout changement par téléphone.",
         ],
       },
     ],
@@ -663,6 +849,48 @@ export function serviceJsonLd(service: Service) {
         }
       : {}),
     areaServed: { "@type": "City", name: "Tétouan" },
+  };
+}
+
+export const articleFaqs: Faq[] = [
+  {
+    q: "Puis-je appeler une ambulance privée en cas d’urgence vitale ?",
+    a: "En danger immédiat, appelez d’abord le 15 (Protection civile) ou le 141 (SAMU). Les secours publics sont conçus pour ces situations. Une ambulance privée comme TAMUDA INJAD est le bon contact pour un transport qui n’est pas une urgence vitale, ou lorsque les secours publics vous orientent vers un transport privé.",
+    to: "/services/urgences-secours",
+    toLabel: "Voir la page Urgences et secours",
+  },
+  {
+    q: "Le 141 ne répond pas, que faire ?",
+    a: "Le SAMU n’est pas joignable de la même façon dans toutes les régions du Maroc. Si le 141 ne décroche pas, rappelez le 15 : la Protection civile prend les appels d’urgence partout dans le pays.",
+  },
+  {
+    q: "Une ambulance privée peut-elle faire un transfert vers une autre ville ?",
+    a: "Une destination plus lointaine peut être demandée ; elle n’est pas promise à l’avance. L’entreprise confirme appel par appel si le trajet est possible, avec ses conditions. Décrivez le départ, la destination et le moment souhaité.",
+    to: "/zone-intervention",
+    toLabel: "Zone d’intervention",
+  },
+  {
+    q: "Comment obtenir le prix d’un trajet en ambulance privée ?",
+    a: "En décrivant la demande par téléphone ou par e-mail : départ, destination, moment, accès. TAMUDA INJAD ne publie pas de barème sur son site ; les conditions du trajet sont confirmées par téléphone avant le départ.",
+    to: "/contact",
+    toLabel: "Contacter l’entreprise",
+  },
+];
+
+export function articleJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: "Ambulance privée ou SAMU : qui appeler, quand ?",
+    description:
+      "Urgence vitale : 15 ou 141. Transport organisé : une ambulance privée. Le guide pour choisir le bon numéro à Tétouan, avec un tableau comparatif et les erreurs à éviter.",
+    inLanguage: "fr",
+    datePublished: "2026-11-28",
+    dateModified: "2026-11-28",
+    author: { "@id": `${siteUrl}/#business` },
+    publisher: { "@id": `${siteUrl}/#business` },
+    mainEntityOfPage: `${siteUrl}/blog/ambulance-privee-ou-samu`,
+    image: [`${siteUrl}/photos/ville.jpg`],
   };
 }
 
