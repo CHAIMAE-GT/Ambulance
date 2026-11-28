@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { CtaBand, JsonLd, MapBlock, SmartImg } from "@/components/blocks";
 import { businessJsonLd, pageMeta, breadcrumbJsonLd } from "@/lib/site";
 
@@ -76,6 +76,32 @@ function Zone() {
             </p>
           </div>
         </div>
+      </section>
+      <section className="wrap pb-8" aria-labelledby="communes">
+        <h2 id="communes" className="display text-3xl text-navy">
+          Autour de Tétouan
+        </h2>
+        <p className="mt-3 max-w-2xl text-muted">
+          Trois pages décrivent la démarche de demande pour les trajets qui passent par les communes voisines. Elles
+          décrivent la procédure, pas une zone garantie : la faisabilité de chaque trajet se confirme au téléphone.
+        </p>
+        <ul className="mt-5 grid gap-2 text-navy md:grid-cols-3">
+          <li>
+            <Link to="/ambulance-martil" className="font-semibold underline decoration-red underline-offset-4">
+              Ambulance à Martil
+            </Link>
+          </li>
+          <li>
+            <Link to="/ambulance-mdiq" className="font-semibold underline decoration-red underline-offset-4">
+              Ambulance à M'diq
+            </Link>
+          </li>
+          <li>
+            <Link to="/ambulance-fnideq" className="font-semibold underline decoration-red underline-offset-4">
+              Ambulance à Fnideq
+            </Link>
+          </li>
+        </ul>
       </section>
       <div className="wrap grid gap-4 py-12 md:grid-cols-3">
         <figure data-reveal>

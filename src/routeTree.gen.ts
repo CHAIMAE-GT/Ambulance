@@ -12,6 +12,9 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as SiteRouteImport } from './routes/_site'
 import { Route as SiteIndexRouteImport } from './routes/_site/index'
 import { Route as SiteAProposRouteImport } from './routes/_site/a-propos'
+import { Route as SiteAmbulanceFnideqRouteImport } from './routes/_site/ambulance-fnideq'
+import { Route as SiteAmbulanceMartilRouteImport } from './routes/_site/ambulance-martil'
+import { Route as SiteAmbulanceMdiqRouteImport } from './routes/_site/ambulance-mdiq'
 import { Route as SiteBlogRouteImport } from './routes/_site/blog'
 import { Route as SiteContactRouteImport } from './routes/_site/contact'
 import { Route as SiteFaqRouteImport } from './routes/_site/faq'
@@ -44,6 +47,21 @@ const SiteIndexRoute = SiteIndexRouteImport.update({
 const SiteAProposRoute = SiteAProposRouteImport.update({
   id: '/a-propos',
   path: '/a-propos',
+  getParentRoute: () => SiteRoute,
+} as any)
+const SiteAmbulanceFnideqRoute = SiteAmbulanceFnideqRouteImport.update({
+  id: '/ambulance-fnideq',
+  path: '/ambulance-fnideq',
+  getParentRoute: () => SiteRoute,
+} as any)
+const SiteAmbulanceMartilRoute = SiteAmbulanceMartilRouteImport.update({
+  id: '/ambulance-martil',
+  path: '/ambulance-martil',
+  getParentRoute: () => SiteRoute,
+} as any)
+const SiteAmbulanceMdiqRoute = SiteAmbulanceMdiqRouteImport.update({
+  id: '/ambulance-mdiq',
+  path: '/ambulance-mdiq',
   getParentRoute: () => SiteRoute,
 } as any)
 const SiteBlogRoute = SiteBlogRouteImport.update({
@@ -153,6 +171,9 @@ const SiteServicesTransportMedicaliseRoute =
 export interface FileRoutesByFullPath {
   '/': typeof SiteIndexRoute
   '/a-propos': typeof SiteAProposRoute
+  '/ambulance-fnideq': typeof SiteAmbulanceFnideqRoute
+  '/ambulance-martil': typeof SiteAmbulanceMartilRoute
+  '/ambulance-mdiq': typeof SiteAmbulanceMdiqRoute
   '/blog': typeof SiteBlogRouteWithChildren
   '/contact': typeof SiteContactRoute
   '/faq': typeof SiteFaqRoute
@@ -175,6 +196,9 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/a-propos': typeof SiteAProposRoute
+  '/ambulance-fnideq': typeof SiteAmbulanceFnideqRoute
+  '/ambulance-martil': typeof SiteAmbulanceMartilRoute
+  '/ambulance-mdiq': typeof SiteAmbulanceMdiqRoute
   '/contact': typeof SiteContactRoute
   '/faq': typeof SiteFaqRoute
   '/mentions-legales': typeof SiteMentionsLegalesRoute
@@ -199,6 +223,9 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/_site': typeof SiteRouteWithChildren
   '/_site/a-propos': typeof SiteAProposRoute
+  '/_site/ambulance-fnideq': typeof SiteAmbulanceFnideqRoute
+  '/_site/ambulance-martil': typeof SiteAmbulanceMartilRoute
+  '/_site/ambulance-mdiq': typeof SiteAmbulanceMdiqRoute
   '/_site/blog': typeof SiteBlogRouteWithChildren
   '/_site/contact': typeof SiteContactRoute
   '/_site/faq': typeof SiteFaqRoute
@@ -225,6 +252,9 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/a-propos'
+    | '/ambulance-fnideq'
+    | '/ambulance-martil'
+    | '/ambulance-mdiq'
     | '/blog'
     | '/contact'
     | '/faq'
@@ -247,6 +277,9 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/a-propos'
+    | '/ambulance-fnideq'
+    | '/ambulance-martil'
+    | '/ambulance-mdiq'
     | '/contact'
     | '/faq'
     | '/mentions-legales'
@@ -270,6 +303,9 @@ export interface FileRouteTypes {
     | '__root__'
     | '/_site'
     | '/_site/a-propos'
+    | '/_site/ambulance-fnideq'
+    | '/_site/ambulance-martil'
+    | '/_site/ambulance-mdiq'
     | '/_site/blog'
     | '/_site/contact'
     | '/_site/faq'
@@ -317,6 +353,27 @@ declare module '@tanstack/react-router' {
       path: '/a-propos'
       fullPath: '/a-propos'
       preLoaderRoute: typeof SiteAProposRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/ambulance-fnideq': {
+      id: '/_site/ambulance-fnideq'
+      path: '/ambulance-fnideq'
+      fullPath: '/ambulance-fnideq'
+      preLoaderRoute: typeof SiteAmbulanceFnideqRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/ambulance-martil': {
+      id: '/_site/ambulance-martil'
+      path: '/ambulance-martil'
+      fullPath: '/ambulance-martil'
+      preLoaderRoute: typeof SiteAmbulanceMartilRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/ambulance-mdiq': {
+      id: '/_site/ambulance-mdiq'
+      path: '/ambulance-mdiq'
+      fullPath: '/ambulance-mdiq'
+      preLoaderRoute: typeof SiteAmbulanceMdiqRouteImport
       parentRoute: typeof SiteRoute
     }
     '/_site/blog': {
@@ -473,6 +530,9 @@ const SiteBlogRouteWithChildren = SiteBlogRoute._addFileChildren(
 
 interface SiteRouteChildren {
   SiteAProposRoute: typeof SiteAProposRoute
+  SiteAmbulanceFnideqRoute: typeof SiteAmbulanceFnideqRoute
+  SiteAmbulanceMartilRoute: typeof SiteAmbulanceMartilRoute
+  SiteAmbulanceMdiqRoute: typeof SiteAmbulanceMdiqRoute
   SiteBlogRoute: typeof SiteBlogRouteWithChildren
   SiteContactRoute: typeof SiteContactRoute
   SiteFaqRoute: typeof SiteFaqRoute
@@ -494,6 +554,9 @@ interface SiteRouteChildren {
 
 const SiteRouteChildren: SiteRouteChildren = {
   SiteAProposRoute: SiteAProposRoute,
+  SiteAmbulanceFnideqRoute: SiteAmbulanceFnideqRoute,
+  SiteAmbulanceMartilRoute: SiteAmbulanceMartilRoute,
+  SiteAmbulanceMdiqRoute: SiteAmbulanceMdiqRoute,
   SiteBlogRoute: SiteBlogRouteWithChildren,
   SiteContactRoute: SiteContactRoute,
   SiteFaqRoute: SiteFaqRoute,

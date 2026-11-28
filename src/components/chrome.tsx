@@ -211,6 +211,21 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link to="/ambulance-martil" className="hover:text-white/70">
+                Ambulance à Martil
+              </Link>
+            </li>
+            <li>
+              <Link to="/ambulance-mdiq" className="hover:text-white/70">
+                Ambulance à M'diq
+              </Link>
+            </li>
+            <li>
+              <Link to="/ambulance-fnideq" className="hover:text-white/70">
+                Ambulance à Fnideq
+              </Link>
+            </li>
+            <li>
               <Link to="/faq" className="hover:text-white/70">
                 FAQ
               </Link>
