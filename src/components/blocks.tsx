@@ -385,6 +385,7 @@ export function ContactForm() {
     const date = String(data.get("date") || "").trim();
     const message = String(data.get("message") || "").trim();
     const consent = data.get("consent");
+    const honeypot = String(data.get("entreprise") || "").trim();
     const next: Record<string, string> = {};
     if (nom.length < 2) next.nom = "Indiquez votre nom.";
     if (telephone.length < 8) next.telephone = "Indiquez un numéro joignable.";
@@ -402,6 +403,10 @@ export function ContactForm() {
         const field = event.currentTarget.elements.namedItem(firstInvalidField);
         if (field instanceof HTMLElement) field.focus();
       }
+      return;
+    }
+    if (honeypot) {
+      // Champ piège rempli : requête de robot, on ne déclenche rien.
       return;
     }
     const body = [
@@ -437,6 +442,12 @@ export function ContactForm() {
 
   return (
     <form onSubmit={onSubmit} className="card space-y-4 p-6 md:p-8" noValidate>
+      <div className="hidden" aria-hidden="true">
+        <label>
+          Ne pas remplir ce champ
+          <input type="text" name="entreprise" tabIndex={-1} autoComplete="off" className="hidden" />
+        </label>
+      </div>
       <div className="grid gap-4 md:grid-cols-2">
         <Field label="Nom" name="nom" error={errors.nom} autoComplete="name" required />
         <Field label="Téléphone" name="telephone" error={errors.telephone} type="tel" autoComplete="tel" required />

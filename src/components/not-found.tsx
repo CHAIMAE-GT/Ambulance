@@ -4,6 +4,8 @@ import { Shell } from "@/components/chrome";
 export function NotFoundPage() {
   return (
     <main id="contenu" className="wrap py-24">
+      <title>Page introuvable (404) | TAMUDA INJAD</title>
+      <meta name="robots" content="noindex" />
       <p className="eyebrow">Page introuvable</p>
       <h1 className="display mt-3 text-5xl text-navy">Cette adresse n’existe pas.</h1>
       <p className="mt-4 max-w-xl text-muted">

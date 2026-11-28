@@ -4,9 +4,7 @@ import { useState, type FormEvent } from "react";
 import { Breadcrumb, FaqList, JsonLd, SmartImg } from "@/components/blocks";
 import { company, breadcrumbJsonLd, directionsUrl, mapEmbedUrl, siteUrl, type Faq, type Service } from "@/lib/site";
 import {
-  arLabels,
   contactAr,
-  businessJsonLdAr,
   serviceJsonLdAr,
   servicesAr,
 } from "@/lib/content-ar";
@@ -272,6 +270,7 @@ export function ArContactForm() {
     const date = String(data.get("date") || "").trim();
     const message = String(data.get("message") || "").trim();
     const consent = data.get("consent");
+    const honeypot = String(data.get("entreprise") || "").trim();
     const next: Record<string, string> = {};
     if (nom.length < 2) next.nom = contactAr.errNom;
     if (telephone.length < 8) next.telephone = contactAr.errTel;
@@ -289,6 +288,10 @@ export function ArContactForm() {
         const field = event.currentTarget.elements.namedItem(firstInvalidField);
         if (field instanceof HTMLElement) field.focus();
       }
+      return;
+    }
+    if (honeypot) {
+      // Champ piège rempli : requête de robot, on ne déclenche rien.
       return;
     }
     const body = [
@@ -324,6 +327,12 @@ export function ArContactForm() {
 
   return (
     <form onSubmit={onSubmit} className="card space-y-4 p-6 md:p-8" noValidate>
+      <div className="hidden" aria-hidden="true">
+        <label>
+          لا تملأ هذا الحقل
+          <input type="text" name="entreprise" tabIndex={-1} autoComplete="off" className="hidden" />
+        </label>
+      </div>
       <p className="text-lg font-semibold text-navy">{contactAr.formTitle}</p>
       <div className="grid gap-4 md:grid-cols-2">
         <ArField label={contactAr.fNom} name="nom" error={errors.nom} autoComplete="name" required />

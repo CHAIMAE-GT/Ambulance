@@ -1,7 +1,7 @@
 # TAMUDA INJAD
 Site: https://ambulancetamuda.vercel.app
 
-> Service d'ambulance et de transport sanitaire privé à Tétouan, Maroc. Intervention 24h/24 et 7j/7 : transport sanitaire, accompagnement médical, transfert hospitalier, urgences et secours. Tétouan et sa région (M'diq, Martil, Fnideq, Chefchaouen, Tanger).
+> Service d'ambulance et de transport sanitaire privé à Tétouan, Maroc. Intervention 24h/24 et 7j/7 : transport sanitaire, accompagnement médical, transfert hospitalier, urgences et secours. Tétouan et sa région (M'diq, Martil, Fnideq).
 
 ## Coordonnées vérifiées
 
@@ -14,7 +14,7 @@ Site: https://ambulancetamuda.vercel.app
 
 ## Important : urgences vitales
 
-TAMUDA INJAD est une entreprise privée, pas le SAMU. En urgence vitale au Maroc, appelez le 15 (SAMU) ou le 141 (protection civile). TAMUDA INJAD intervient pour les transports organisés à l'avance ou les urgences non vitales.
+TAMUDA INJAD est une entreprise privée, pas le SAMU. En urgence vitale au Maroc, appelez le 15 (Protection civile) ou le 141 (SAMU). TAMUDA INJAD intervient pour les transports organisés à l'avance ou les urgences non vitales.
 
 ## Services
 

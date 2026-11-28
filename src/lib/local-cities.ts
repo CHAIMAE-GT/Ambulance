@@ -15,37 +15,102 @@ export type LocalCity = {
   faqs: Faq[];
 };
 
-// Sections partagées entre les pages de communes, pour garder le même
-// discours honnête partout : pas de tarif, pas de délai, confirmation avant départ.
-const prixSection = {
-  heading: "Comment le prix est-il fixé ?",
-  paragraphs: [
-    "TAMUDA INJAD ne publie pas de barème, et cette page n'en invente pas. Un prix se construit à partir d'éléments concrets, puis il est confirmé par téléphone avant le départ : c'est à ce moment-là qu'un montant est évoqué, pour le trajet décrit, jamais à l'avance sur une page web.",
-    "Les facteurs qui entrent dans cette évaluation sont simples : la distance entre le départ et l'arrivée, le type de trajet — aller simple, aller-retour, attente sur place —, le moment de la journée, le véhicule et le matériel nécessaires, et la durée totale de la mission, attentes comprises. Un trajet de nuit ou une longue attente à l'hôpital ne se discutent pas comme un trajet simple en journée.",
-    "Pour obtenir un chiffrage, décrivez la demande par téléphone ou par e-mail. La réponse porte sur votre trajet à vous, avec ses conditions et ses modalités. Tant que la confirmation n'est pas donnée, rien n'est engagé, et aucun montant n'a été promis.",
-  ],
-  points: [
-    "Distance entre le départ et la destination.",
-    "Type de trajet : aller simple, aller-retour, attente sur place.",
-    "Moment de la journée : jour, nuit, week-end, jour férié.",
-    "Véhicule et matériel nécessaires au transport.",
-    "Durée totale de la mission, attentes comprises.",
-  ],
+// Sections communes aux pages de communes par leur structure, mais avec des
+// textes propres à chaque commune : les règles honnêtes restent les mêmes
+// (pas de tarif, pas de délai, confirmation avant départ), jamais le même texte.
+const PRIX_PAR_VILLE: Record<string, { paragraphs: string[]; points: string[] }> = {
+  "Martil": {
+    paragraphs: [
+      "Pour un trajet dont le départ ou l'arrivée est à Martil, TAMUDA INJAD ne publie pas de barème, et cette page n'en invente pas. Martil s'étire le long du rivage : deux adresses de la même commune peuvent mener à des trajets différents, selon le point exact et la destination visée. Le montant se construit à partir de ces éléments concrets, puis il est confirmé par téléphone avant le départ : c'est à ce moment-là qu'un chiffre est évoqué, jamais à l'avance sur une page web.",
+      "Pour un départ ou une arrivée à Martil, l'évaluation regarde d'abord la distance réellement parcourue jusqu'à Tétouan ou au-delà, puis la forme du trajet — un aller simple vers un rendez-vous médical, un aller-retour dans la journée, une attente sur place —, le moment retenu, le véhicule et le matériel nécessaires, et la durée totale de la mission, attentes comprises. Un trajet matinal vers l'hôpital ne se calcule pas comme un retour en soirée.",
+      "Pour savoir ce que coûterait votre trajet depuis ou vers Martil, décrivez-le par téléphone ou par e-mail : les deux adresses, le moment souhaité, le contexte d'accès. La réponse porte sur votre trajet à vous. Tant que la confirmation n'est pas donnée, rien n'est engagé, et aucun montant n'a été promis.",
+    ],
+    points: [
+      "Distance réelle depuis l'adresse exacte à Martil jusqu'à la destination.",
+      "Forme du trajet : aller simple vers un rendez-vous, aller-retour, attente sur place.",
+      "Moment retenu : matin, soirée, week-end, jour férié.",
+      "Véhicule et matériel nécessaires au transport.",
+      "Durée totale de la mission, temps d'attente compris.",
+    ],
+  },
+  "M'diq": {
+    paragraphs: [
+      "Aucun barème n'est publié pour les trajets qui touchent M'diq, et cette page n'en invente pas. La commune fait face à la Méditerranée, au-delà de l'agglomération de Tétouan : la distance dépend des deux adresses exactes, du point de départ comme du point d'arrivée, et elle se confirme à l'appel comme le reste. Un chiffre n'est évoqué qu'au moment de la confirmation, jamais à l'avance sur une page web.",
+      "L'évaluation d'un trajet vers ou depuis M'diq prend en compte la route réellement parcourue, la forme du trajet — aller simple, aller-retour, attente sur place —, le moment de la journée, le véhicule et le matériel nécessaires, et la durée totale de la mission, attentes comprises. Chaque élément se précise pendant l'échange, à partir de la demande décrite.",
+      "Le chiffrage se demande par téléphone ou par e-mail : décrivez les deux adresses, le créneau souhaité et le contexte d'accès. La réponse porte sur ce trajet-là, avec ses conditions. Sans confirmation explicite, rien n'est engagé et aucun montant n'a été promis.",
+    ],
+    points: [
+      "Trajet réel entre l'adresse à M'diq et la destination.",
+      "Forme du trajet : aller simple, aller-retour, attente sur place.",
+      "Moment de la journée : jour, nuit, week-end, jour férié.",
+      "Véhicule et matériel nécessaires au transport.",
+      "Durée totale de la mission, attentes comprises.",
+    ],
+  },
+  "Fnideq": {
+    paragraphs: [
+      "TAMUDA INJAD ne publie pas de barème pour les trajets qui concernent Fnideq, et cette page n'en invente pas. Fnideq se trouve à l'extrémité nord de la côte méditerranéenne, près de la frontière de Ceuta : le trajet depuis ou vers Tétouan parcourt une bonne partie de la province, et sa longueur exacte dépend des deux adresses. Un chiffre n'est évoqué qu'au moment de la confirmation téléphonique, jamais à l'avance sur une page web.",
+      "Ce qui entre dans l'évaluation d'un trajet vers ou depuis Fnideq : la distance réellement parcourue, la forme du trajet — aller simple, aller-retour, attente sur place —, le moment de la journée, le véhicule et le matériel nécessaires, et la durée totale de la mission, attentes comprises. Un transfert programmé vers un établissement de Tétouan ne se discute pas comme un retour à domicile en fin de journée.",
+      "Pour obtenir un chiffrage, contactez l'entreprise par téléphone ou par e-mail avec les deux adresses, le créneau souhaité et le contexte d'accès. La réponse porte sur votre trajet, pas sur un tarif théorique. Tant que la confirmation n'est pas donnée, rien n'est engagé, et aucun montant n'a été promis.",
+    ],
+    points: [
+      "Distance réellement parcourue depuis ou vers Fnideq.",
+      "Forme du trajet : aller simple, aller-retour, attente sur place.",
+      "Moment de la journée : jour, nuit, week-end, jour férié.",
+      "Véhicule et matériel nécessaires au transport.",
+      "Durée totale de la mission, attentes comprises.",
+    ],
+  },
 };
 
-const demandeSection = {
-  heading: "Comment faire votre demande",
-  paragraphs: [
-    "La demande suit toujours le même chemin chez TAMUDA INJAD : un premier contact, une description claire, puis une confirmation explicite avant tout départ. Voici les étapes, dans l'ordre.",
-  ],
-  steps: [
-    "Appelez l'un des trois numéros — +212 667 082 907, +212 539 962 323 ou +212 539 965 656 — ou écrivez à tamuda.injad@gmail.com.",
-    "Décrivez le trajet : adresse de départ, destination, date et créneau souhaités.",
-    "Précisez l'accès et le contexte : étage, ascenseur, code, point de rendez-vous, personne joignable sur place.",
-    "Attendez la confirmation : l'entreprise dit si le transport peut être organisé et dans quelles conditions.",
-    "Le jour du trajet, restez joignable et signalez tout changement par téléphone.",
-  ],
+const DEMANDE_PAR_VILLE: Record<string, { paragraphs: string[]; steps: string[] }> = {
+  "Martil": {
+    paragraphs: [
+      "Une demande qui touche Martil suit la démarche habituelle de TAMUDA INJAD : un appel, une description précise, une confirmation explicite. La précision porte surtout sur l'adresse littorale : dans une commune étirée le long du rivage, un repère visible fait gagner du temps à tout le monde.",
+    ],
+    steps: [
+      "Appelez l'un des trois numéros — +212 667 082 907, +212 539 962 323 ou +212 539 965 656 — ou écrivez à tamuda.injad@gmail.com.",
+      "Décrivez le trajet : adresse exacte à Martil avec un repère visible, destination, date et créneau souhaités.",
+      "Précisez l'accès : étage, ascenseur, code, point de rendez-vous, personne joignable sur place.",
+      "Attendez la confirmation : l'entreprise dit si le transport peut être organisé et dans quelles conditions.",
+      "Le jour du trajet, restez joignable et signalez tout changement par téléphone.",
+    ],
+  },
+  "M'diq": {
+    paragraphs: [
+      "Pour M'diq, la démarche reste celle de l'entreprise — appel, description, confirmation — avec une attention particulière au créneau : les trajets qui relient la côte à Tétouan se prévoient, et le moment retenu fait partie de ce qui se confirme.",
+    ],
+    steps: [
+      "Appelez l'un des trois numéros — +212 667 082 907, +212 539 962 323 ou +212 539 965 656 — ou écrivez à tamuda.injad@gmail.com.",
+      "Décrivez le trajet : adresse à M'diq, destination, date et créneau souhaités.",
+      "Précisez l'accès et le contexte : étage, ascenseur, code, personne joignable sur place, véhicule attendu.",
+      "Attendez la confirmation : l'entreprise dit si le transport peut être organisé et dans quelles conditions.",
+      "Le jour du trajet, restez joignable et signalez tout changement par téléphone.",
+    ],
+  },
+  "Fnideq": {
+    paragraphs: [
+      "Une demande qui concerne Fnideq suit le même chemin que les autres : un premier contact, une description claire, une confirmation explicite avant tout départ. Comme le trajet traverse une partie de la province, l'heure de départ souhaitée mérite d'être précisée dès le premier échange.",
+    ],
+    steps: [
+      "Appelez l'un des trois numéros — +212 667 082 907, +212 539 962 323 ou +212 539 965 656 — ou écrivez à tamuda.injad@gmail.com.",
+      "Décrivez le trajet : adresse à Fnideq, destination — souvent Tétouan, parfois ailleurs —, date et heure souhaitées.",
+      "Précisez l'accès : étage, ascenseur, code, point de rendez-vous, personne joignable.",
+      "Attendez la confirmation : l'entreprise dit si le transport peut être organisé et dans quelles conditions.",
+      "Le jour du trajet, restez joignable et signalez tout changement par téléphone.",
+    ],
+  },
 };
+
+const prixSection = (city: string) => ({
+  heading: "Comment le prix est-il fixé ?",
+  ...PRIX_PAR_VILLE[city],
+});
+
+const demandeSection = (city: string) => ({
+  heading: "Comment faire votre demande",
+  ...DEMANDE_PAR_VILLE[city],
+});
 
 export const localCities: LocalCity[] = [
   {
@@ -91,8 +156,8 @@ export const localCities: LocalCity[] = [
           "Elle n'affiche pas de liste de communes desservies de façon garantie, pas plus qu'elle n'affiche de tarif ou de délai. L'entreprise confirme appel par appel si le trajet demandé peut être organisé. En cas d'urgence vitale à Martil comme ailleurs, les secours publics restent le premier réflexe : le 15 (Protection civile) ou le 141 (SAMU).",
         ],
       },
-      prixSection,
-      demandeSection,
+      prixSection("Martil"),
+      demandeSection("Martil"),
       {
         heading: "En résumé",
         paragraphs: [
@@ -173,8 +238,8 @@ export const localCities: LocalCity[] = [
           "Pas de zone desservie de façon garantie, pas de tarif, pas de délai. L'entreprise reste seule juge, au téléphone, de ce qu'elle peut engager. En cas d'urgence vitale, les numéros publics priment : le 15 (Protection civile) ou le 141 (SAMU), avant tout appel à une entreprise privée.",
         ],
       },
-      prixSection,
-      demandeSection,
+      prixSection("M'diq"),
+      demandeSection("M'diq"),
       {
         heading: "En résumé",
         paragraphs: [
@@ -255,8 +320,8 @@ export const localCities: LocalCity[] = [
           "Aucune zone garantie, aucun tarif, aucun délai. L'entreprise confirme appel par appel ce qu'elle peut organiser. En urgence vitale, le 15 (Protection civile) et le 141 (SAMU) priment sur tout autre appel.",
         ],
       },
-      prixSection,
-      demandeSection,
+      prixSection("Fnideq"),
+      demandeSection("Fnideq"),
       {
         heading: "En résumé",
         paragraphs: [
