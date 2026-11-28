@@ -15,6 +15,7 @@ import { Route as SiteAProposRouteImport } from './routes/_site/a-propos'
 import { Route as SiteAmbulanceFnideqRouteImport } from './routes/_site/ambulance-fnideq'
 import { Route as SiteAmbulanceMartilRouteImport } from './routes/_site/ambulance-martil'
 import { Route as SiteAmbulanceMdiqRouteImport } from './routes/_site/ambulance-mdiq'
+import { Route as SiteArRouteImport } from './routes/_site/ar'
 import { Route as SiteBlogRouteImport } from './routes/_site/blog'
 import { Route as SiteContactRouteImport } from './routes/_site/contact'
 import { Route as SiteFaqRouteImport } from './routes/_site/faq'
@@ -23,6 +24,9 @@ import { Route as SitePolitiqueConfidentialiteRouteImport } from './routes/_site
 import { Route as SiteTarifsDevisRouteImport } from './routes/_site/tarifs-devis'
 import { Route as SiteTemoignagesRouteImport } from './routes/_site/temoignages'
 import { Route as SiteZoneInterventionRouteImport } from './routes/_site/zone-intervention'
+import { Route as SiteArIndexRouteImport } from './routes/_site/ar/index'
+import { Route as SiteArContactRouteImport } from './routes/_site/ar/contact'
+import { Route as SiteArFaqRouteImport } from './routes/_site/ar/faq'
 import { Route as SiteBlogIndexRouteImport } from './routes/_site/blog/index'
 import { Route as SiteBlogSplatRouteImport } from './routes/_site/blog/$'
 import { Route as SiteBlogAmbulancePriveeOuSamuRouteImport } from './routes/_site/blog/ambulance-privee-ou-samu'
@@ -34,6 +38,8 @@ import { Route as SiteServicesDialyseChimiotherapieRouteImport } from './routes/
 import { Route as SiteServicesPatientAliteFauteuilRoulantRouteImport } from './routes/_site/services/patient-alite-fauteuil-roulant'
 import { Route as SiteServicesRapatriementSanitaireRouteImport } from './routes/_site/services/rapatriement-sanitaire'
 import { Route as SiteServicesTransportMedicaliseRouteImport } from './routes/_site/services/transport-medicalise'
+import { Route as SiteArServicesIndexRouteImport } from './routes/_site/ar/services.index'
+import { Route as SiteArServicesSlugRouteImport } from './routes/_site/ar/services.$slug'
 
 const SiteRoute = SiteRouteImport.update({
   id: '/_site',
@@ -62,6 +68,11 @@ const SiteAmbulanceMartilRoute = SiteAmbulanceMartilRouteImport.update({
 const SiteAmbulanceMdiqRoute = SiteAmbulanceMdiqRouteImport.update({
   id: '/ambulance-mdiq',
   path: '/ambulance-mdiq',
+  getParentRoute: () => SiteRoute,
+} as any)
+const SiteArRoute = SiteArRouteImport.update({
+  id: '/ar',
+  path: '/ar',
   getParentRoute: () => SiteRoute,
 } as any)
 const SiteBlogRoute = SiteBlogRouteImport.update({
@@ -104,6 +115,21 @@ const SiteZoneInterventionRoute = SiteZoneInterventionRouteImport.update({
   id: '/zone-intervention',
   path: '/zone-intervention',
   getParentRoute: () => SiteRoute,
+} as any)
+const SiteArIndexRoute = SiteArIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => SiteArRoute,
+} as any)
+const SiteArContactRoute = SiteArContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => SiteArRoute,
+} as any)
+const SiteArFaqRoute = SiteArFaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => SiteArRoute,
 } as any)
 const SiteBlogIndexRoute = SiteBlogIndexRouteImport.update({
   id: '/',
@@ -167,6 +193,16 @@ const SiteServicesTransportMedicaliseRoute =
     path: '/services/transport-medicalise',
     getParentRoute: () => SiteRoute,
   } as any)
+const SiteArServicesIndexRoute = SiteArServicesIndexRouteImport.update({
+  id: '/services/',
+  path: '/services/',
+  getParentRoute: () => SiteArRoute,
+} as any)
+const SiteArServicesSlugRoute = SiteArServicesSlugRouteImport.update({
+  id: '/services/$slug',
+  path: '/services/$slug',
+  getParentRoute: () => SiteArRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof SiteIndexRoute
@@ -174,6 +210,7 @@ export interface FileRoutesByFullPath {
   '/ambulance-fnideq': typeof SiteAmbulanceFnideqRoute
   '/ambulance-martil': typeof SiteAmbulanceMartilRoute
   '/ambulance-mdiq': typeof SiteAmbulanceMdiqRoute
+  '/ar': typeof SiteArRouteWithChildren
   '/blog': typeof SiteBlogRouteWithChildren
   '/contact': typeof SiteContactRoute
   '/faq': typeof SiteFaqRoute
@@ -182,6 +219,8 @@ export interface FileRoutesByFullPath {
   '/tarifs-devis': typeof SiteTarifsDevisRoute
   '/temoignages': typeof SiteTemoignagesRoute
   '/zone-intervention': typeof SiteZoneInterventionRoute
+  '/ar/contact': typeof SiteArContactRoute
+  '/ar/faq': typeof SiteArFaqRoute
   '/blog/$': typeof SiteBlogSplatRoute
   '/blog/ambulance-privee-ou-samu': typeof SiteBlogAmbulancePriveeOuSamuRoute
   '/services/$slug': typeof SiteServicesSlugRoute
@@ -191,8 +230,11 @@ export interface FileRoutesByFullPath {
   '/services/patient-alite-fauteuil-roulant': typeof SiteServicesPatientAliteFauteuilRoulantRoute
   '/services/rapatriement-sanitaire': typeof SiteServicesRapatriementSanitaireRoute
   '/services/transport-medicalise': typeof SiteServicesTransportMedicaliseRoute
+  '/ar/': typeof SiteArIndexRoute
   '/blog/': typeof SiteBlogIndexRoute
   '/services/': typeof SiteServicesIndexRoute
+  '/ar/services/$slug': typeof SiteArServicesSlugRoute
+  '/ar/services/': typeof SiteArServicesIndexRoute
 }
 export interface FileRoutesByTo {
   '/a-propos': typeof SiteAProposRoute
@@ -207,6 +249,8 @@ export interface FileRoutesByTo {
   '/temoignages': typeof SiteTemoignagesRoute
   '/zone-intervention': typeof SiteZoneInterventionRoute
   '/': typeof SiteIndexRoute
+  '/ar/contact': typeof SiteArContactRoute
+  '/ar/faq': typeof SiteArFaqRoute
   '/blog/$': typeof SiteBlogSplatRoute
   '/blog/ambulance-privee-ou-samu': typeof SiteBlogAmbulancePriveeOuSamuRoute
   '/services/$slug': typeof SiteServicesSlugRoute
@@ -216,8 +260,11 @@ export interface FileRoutesByTo {
   '/services/patient-alite-fauteuil-roulant': typeof SiteServicesPatientAliteFauteuilRoulantRoute
   '/services/rapatriement-sanitaire': typeof SiteServicesRapatriementSanitaireRoute
   '/services/transport-medicalise': typeof SiteServicesTransportMedicaliseRoute
+  '/ar': typeof SiteArIndexRoute
   '/blog': typeof SiteBlogIndexRoute
   '/services': typeof SiteServicesIndexRoute
+  '/ar/services/$slug': typeof SiteArServicesSlugRoute
+  '/ar/services': typeof SiteArServicesIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -226,6 +273,7 @@ export interface FileRoutesById {
   '/_site/ambulance-fnideq': typeof SiteAmbulanceFnideqRoute
   '/_site/ambulance-martil': typeof SiteAmbulanceMartilRoute
   '/_site/ambulance-mdiq': typeof SiteAmbulanceMdiqRoute
+  '/_site/ar': typeof SiteArRouteWithChildren
   '/_site/blog': typeof SiteBlogRouteWithChildren
   '/_site/contact': typeof SiteContactRoute
   '/_site/faq': typeof SiteFaqRoute
@@ -235,6 +283,8 @@ export interface FileRoutesById {
   '/_site/temoignages': typeof SiteTemoignagesRoute
   '/_site/zone-intervention': typeof SiteZoneInterventionRoute
   '/_site/': typeof SiteIndexRoute
+  '/_site/ar/contact': typeof SiteArContactRoute
+  '/_site/ar/faq': typeof SiteArFaqRoute
   '/_site/blog/$': typeof SiteBlogSplatRoute
   '/_site/blog/ambulance-privee-ou-samu': typeof SiteBlogAmbulancePriveeOuSamuRoute
   '/_site/services/$slug': typeof SiteServicesSlugRoute
@@ -244,8 +294,11 @@ export interface FileRoutesById {
   '/_site/services/patient-alite-fauteuil-roulant': typeof SiteServicesPatientAliteFauteuilRoulantRoute
   '/_site/services/rapatriement-sanitaire': typeof SiteServicesRapatriementSanitaireRoute
   '/_site/services/transport-medicalise': typeof SiteServicesTransportMedicaliseRoute
+  '/_site/ar/': typeof SiteArIndexRoute
   '/_site/blog/': typeof SiteBlogIndexRoute
   '/_site/services/': typeof SiteServicesIndexRoute
+  '/_site/ar/services/$slug': typeof SiteArServicesSlugRoute
+  '/_site/ar/services/': typeof SiteArServicesIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -255,6 +308,7 @@ export interface FileRouteTypes {
     | '/ambulance-fnideq'
     | '/ambulance-martil'
     | '/ambulance-mdiq'
+    | '/ar'
     | '/blog'
     | '/contact'
     | '/faq'
@@ -263,6 +317,8 @@ export interface FileRouteTypes {
     | '/tarifs-devis'
     | '/temoignages'
     | '/zone-intervention'
+    | '/ar/contact'
+    | '/ar/faq'
     | '/blog/$'
     | '/blog/ambulance-privee-ou-samu'
     | '/services/$slug'
@@ -272,8 +328,11 @@ export interface FileRouteTypes {
     | '/services/patient-alite-fauteuil-roulant'
     | '/services/rapatriement-sanitaire'
     | '/services/transport-medicalise'
+    | '/ar/'
     | '/blog/'
     | '/services/'
+    | '/ar/services/$slug'
+    | '/ar/services/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/a-propos'
@@ -288,6 +347,8 @@ export interface FileRouteTypes {
     | '/temoignages'
     | '/zone-intervention'
     | '/'
+    | '/ar/contact'
+    | '/ar/faq'
     | '/blog/$'
     | '/blog/ambulance-privee-ou-samu'
     | '/services/$slug'
@@ -297,8 +358,11 @@ export interface FileRouteTypes {
     | '/services/patient-alite-fauteuil-roulant'
     | '/services/rapatriement-sanitaire'
     | '/services/transport-medicalise'
+    | '/ar'
     | '/blog'
     | '/services'
+    | '/ar/services/$slug'
+    | '/ar/services'
   id:
     | '__root__'
     | '/_site'
@@ -306,6 +370,7 @@ export interface FileRouteTypes {
     | '/_site/ambulance-fnideq'
     | '/_site/ambulance-martil'
     | '/_site/ambulance-mdiq'
+    | '/_site/ar'
     | '/_site/blog'
     | '/_site/contact'
     | '/_site/faq'
@@ -315,6 +380,8 @@ export interface FileRouteTypes {
     | '/_site/temoignages'
     | '/_site/zone-intervention'
     | '/_site/'
+    | '/_site/ar/contact'
+    | '/_site/ar/faq'
     | '/_site/blog/$'
     | '/_site/blog/ambulance-privee-ou-samu'
     | '/_site/services/$slug'
@@ -324,8 +391,11 @@ export interface FileRouteTypes {
     | '/_site/services/patient-alite-fauteuil-roulant'
     | '/_site/services/rapatriement-sanitaire'
     | '/_site/services/transport-medicalise'
+    | '/_site/ar/'
     | '/_site/blog/'
     | '/_site/services/'
+    | '/_site/ar/services/$slug'
+    | '/_site/ar/services/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -374,6 +444,13 @@ declare module '@tanstack/react-router' {
       path: '/ambulance-mdiq'
       fullPath: '/ambulance-mdiq'
       preLoaderRoute: typeof SiteAmbulanceMdiqRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/ar': {
+      id: '/_site/ar'
+      path: '/ar'
+      fullPath: '/ar'
+      preLoaderRoute: typeof SiteArRouteImport
       parentRoute: typeof SiteRoute
     }
     '/_site/blog': {
@@ -431,6 +508,27 @@ declare module '@tanstack/react-router' {
       fullPath: '/zone-intervention'
       preLoaderRoute: typeof SiteZoneInterventionRouteImport
       parentRoute: typeof SiteRoute
+    }
+    '/_site/ar/': {
+      id: '/_site/ar/'
+      path: '/'
+      fullPath: '/ar/'
+      preLoaderRoute: typeof SiteArIndexRouteImport
+      parentRoute: typeof SiteArRoute
+    }
+    '/_site/ar/contact': {
+      id: '/_site/ar/contact'
+      path: '/contact'
+      fullPath: '/ar/contact'
+      preLoaderRoute: typeof SiteArContactRouteImport
+      parentRoute: typeof SiteArRoute
+    }
+    '/_site/ar/faq': {
+      id: '/_site/ar/faq'
+      path: '/faq'
+      fullPath: '/ar/faq'
+      preLoaderRoute: typeof SiteArFaqRouteImport
+      parentRoute: typeof SiteArRoute
     }
     '/_site/blog/': {
       id: '/_site/blog/'
@@ -509,8 +607,41 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteServicesTransportMedicaliseRouteImport
       parentRoute: typeof SiteRoute
     }
+    '/_site/ar/services/': {
+      id: '/_site/ar/services/'
+      path: '/services'
+      fullPath: '/ar/services/'
+      preLoaderRoute: typeof SiteArServicesIndexRouteImport
+      parentRoute: typeof SiteArRoute
+    }
+    '/_site/ar/services/$slug': {
+      id: '/_site/ar/services/$slug'
+      path: '/services/$slug'
+      fullPath: '/ar/services/$slug'
+      preLoaderRoute: typeof SiteArServicesSlugRouteImport
+      parentRoute: typeof SiteArRoute
+    }
   }
 }
+
+interface SiteArRouteChildren {
+  SiteArContactRoute: typeof SiteArContactRoute
+  SiteArFaqRoute: typeof SiteArFaqRoute
+  SiteArIndexRoute: typeof SiteArIndexRoute
+  SiteArServicesSlugRoute: typeof SiteArServicesSlugRoute
+  SiteArServicesIndexRoute: typeof SiteArServicesIndexRoute
+}
+
+const SiteArRouteChildren: SiteArRouteChildren = {
+  SiteArContactRoute: SiteArContactRoute,
+  SiteArFaqRoute: SiteArFaqRoute,
+  SiteArIndexRoute: SiteArIndexRoute,
+  SiteArServicesSlugRoute: SiteArServicesSlugRoute,
+  SiteArServicesIndexRoute: SiteArServicesIndexRoute,
+}
+
+const SiteArRouteWithChildren =
+  SiteArRoute._addFileChildren(SiteArRouteChildren)
 
 interface SiteBlogRouteChildren {
   SiteBlogSplatRoute: typeof SiteBlogSplatRoute
@@ -533,6 +664,7 @@ interface SiteRouteChildren {
   SiteAmbulanceFnideqRoute: typeof SiteAmbulanceFnideqRoute
   SiteAmbulanceMartilRoute: typeof SiteAmbulanceMartilRoute
   SiteAmbulanceMdiqRoute: typeof SiteAmbulanceMdiqRoute
+  SiteArRoute: typeof SiteArRouteWithChildren
   SiteBlogRoute: typeof SiteBlogRouteWithChildren
   SiteContactRoute: typeof SiteContactRoute
   SiteFaqRoute: typeof SiteFaqRoute
@@ -557,6 +689,7 @@ const SiteRouteChildren: SiteRouteChildren = {
   SiteAmbulanceFnideqRoute: SiteAmbulanceFnideqRoute,
   SiteAmbulanceMartilRoute: SiteAmbulanceMartilRoute,
   SiteAmbulanceMdiqRoute: SiteAmbulanceMdiqRoute,
+  SiteArRoute: SiteArRouteWithChildren,
   SiteBlogRoute: SiteBlogRouteWithChildren,
   SiteContactRoute: SiteContactRoute,
   SiteFaqRoute: SiteFaqRoute,

@@ -28,6 +28,15 @@ export const sitemapPaths = [
   "/politique-confidentialite",
   "/blog",
   "/blog/ambulance-privee-ou-samu",
+  "/ar",
+  "/ar/services",
+  "/ar/services/transport-sanitaire",
+  "/ar/services/intervention-24h",
+  "/ar/services/accompagnement-medical",
+  "/ar/services/transfert-hospitalier",
+  "/ar/services/urgences-secours",
+  "/ar/contact",
+  "/ar/faq",
 ];
 
 export function normalizeSiteUrl(value) {

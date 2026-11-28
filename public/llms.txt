@@ -32,3 +32,5 @@ TAMUDA INJAD est une entreprise privée, pas le SAMU. En urgence vitale au Maroc
 
 - Comment demander une ambulance : appelez l'un des trois numéros, décrivez l'état du patient, le départ et l'arrivée ; la disponibilité et le tarif sont confirmés par téléphone avant le départ.
 - Ambulance privée vs SAMU : le SAMU (15) gère les urgences vitales publiques ; une ambulance privée comme TAMUDA INJAD organise les transports programmés, les sorties d'hôpital, les transferts entre établissements.
+
+Version arabe du site : /ar/ — mêmes informations en arabe (sens de lecture droite à gauche).

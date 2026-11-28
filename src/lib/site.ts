@@ -722,6 +722,27 @@ export const steps = [
   },
 ];
 
+// Pages qui existent aussi en arabe sous /ar/... : sert aux hreflang croisés
+// (page FR -> /ar/... et page /ar/... -> FR) et au sélecteur de langue.
+const AR_PATHS = new Set([
+  "/ar",
+  "/ar/services",
+  "/ar/services/transport-sanitaire",
+  "/ar/services/intervention-24h",
+  "/ar/services/accompagnement-medical",
+  "/ar/services/transfert-hospitalier",
+  "/ar/services/urgences-secours",
+  "/ar/contact",
+  "/ar/faq",
+]);
+
+export function hasArVersion(path: string): boolean {
+  const normalized = path === "" ? "/" : path;
+  if (normalized === "/ar" || normalized.startsWith("/ar/")) return true;
+  const arPath = normalized === "/" ? "/ar" : `/ar${normalized}`;
+  return AR_PATHS.has(arPath);
+}
+
 export function pageMeta(
   title: string,
   description: string,
@@ -729,8 +750,26 @@ export function pageMeta(
   extraLinks: (Record<string, string> & { rel: string })[] = [],
 ) {
   const canonical = new URL(path, `${siteUrl}/`).href;
+  const isAr = path === "/ar" || path.startsWith("/ar/");
+  const frPath = isAr ? path.slice(3) || "/" : path;
+  const arPath = isAr ? path : path === "/" ? "/ar" : `/ar${path}`;
   const ogImage = absolute("/photos/ville.jpg");
   const twitterImage = absolute("/images/logo.png");
+  const links: (Record<string, string> & { rel: string })[] = [{ rel: "canonical", href: canonical }];
+  // hreflang croisé, uniquement lorsque la contrepartie existe réellement.
+  if (isAr) {
+    const frHref = new URL(frPath, `${siteUrl}/`).href;
+    links.push(
+      { rel: "alternate", hreflang: "fr", href: frHref },
+      { rel: "alternate", hreflang: "x-default", href: frHref },
+    );
+  } else if (AR_PATHS.has(arPath)) {
+    const arHref = new URL(arPath, `${siteUrl}/`).href;
+    links.push(
+      { rel: "alternate", hreflang: "ar", href: arHref },
+      { rel: "alternate", hreflang: "x-default", href: canonical },
+    );
+  }
   return {
     meta: [
       { title },
@@ -740,7 +779,7 @@ export function pageMeta(
       { property: "og:url", content: canonical },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: company.name },
-      { property: "og:locale", content: "fr_MA" },
+      { property: "og:locale", content: isAr ? "ar_MA" : "fr_MA" },
       { property: "og:image", content: ogImage },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
@@ -750,7 +789,7 @@ export function pageMeta(
       { name: "geo.placename", content: "Tétouan" },
       { name: "geo.region", content: "MA-01" },
     ],
-    links: [{ rel: "canonical", href: canonical }, ...extraLinks],
+    links: [...links, ...extraLinks],
   };
 }
 

@@ -305,3 +305,7 @@
     cursor: text !important;
   }
 }
+
+/* Support RTL (version arabe /ar) — sans effet sur les pages françaises */
+[dir="rtl"] ol.list-decimal { padding-left: 0; padding-right: 1.25rem; }
+[dir="rtl"] .border-l-2 { border-left-width: 0; border-right-width: 2px; padding-left: 0; padding-right: 0.75rem; }
