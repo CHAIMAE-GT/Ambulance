@@ -1,0 +1,51 @@
+# Dependencies
+/node_modules/
+
+# Build output and framework-generated files
+/.vercel/
+/.tanstack/
+/dist/
+/build/
+/.output/
+/coverage/
+/playwright-report/
+/test-results/
+*.tsbuildinfo
+
+# Local App Builder state and review material
+/.grok/
+/.node_modules.lock
+/artifacts/
+/attachments/
+/screenshots/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!**/.env.example
+!.env.*.example
+!**/.env.*.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db
