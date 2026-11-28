@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { CtaBand, JsonLd, Phones } from "@/components/blocks";
-import { businessJsonLd, company, pageMeta, services } from "@/lib/site";
+import { businessJsonLd, company, pageMeta, services, breadcrumbJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/a-propos")({
   head: () =>
@@ -15,6 +15,12 @@ export const Route = createFileRoute("/_site/a-propos")({
 function About() {
   return (
     <main id="contenu">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Accueil", url: "/" },
+          { name: "À propos", url: "/a-propos" },
+        ])}}
+      />
       <JsonLd data={businessJsonLd()} />
       <header className="bg-white">
         <div className="wrap grid items-center gap-10 py-16 lg:grid-cols-2">

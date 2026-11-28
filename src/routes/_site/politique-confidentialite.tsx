@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { company, pageMeta } from "@/lib/site";
+import { company, pageMeta, breadcrumbJsonLd } from "@/lib/site";
+import { JsonLd } from "@/components/blocks";
 
 export const Route = createFileRoute("/_site/politique-confidentialite")({
   head: () =>
@@ -14,6 +15,12 @@ export const Route = createFileRoute("/_site/politique-confidentialite")({
 function Privacy() {
   return (
     <main id="contenu" className="wrap max-w-3xl py-16">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Accueil", url: "/" },
+          { name: "Politique de confidentialité", url: "/politique-confidentialite" },
+        ])}}
+      />
       <p className="eyebrow">Informations</p>
       <h1 className="display mt-3 text-5xl text-navy">Confidentialité</h1>
       <div className="mt-8 space-y-4">

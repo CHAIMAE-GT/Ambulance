@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CtaBand } from "@/components/blocks";
-import { pageMeta, services } from "@/lib/site";
+import { CtaBand, JsonLd } from "@/components/blocks";
+import { pageMeta, services, breadcrumbJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/services/")({
   head: () =>
@@ -15,6 +15,12 @@ export const Route = createFileRoute("/_site/services/")({
 function ServicesIndex() {
   return (
     <main id="contenu">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Accueil", url: "/" },
+          { name: "Services", url: "/services" },
+        ])}}
+      />
       <header className="wrap py-16">
         <p className="eyebrow">Nos services</p>
         <h1 className="display mt-3 max-w-3xl text-5xl text-navy md:text-6xl">

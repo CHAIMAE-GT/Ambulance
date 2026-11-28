@@ -1,6 +1,39 @@
 import siteConfig from "../../site.config.json";
 
-export const siteUrl = siteConfig.siteUrl ? new URL(siteConfig.siteUrl).origin : "";
+// URL de base du site, définie à UN SEUL endroit :
+// 1. variable d'environnement SITE_URL (à définir dans Vercel après l'achat du domaine),
+// 2. sinon champ siteUrl de site.config.json,
+// 3. sinon valeur par défaut provisoire (sous-domaine Vercel).
+const FALLBACK_SITE_URL = "https://ambulancetamuda.vercel.app";
+
+function normalizeSiteUrl(value: string | undefined | null): string {
+  if (!value) return "";
+  try {
+    const url = new URL(value.trim());
+    if (
+      url.protocol !== "https:" ||
+      url.username ||
+      url.password ||
+      url.pathname !== "/" ||
+      url.search ||
+      url.hash
+    ) {
+      return "";
+    }
+    return url.origin;
+  } catch {
+    return "";
+  }
+}
+
+export const siteUrl =
+  normalizeSiteUrl(typeof process !== "undefined" ? process.env.SITE_URL : undefined) ||
+  normalizeSiteUrl(siteConfig.siteUrl) ||
+  FALLBACK_SITE_URL;
+
+function absolute(path: string) {
+  return `${siteUrl}${path}`;
+}
 
 export const company = {
   name: "TAMUDA INJAD",
@@ -503,49 +536,104 @@ export const steps = [
   },
 ];
 
-export function pageMeta(title: string, description: string, path: string) {
-  const canonical = siteUrl ? new URL(path, `${siteUrl}/`).href : null;
+export function pageMeta(
+  title: string,
+  description: string,
+  path: string,
+  extraLinks: { rel: string } & Record<string, string>[] = [],
+) {
+  const canonical = new URL(path, `${siteUrl}/`).href;
+  const ogImage = absolute("/photos/ville.jpg");
+  const twitterImage = absolute("/images/logo.png");
   return {
     meta: [
       { title },
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      ...(canonical ? [{ property: "og:url", content: canonical }] : []),
+      { property: "og:url", content: canonical },
+      { property: "og:type", content: "website" },
+      { property: "og:site_name", content: company.name },
+      { property: "og:locale", content: "fr_MA" },
+      { property: "og:image", content: ogImage },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: title },
+      { name: "twitter:description", content: description },
+      { name: "twitter:image", content: twitterImage },
       { name: "robots", content: "index, follow" },
       { name: "geo.placename", content: "Tétouan" },
       { name: "geo.region", content: "MA-01" },
     ],
-    links: canonical ? [{ rel: "canonical", href: canonical }] : [],
+    links: [{ rel: "canonical", href: canonical }, ...extraLinks],
   };
 }
 
 export function businessJsonLd() {
-  const businessUrl = siteUrl ? `${siteUrl}/` : null;
-  const businessId = siteUrl ? `${siteUrl}/#business` : null;
+  // sameAs : à ajouter uniquement avec des profils réels (Facebook, Instagram, etc.).
+  // Rien n'est publié tant que l'entreprise ne fournit pas d'URL vérifiée.
   return {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    ...(businessId ? { "@id": businessId } : {}),
+    "@type": ["LocalBusiness", "EmergencyService"],
+    "@id": `${siteUrl}/#business`,
     name: company.name,
-    ...(businessUrl
-      ? {
-          url: businessUrl,
-          image: `${siteUrl}/images/logo.png`,
-          logo: `${siteUrl}/images/logo.png`,
-        }
-      : {}),
+    url: `${siteUrl}/`,
+    image: [`${siteUrl}/photos/ville.jpg`, `${siteUrl}/images/logo.png`],
+    logo: `${siteUrl}/images/logo.png`,
     telephone: company.phones.map((phone) => phone.tel),
     email: company.email,
     address: {
       "@type": "PostalAddress",
       streetAddress: company.street,
       addressLocality: company.city,
+      addressRegion: "Tanger-Tétouan-Al Hoceïma",
+      postalCode: "93000",
       addressCountry: "MA",
     },
+    // Coordonnées actuelles = centre de Tétouan.
+    // À REMPLACER par le GPS exact de l'immeuble Mtalssi quand l'entreprise le fournit.
+    geo: { "@type": "GeoCoordinates", latitude: 35.5685, longitude: -5.3684 },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        opens: "00:00",
+        closes: "23:59",
+      },
+    ],
+    contactPoint: company.phones.map((phone) => ({
+      "@type": "ContactPoint",
+      telephone: phone.tel,
+      contactType: "reservations",
+      availableLanguage: ["fr", "ar"],
+      areaServed: "MA",
+    })),
+    knowsLanguage: ["fr", "ar"],
     areaServed: { "@type": "City", name: "Tétouan" },
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Prestations de transport sanitaire",
+      itemListElement: services.map((service) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: service.nav,
+          url: `${siteUrl}/services/${service.slug}`,
+        },
+      })),
+    },
     description:
       "Entreprise de transport sanitaire à Tétouan : intervention 24h/24 et 7j/7, accompagnement médical, transfert hospitalier, urgences et secours. Distincte des secours publics (15 et 141).",
+  };
+}
+
+export function websiteJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "TAMUDA INJAD",
+    url: `${siteUrl}/`,
+    inLanguage: "fr",
+    publisher: { "@id": `${siteUrl}/#business` },
   };
 }
 
@@ -586,7 +674,7 @@ export function breadcrumbJsonLd(items: { name: string; url: string }[]) {
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      item: item.url,
+      item: item.url.startsWith("http") ? item.url : `${siteUrl}${item.url}`,
     })),
   };
 }

@@ -1,12 +1,9 @@
-# robots.txt — TAMUDA INJAD (à déposer à la racine du domaine, ex. https://tamuda-injad.ma/robots.txt)
-# Les crawlers IA sont autorisés par défaut ; on les déclare explicitement
-# pour lever toute ambiguïté, et on ajoute le lien vers le sitemap.
-
 User-agent: *
 Allow: /
 Disallow: /assets/
 
-# Crawlers IA génératifs — autorisés explicitement (GEO)
+# Crawlers d'IA générative : autorisés explicitement (GEO)
+
 User-agent: GPTBot
 Allow: /
 
@@ -34,4 +31,4 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
-Sitemap: https://VOTRE-DOMAINE.ma/sitemap.xml
+Sitemap: https://ambulancetamuda.vercel.app/sitemap.xml

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { CtaBand, FaqList } from "@/components/blocks";
-import { faqs, pageMeta } from "@/lib/site";
+import { CtaBand, FaqList, JsonLd } from "@/components/blocks";
+import { faqs, pageMeta, breadcrumbJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/faq")({
   head: () =>
@@ -15,6 +15,12 @@ export const Route = createFileRoute("/_site/faq")({
 function FaqPage() {
   return (
     <main id="contenu">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Accueil", url: "/" },
+          { name: "FAQ", url: "/faq" },
+        ])}}
+      />
       <header className="wrap py-16">
         <p className="eyebrow">FAQ</p>
         <h1 className="display mt-3 max-w-3xl text-5xl text-navy md:text-6xl">

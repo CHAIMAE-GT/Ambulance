@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { CtaBand, JsonLd, MapBlock } from "@/components/blocks";
-import { businessJsonLd, pageMeta } from "@/lib/site";
+import { businessJsonLd, pageMeta, breadcrumbJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/zone-intervention")({
   head: () =>
@@ -15,6 +15,12 @@ export const Route = createFileRoute("/_site/zone-intervention")({
 function Zone() {
   return (
     <main id="contenu">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Accueil", url: "/" },
+          { name: "Zone d'intervention", url: "/zone-intervention" },
+        ])}}
+      />
       <JsonLd data={businessJsonLd()} />
       <header className="relative isolate overflow-hidden bg-navy text-white">
         <img

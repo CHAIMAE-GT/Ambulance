@@ -5,6 +5,10 @@ import { fileURLToPath } from "node:url";
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
+// URL provisoire tant que le domaine propre n'est pas acheté.
+// Après achat : définir SITE_URL dans Vercel (ou site.config.json) puis redéployer.
+const FALLBACK_SITE_URL = "https://ambulancetamuda.vercel.app";
+
 export const sitemapPaths = [
   "/",
   "/a-propos",
@@ -50,9 +54,36 @@ export function configuredSiteUrl(value) {
   return value.trim() ? normalizeSiteUrl(value) : null;
 }
 
+// Priorité : variable d'environnement SITE_URL, puis site.config.json, puis défaut.
+export function resolveSiteUrl(configValue) {
+  const fromEnv = typeof process.env.SITE_URL === "string" ? process.env.SITE_URL.trim() : "";
+  if (fromEnv) return normalizeSiteUrl(fromEnv);
+  if (typeof configValue === "string" && configValue.trim()) return normalizeSiteUrl(configValue);
+  return FALLBACK_SITE_URL;
+}
+
+const IA_CRAWLERS = [
+  "GPTBot",
+  "OAI-SearchBot",
+  "ChatGPT-User",
+  "PerplexityBot",
+  "Perplexity-User",
+  "Google-Extended",
+  "ClaudeBot",
+  "Applebot-Extended",
+  "Bytespider",
+];
+
 export function renderRobotsTxt(siteUrl) {
   const origin = siteUrl ? normalizeSiteUrl(siteUrl) : null;
-  return `User-agent: *\nAllow: /\n${origin ? `\nSitemap: ${origin}/sitemap.xml\n` : ""}`;
+  const lines = ["User-agent: *", "Allow: /", "Disallow: /assets/", "", "# Crawlers d'IA générative : autorisés explicitement (GEO)"];
+  for (const bot of IA_CRAWLERS) {
+    lines.push("", `User-agent: ${bot}`, "Allow: /");
+  }
+  if (origin) {
+    lines.push("", `Sitemap: ${origin}/sitemap.xml`);
+  }
+  return `${lines.join("\n")}\n`;
 }
 
 export function renderSitemap(siteUrl, paths = sitemapPaths) {
@@ -64,8 +95,9 @@ export function renderSitemap(siteUrl, paths = sitemapPaths) {
     throw new TypeError("Sitemap paths must be unique absolute paths.");
   }
 
+  const lastmod = new Date().toISOString().slice(0, 10);
   const urls = origin
-    ? paths.map((path) => `  <url><loc>${origin}${path}</loc></url>`).join("\n")
+    ? paths.map((path) => `  <url><loc>${origin}${path}</loc><lastmod>${lastmod}</lastmod></url>`).join("\n")
     : "  <!-- Public domain pending confirmation; configure site.config.json to publish sitemap URLs. -->";
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
 }
@@ -78,12 +110,16 @@ export function updateLlmsSite(content, siteUrl) {
     .filter((line) => !/^Site:/i.test(line) && !/^Domaine public\s*:/i.test(line));
   while (lines[1] === "") lines.splice(1, 1);
   lines.splice(1, 0, origin ? `Site: ${origin}` : "Domaine public : à confirmer.", "");
-  return `${lines.join("\n")}\n`;
+  let out = `${lines.join("\n")}\n`;
+  if (origin) {
+    out = out.split("https://VOTRE-DOMAINE.ma").join(origin);
+  }
+  return out;
 }
 
 export function syncSeoFiles(root = projectRoot) {
   const config = JSON.parse(readFileSync(join(root, "site.config.json"), "utf8"));
-  const siteUrl = configuredSiteUrl(config.siteUrl);
+  const siteUrl = resolveSiteUrl(config.siteUrl);
   const publicDir = join(root, "public");
   const llmsPath = join(publicDir, "llms.txt");
   const llms = readFileSync(llmsPath, "utf8");
@@ -97,7 +133,5 @@ export function syncSeoFiles(root = projectRoot) {
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const siteUrl = syncSeoFiles();
-  console.log(
-    `[seo] Synchronized robots.txt, sitemap.xml and llms.txt${siteUrl ? ` for ${siteUrl}` : " (public domain pending confirmation)"}.`,
-  );
+  console.log(`[seo] Synchronized robots.txt, sitemap.xml and llms.txt for ${siteUrl}.`);
 }

@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { CtaBand, FaqList, JsonLd, MapBlock, Phones } from "@/components/blocks";
-import { businessJsonLd, company, faqs, pageMeta, reasons, services, steps } from "@/lib/site";
+import { businessJsonLd, company, faqs, pageMeta, reasons, services, steps, websiteJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/")({
   head: () =>
@@ -9,6 +9,7 @@ export const Route = createFileRoute("/_site/")({
       "Ambulance à Tétouan | Transport sanitaire | TAMUDA INJAD",
       "TAMUDA INJAD, ambulance et transport sanitaire à Tétouan. Intervention 24h/24, accompagnement médical, transfert hospitalier, urgences et secours. Avenue Hassan II, Riad Ouchak.",
       "/",
+      [{ rel: "preload", as: "image", href: "/photos/ville.webp" }],
     ),
   component: Home,
 });
@@ -17,6 +18,7 @@ function Home() {
   return (
     <main id="contenu">
       <JsonLd data={businessJsonLd()} />
+      <JsonLd data={websiteJsonLd()} />
       <section className="relative isolate min-h-[88vh] overflow-hidden bg-navy text-white">
         <img
           src="/photos/ville.jpg"

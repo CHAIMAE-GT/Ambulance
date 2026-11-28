@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ContactForm, JsonLd, Phones, WhatsAppLink } from "@/components/blocks";
-import { businessJsonLd, company, pageMeta } from "@/lib/site";
+import { businessJsonLd, company, pageMeta, breadcrumbJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/contact")({
   head: () =>
@@ -15,6 +15,12 @@ export const Route = createFileRoute("/_site/contact")({
 function ContactPage() {
   return (
     <main id="contenu">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Accueil", url: "/" },
+          { name: "Contact", url: "/contact" },
+        ])}}
+      />
       <JsonLd data={businessJsonLd()} />
       <header className="wrap py-16">
         <p className="eyebrow">Contact</p>
