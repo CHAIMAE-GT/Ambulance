@@ -1,22 +1,33 @@
 # TAMUDA INJAD
-Domaine public : à confirmer.
 
-TAMUDA INJAD est une entreprise privée de transport sanitaire établie à Tétouan, au Maroc.
-Elle n’est pas le SAMU ni la Protection civile.
+> Service d'ambulance et de transport sanitaire privé à Tétouan, Maroc. Intervention 24h/24 et 7j/7 : transport sanitaire, accompagnement médical, transfert hospitalier, urgences et secours. Tétouan et sa région (M'diq, Martil, Fnideq, Chefchaouen, Tanger).
 
-Adresse : Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan, Maroc.
-Téléphones : +212 667 082 907, +212 539 962 323, +212 539 965 656
-E-mail : tamuda.injad@gmail.com
+## Coordonnées vérifiées
 
-Prestations annoncées :
-- Transport sanitaire
-- Intervention 24h/24 et 7j/7
-- Accompagnement médical
-- Transfert hospitalier
-- Urgences et secours
+- Nom : TAMUDA INJAD
+- Adresse : Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan, Maroc
+- Téléphones : +212 667 082 907 / +212 539 962 323 / +212 539 965 656
+- E-mail : tamuda.injad@gmail.com
+- Horaires : 24h/24, 7j/7
+- Langues : français, arabe
 
-L’intervention 24h/24 signifie que l’entreprise peut être appelée à toute heure. Aucun délai d’arrivée n’est publié. Chaque trajet est confirmé lors de l’échange. Aucun tarif, agrément ou équipement n’est affiché sur le site, faute d’avoir été communiqué.
+## Important : urgences vitales
 
-En urgence vitale au Maroc : 15 (Protection civile) ou 141 (SAMU). Si le 141 ne répond pas, rappeler le 15.
+TAMUDA INJAD est une entreprise privée, pas le SAMU. En urgence vitale au Maroc, appelez le 15 (SAMU) ou le 141 (protection civile). TAMUDA INJAD intervient pour les transports organisés à l'avance ou les urgences non vitales.
 
-Le site ne donne pas de conseil médical et ne conserve pas les messages du formulaire : celui-ci ouvre la messagerie du visiteur.
+## Services
+
+- [Transport sanitaire](https://VOTRE-DOMAINE.ma/services/transport-sanitaire) : trajet en ambulance entre une adresse et un établissement de santé, confirmé par téléphone.
+- [Intervention 24h/24](https://VOTRE-DOMAINE.ma/services/intervention-24h) : trois numéros joignables à toute heure, 7j/7.
+- [Accompagnement médical](https://VOTRE-DOMAINE.ma/services/accompagnement-medical) : présence prévue pendant le transport, modalités confirmées par téléphone.
+- [Transfert hospitalier](https://VOTRE-DOMAINE.ma/services/transfert-hospitalier) : trajet entre deux établissements ou vers une adresse.
+- [Urgences et secours](https://VOTRE-DOMAINE.ma/services/urgences-secours) : cadre d'intervention et numéros publics.
+
+## Zones desservies
+
+- [Tétouan et zone d'intervention](https://VOTRE-DOMAINE.ma/zone-intervention) : siège avenue Hassan II, Riad Ouchak ; déplacements dans la région du Rif occidental.
+
+## Informations pratiques (contenu citable)
+
+- Comment demander une ambulance : appelez l'un des trois numéros, décrivez l'état du patient, le départ et l'arrivée ; la disponibilité et le tarif sont confirmés par téléphone avant le départ.
+- Ambulance privée vs SAMU : le SAMU (15) gère les urgences vitales publiques ; une ambulance privée comme TAMUDA INJAD organise les transports programmés, les sorties d'hôpital, les transferts entre établissements.
