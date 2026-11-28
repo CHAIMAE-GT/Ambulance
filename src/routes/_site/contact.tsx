@@ -19,7 +19,7 @@ function ContactPage() {
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },
           { name: "Contact", url: "/contact" },
-        ])}}
+        ])}
       />
       <JsonLd data={businessJsonLd()} />
       <header className="wrap py-16">

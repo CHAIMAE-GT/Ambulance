@@ -540,7 +540,7 @@ export function pageMeta(
   title: string,
   description: string,
   path: string,
-  extraLinks: { rel: string } & Record<string, string>[] = [],
+  extraLinks: (Record<string, string> & { rel: string })[] = [],
 ) {
   const canonical = new URL(path, `${siteUrl}/`).href;
   const ogImage = absolute("/photos/ville.jpg");

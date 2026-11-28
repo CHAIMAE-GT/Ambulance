@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CtaBand, JsonLd } from "@/components/blocks";
+import { CtaBand, JsonLd, SmartImg } from "@/components/blocks";
 import { pageMeta, services, breadcrumbJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/services/")({
@@ -19,7 +19,7 @@ function ServicesIndex() {
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },
           { name: "Services", url: "/services" },
-        ])}}
+        ])}
       />
       <header className="wrap py-16">
         <p className="eyebrow">Nos services</p>
@@ -39,7 +39,7 @@ function ServicesIndex() {
             params={{ slug: service.slug }}
             className="card grid overflow-hidden transition hover:-translate-y-1 md:grid-cols-5"
           >
-            <img
+            <SmartImg
               src={service.image}
               alt={service.imageAlt}
               className="h-56 w-full object-cover md:col-span-2 md:h-full"

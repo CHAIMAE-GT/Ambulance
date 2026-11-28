@@ -154,6 +154,10 @@
     color: var(--color-navy);
     list-style: none;
   }
+  .faq summary h3 {
+    font: inherit;
+    margin: 0;
+  }
   .faq summary::-webkit-details-marker {
     display: none;
   }

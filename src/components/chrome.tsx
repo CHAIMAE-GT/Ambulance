@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
 import { Menu, X, ChevronDown, Phone } from "lucide-react";
 import { company, services } from "@/lib/site";
-import { WhatsAppLink } from "@/components/blocks";
+import { WhatsAppLink, SmartImg } from "@/components/blocks";
 
 const links = [
   { to: "/", label: "Accueil" },
@@ -52,7 +52,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
       <div className="wrap flex items-center gap-4 py-2.5">
         <Link to="/" className="shrink-0" aria-label="TAMUDA INJAD, accueil">
-          <img src="/images/logo.png" alt="Logo TAMUDA INJAD" className="h-14 w-auto" width={120} height={106} />
+          <SmartImg src="/images/logo.png" alt="Logo TAMUDA INJAD" className="h-14 w-auto" width={120} height={106} />
         </Link>
         <nav className="ml-auto hidden items-center gap-1 lg:flex" aria-label="Navigation principale">
           <Link
@@ -174,7 +174,7 @@ export function SiteFooter() {
       <div className="wrap grid gap-10 py-14 md:grid-cols-12">
         <div className="md:col-span-4">
           <div className="inline-block rounded-2xl bg-white p-3">
-            <img src="/images/logo.png" alt="Logo TAMUDA INJAD" className="h-20 w-auto" width={160} height={142} />
+            <SmartImg src="/images/logo.png" alt="Logo TAMUDA INJAD" className="h-20 w-auto" width={160} height={142} />
           </div>
           <p className="mt-4 max-w-sm text-sm text-white/80">
             Transport sanitaire à Tétouan. Les photographies du site illustrent la ville ou un habitacle

@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { CtaBand, JsonLd, MapBlock } from "@/components/blocks";
+import { CtaBand, JsonLd, MapBlock, SmartImg } from "@/components/blocks";
 import { businessJsonLd, pageMeta, breadcrumbJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/zone-intervention")({
@@ -19,11 +19,11 @@ function Zone() {
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },
           { name: "Zone d'intervention", url: "/zone-intervention" },
-        ])}}
+        ])}
       />
       <JsonLd data={businessJsonLd()} />
       <header className="relative isolate overflow-hidden bg-navy text-white">
-        <img
+        <SmartImg
           src="/photos/kasbah.jpg"
           alt=""
           className="absolute inset-0 h-full w-full object-cover opacity-50"
@@ -79,7 +79,7 @@ function Zone() {
       </section>
       <div className="wrap grid gap-4 py-12 md:grid-cols-3">
         <figure data-reveal>
-          <img
+          <SmartImg
             src="/photos/medina.jpg"
             alt="Ruelle de la médina de Tétouan"
             className="h-72 w-full rounded-2xl object-cover"
@@ -91,7 +91,7 @@ function Zone() {
           <figcaption className="mt-2 text-xs text-muted">Médina de Tétouan. Photo illustrative.</figcaption>
         </figure>
         <figure data-reveal>
-          <img
+          <SmartImg
             src="/photos/ville.jpg"
             alt="Tétouan et le Rif"
             className="h-72 w-full rounded-2xl object-cover"
@@ -103,7 +103,7 @@ function Zone() {
           <figcaption className="mt-2 text-xs text-muted">La ville et les montagnes. Photo illustrative.</figcaption>
         </figure>
         <figure data-reveal>
-          <img
+          <SmartImg
             src="/photos/nuit.jpg"
             alt="Tétouan de nuit"
             className="h-72 w-full rounded-2xl object-cover"

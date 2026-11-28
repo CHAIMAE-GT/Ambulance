@@ -1,3 +1,4 @@
+import type { ImgHTMLAttributes } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, MessageCircle, Navigation } from "lucide-react";
 import { useState, type FormEvent } from "react";
@@ -15,6 +16,16 @@ import {
 
 export function JsonLd({ data }: { data: unknown }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
+}
+
+export function SmartImg(props: ImgHTMLAttributes<HTMLImageElement>) {
+  const webp = typeof props.src === "string" ? props.src.replace(/\.(jpe?g|png)$/i, ".webp") : undefined;
+  return (
+    <picture className="contents">
+      {webp ? <source type="image/webp" srcSet={webp} /> : null}
+      <img {...props} />
+    </picture>
+  );
 }
 
 export function Phones({ light = false }: { light?: boolean }) {
@@ -75,7 +86,7 @@ export function Photo({
 }) {
   return (
     <figure className={className}>
-      <img
+      <SmartImg
         src={src}
         alt={alt}
         width={width}
@@ -96,7 +107,9 @@ export function FaqList({ items }: { items: Faq[] }) {
       <JsonLd data={faqJsonLd(items)} />
       {items.map((item) => (
         <details key={item.q}>
-          <summary>{item.q}</summary>
+          <summary>
+            <h3 className="faq-question">{item.q}</h3>
+          </summary>
           <div className="answer">
             <p>{item.a}</p>
             {item.to && item.toLabel ? (
@@ -218,7 +231,7 @@ export function ServiceBody({ service }: { service: Service }) {
         />
       ) : null}
       <header className="relative isolate overflow-hidden bg-navy text-white">
-        <img
+        <SmartImg
           src={service.image}
           alt=""
           className="absolute inset-0 h-full w-full object-cover opacity-45"
@@ -280,7 +293,7 @@ export function ServiceBody({ service }: { service: Service }) {
         </div>
         <aside className="lg:col-span-5">
           <div className="card sticky top-28 overflow-hidden" data-reveal>
-            <img
+            <SmartImg
               src={service.image}
               alt={service.imageAlt}
               className="aspect-4/3 w-full object-cover"

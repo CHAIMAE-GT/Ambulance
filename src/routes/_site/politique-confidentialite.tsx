@@ -19,7 +19,7 @@ function Privacy() {
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },
           { name: "Politique de confidentialité", url: "/politique-confidentialite" },
-        ])}}
+        ])}
       />
       <p className="eyebrow">Informations</p>
       <h1 className="display mt-3 text-5xl text-navy">Confidentialité</h1>

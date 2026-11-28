@@ -19,7 +19,7 @@ function Mentions() {
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },
           { name: "Mentions légales", url: "/mentions-legales" },
-        ])}}
+        ])}
       />
       <p className="eyebrow">Informations</p>
       <h1 className="display mt-3 text-5xl text-navy">Mentions légales</h1>

@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CtaBand, JsonLd, Phones } from "@/components/blocks";
+import { CtaBand, JsonLd, Phones, SmartImg } from "@/components/blocks";
 import { businessJsonLd, company, pageMeta, services, breadcrumbJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/a-propos")({
@@ -19,7 +19,7 @@ function About() {
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },
           { name: "À propos", url: "/a-propos" },
-        ])}}
+        ])}
       />
       <JsonLd data={businessJsonLd()} />
       <header className="bg-white">
@@ -33,7 +33,7 @@ function About() {
               l’immeuble Mtalssi, n° 2, avenue Hassan II, quartier Riad Ouchak.
             </p>
           </div>
-          <img
+          <SmartImg
             src="/photos/palais.jpg"
             alt="Architecture blanche et palmiers à Tétouan."
             width={1600}

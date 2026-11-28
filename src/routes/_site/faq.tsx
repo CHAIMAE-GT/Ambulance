@@ -19,7 +19,7 @@ function FaqPage() {
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },
           { name: "FAQ", url: "/faq" },
-        ])}}
+        ])}
       />
       <header className="wrap py-16">
         <p className="eyebrow">FAQ</p>

@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
-import { CtaBand, FaqList, JsonLd, MapBlock, Phones } from "@/components/blocks";
+import { CtaBand, FaqList, JsonLd, MapBlock, Phones, SmartImg } from "@/components/blocks";
 import { businessJsonLd, company, faqs, pageMeta, reasons, services, steps, websiteJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/")({
@@ -20,7 +20,7 @@ function Home() {
       <JsonLd data={businessJsonLd()} />
       <JsonLd data={websiteJsonLd()} />
       <section className="relative isolate min-h-[88vh] overflow-hidden bg-navy text-white">
-        <img
+        <SmartImg
           src="/photos/ville.jpg"
           alt="Tétouan et les montagnes du Rif, vue depuis la ville."
           width={1280}
@@ -56,7 +56,7 @@ function Home() {
       <section className="wrap grid items-center gap-10 py-20 lg:grid-cols-12" aria-labelledby="intro">
         <div className="lg:col-span-5" data-reveal>
           <div className="card inline-block p-6">
-            <img
+            <SmartImg
               src="/images/logo.png"
               alt="Logo TAMUDA INJAD, ambulance et montagnes"
               width={280}
@@ -106,7 +106,7 @@ function Home() {
                 data-reveal
                 className={`card group overflow-hidden transition duration-200 hover:-translate-y-1 ${index === 0 ? "md:col-span-2 md:grid md:grid-cols-2" : ""}`}
               >
-                <img
+                <SmartImg
                   src={service.image}
                   alt={service.imageAlt}
                   loading="lazy"
