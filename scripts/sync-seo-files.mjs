@@ -85,12 +85,11 @@ const IA_CRAWLERS = [
   "Google-Extended",
   "ClaudeBot",
   "Applebot-Extended",
-  "Bytespider",
 ];
 
 export function renderRobotsTxt(siteUrl) {
   const origin = siteUrl ? normalizeSiteUrl(siteUrl) : null;
-  const lines = ["User-agent: *", "Allow: /", "Disallow: /assets/", "", "# Crawlers d'IA générative : autorisés explicitement (GEO)"];
+  const lines = ["User-agent: *", "Allow: /", "", "# Crawlers d'IA générative : autorisés explicitement (GEO)"];
   for (const bot of IA_CRAWLERS) {
     lines.push("", `User-agent: ${bot}`, "Allow: /");
   }
