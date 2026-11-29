@@ -1891,12 +1891,14 @@ export function pageMeta(
   if (isAr) {
     const frHref = new URL(frPath, `${siteUrl}/`).href;
     links.push(
+      { rel: "alternate", hreflang: "ar", href: canonical },
       { rel: "alternate", hreflang: "fr", href: frHref },
       { rel: "alternate", hreflang: "x-default", href: frHref },
     );
   } else if (AR_PATHS.has(arPath)) {
     const arHref = new URL(arPath, `${siteUrl}/`).href;
     links.push(
+      { rel: "alternate", hreflang: "fr", href: canonical },
       { rel: "alternate", hreflang: "ar", href: arHref },
       { rel: "alternate", hreflang: "x-default", href: canonical },
     );

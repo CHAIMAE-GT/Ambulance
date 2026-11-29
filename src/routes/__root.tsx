@@ -1,4 +1,4 @@
-import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
+import { createRootRoute, HeadContent, Outlet, Scripts, useLocation } from "@tanstack/react-router";
 import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
@@ -17,7 +17,6 @@ export const Route = createRootRoute({
       { name: "theme-color", content: "#203566" },
       { name: "geo.placename", content: "Tétouan" },
       { name: "geo.region", content: "MA-01" },
-      { name: "robots", content: "index, follow" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
@@ -28,8 +27,15 @@ export const Route = createRootRoute({
       { rel: "apple-touch-icon", href: "/__grok/icon-180.png" },
     ],
   }),
-  component: () => (
-    <html lang="fr" suppressHydrationWarning>
+  component: RootDocument,
+});
+
+function RootDocument() {
+  const { pathname } = useLocation();
+  const isAr = pathname === "/ar" || pathname.startsWith("/ar/");
+
+  return (
+    <html lang={isAr ? "ar" : "fr"} dir={isAr ? "rtl" : "ltr"} suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>
@@ -41,5 +47,5 @@ export const Route = createRootRoute({
         <Scripts />
       </body>
     </html>
-  ),
-});
+  );
+}
