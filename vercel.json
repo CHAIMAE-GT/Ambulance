@@ -1,6 +1,11 @@
 {
   "buildCommand": "npm run build",
   "installCommand": "npm install --omit=dev --no-audit --no-fund",
+  "redirects": [
+    { "source": "/services/", "destination": "/services", "statusCode": 301 },
+    { "source": "/services/:slug/", "destination": "/services/:slug", "statusCode": 301 },
+    { "source": "/ar/", "destination": "/ar", "statusCode": 301 }
+  ],
   "headers": [
     {
       "source": "/(.*)",
