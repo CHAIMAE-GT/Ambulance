@@ -112,12 +112,11 @@ function main(argv) {
   }
   const env = mergeAppEnv(readAppEnv(projectRoot()), process.env);
   const isWindows = process.platform === "win32";
-  const child = isWindows
-    ? spawn("cmd.exe", ["/d", "/s", "/c", command, ...args], {
-        stdio: "inherit",
-        env,
-      })
-    : spawn(command, args, { stdio: "inherit", env });
+  const options = { stdio: "inherit", env };
+  const isWindowsScript = isWindows && !/\.(?:exe|com)$/i.test(command);
+  const child = isWindowsScript
+    ? spawn("cmd.exe", ["/d", "/s", "/c", command, ...args], options)
+    : spawn(command, args, options);
   // The dev server is long-running and is stopped by signalling this wrapper.
   for (const signal of ["SIGINT", "SIGTERM", "SIGHUP"]) {
     process.on(signal, () => child.kill(signal));
