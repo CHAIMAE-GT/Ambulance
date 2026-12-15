@@ -106,6 +106,14 @@ function createNeonSql(): Promise<Sql> {
 }
 
 async function createPgliteSql(): Promise<Sql> {
+  // Un build de production sans DATABASE_URL n'a pas de fichier système
+  // persistant : le bundle Nitro n'embarque même pas `pglite.data`. Mieux vaut
+  // une erreur claire qu'une promesse de base de données intenable.
+  if (process.env.NODE_ENV === "production") {
+    throw new Error(
+      "DATABASE_URL is required in production: the embedded PGLite fallback has no persistent storage there.",
+    );
+  }
   // Embedded Postgres, imported on demand so it never loads on the Neon path.
   // One in-memory instance per process, shared across HMR module instances, so
   // data survives source edits (it resets on dev-server restart).
@@ -229,10 +237,17 @@ export function ensureDbReady(): Promise<void> {
 const globalBoot = globalThis as typeof globalThis & {
   __pgBootstrapPromise__?: Promise<void>;
 };
-if (typeof window === "undefined" && dbSource === "pglite") {
+const shouldBootstrapPglite =
+  typeof window === "undefined" && dbSource === "pglite" && process.env.NODE_ENV !== "production";
+
+if (shouldBootstrapPglite) {
+  // Ne JAMAIS relancer l'erreur ici : ce bootstrap tourne au chargement du
+  // module, et un rejet non géré tue le processus Node. Constaté sur un build
+  // de production sans DATABASE_URL (le fichier `pglite.data` n'est pas embarqué
+  // par le bundle Nitro) : toutes les pages tombaient en 500. L'échec est
+  // journalisé, l'appelant reçoit son erreur via getSql() et la traite.
   globalBoot.__pgBootstrapPromise__ ??= ensureDbReady().catch((err) => {
     globalBoot.__pgBootstrapPromise__ = undefined;
     console.error("[db] PGLite bootstrap failed:", err);
-    throw err;
   });
 }

@@ -1,6 +1,6 @@
 import { redirect } from "@tanstack/react-router";
 
-export function bounce(to: "/faq" | "/contact" | "/a-propos" | "/avis") {
+export function bounce(to: "/faq" | "/contact" | "/a-propos" | "/avis" | "/services") {
   throw redirect({ to, replace: true, statusCode: 301 });
 }
 

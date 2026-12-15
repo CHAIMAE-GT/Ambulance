@@ -32,9 +32,11 @@ function adminKey(token: string): Uint8Array {
 
 /** `true` quand un stockage durable existe pour les avis. */
 export function reviewsStorageReady(): boolean {
-  // Sans DATABASE_URL, le repli PGLite vit en mémoire par instance : les avis
-  // seraient perdus au redéploiement. On préfère le dire que les encaisser.
-  return dbSource === "neon" || !process.env.VERCEL;
+  // Sans DATABASE_URL, le repli PGLite vit en mémoire par instance (et n'existe
+  // pas du tout dans un build de production) : les avis seraient perdus. On
+  // préfère l'annoncer au visiteur que d'encaisser des avis fantômes.
+  if (dbSource === "neon") return true;
+  return process.env.NODE_ENV !== "production" && !process.env.VERCEL;
 }
 
 export function reviewsAdminConfigured(): boolean {
@@ -82,6 +84,17 @@ function toPublic(row: ReviewRow): PublicReview {
 
 export async function listApprovedReviews(lang: "fr" | "ar", limit = 24): Promise<PublicReview[]> {
   if (!reviewsStorageReady()) return [];
+  try {
+    return await readApprovedReviews(lang, limit);
+  } catch (error) {
+    // Une base indisponible ne doit pas casser la page : la liste reste vide et
+    // le formulaire affiche son message. L'erreur part dans les journaux.
+    console.error("[avis] lecture impossible", error);
+    return [];
+  }
+}
+
+async function readApprovedReviews(lang: "fr" | "ar", limit: number): Promise<PublicReview[]> {
   const sql = await getSql();
   const rows = await sql<ReviewRow>`
     select id, created_at, lang, display_name, rating, comment, service, show_name, status, moderation_note
@@ -118,7 +131,13 @@ export async function submitReview(
   if (!checkReviewContent(comment, displayName).ok) return { ok: false, code: "invalid" };
 
   const submitterHash = hashSubmitter(identity.ip, identity.userAgent);
-  const sql = await getSql();
+  let sql;
+  try {
+    sql = await getSql();
+  } catch (error) {
+    console.error("[avis] base indisponible", error);
+    return { ok: false, code: "storage_unavailable" };
+  }
 
   // 4. Limitation d'envoi par visiteur, sur une heure glissante.
   const recent = await sql<{ count: number }>`
