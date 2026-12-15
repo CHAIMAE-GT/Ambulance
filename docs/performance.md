@@ -8,8 +8,8 @@ Outil : `scripts/measure-cwv.mjs` (Playwright + Chromium, `PerformanceObserver` 
 
 | Indicateur | Avant (site en ligne, commit `54d752c`) | Après (build de la branche) | Écart |
 | --- | --- | --- | --- |
-| LCP | **4 816 ms** | **2 260 ms** | −53 % |
-| FCP | 1 696 ms | 680 ms | −60 % |
+| LCP | **4 816 ms** | **2 196 ms** | −54 % |
+| FCP | 1 696 ms | 632 ms | −63 % |
 | CLS | 0,017 | 0,017 | inchangé |
 | Poids transféré | **141,16 Mo** | **3,29 Mo** | −97,7 % |
 | Requêtes | 17 | 23 | +6 |
