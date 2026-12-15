@@ -16,6 +16,7 @@ import { Route as SiteAmbulanceFnideqRouteImport } from './routes/_site/ambulanc
 import { Route as SiteAmbulanceMartilRouteImport } from './routes/_site/ambulance-martil'
 import { Route as SiteAmbulanceMdiqRouteImport } from './routes/_site/ambulance-mdiq'
 import { Route as SiteArRouteImport } from './routes/_site/ar'
+import { Route as SiteAvisRouteImport } from './routes/_site/avis'
 import { Route as SiteBlogRouteImport } from './routes/_site/blog'
 import { Route as SiteContactRouteImport } from './routes/_site/contact'
 import { Route as SiteFaqRouteImport } from './routes/_site/faq'
@@ -24,7 +25,9 @@ import { Route as SitePolitiqueConfidentialiteRouteImport } from './routes/_site
 import { Route as SiteTarifsDevisRouteImport } from './routes/_site/tarifs-devis'
 import { Route as SiteTemoignagesRouteImport } from './routes/_site/temoignages'
 import { Route as SiteZoneInterventionRouteImport } from './routes/_site/zone-intervention'
+import { Route as AdminAvisRouteImport } from './routes/admin/avis'
 import { Route as SiteArIndexRouteImport } from './routes/_site/ar/index'
+import { Route as SiteArAvisRouteImport } from './routes/_site/ar/avis'
 import { Route as SiteArContactRouteImport } from './routes/_site/ar/contact'
 import { Route as SiteArFaqRouteImport } from './routes/_site/ar/faq'
 import { Route as SiteBlogIndexRouteImport } from './routes/_site/blog/index'
@@ -75,6 +78,11 @@ const SiteArRoute = SiteArRouteImport.update({
   path: '/ar',
   getParentRoute: () => SiteRoute,
 } as any)
+const SiteAvisRoute = SiteAvisRouteImport.update({
+  id: '/avis',
+  path: '/avis',
+  getParentRoute: () => SiteRoute,
+} as any)
 const SiteBlogRoute = SiteBlogRouteImport.update({
   id: '/blog',
   path: '/blog',
@@ -116,9 +124,19 @@ const SiteZoneInterventionRoute = SiteZoneInterventionRouteImport.update({
   path: '/zone-intervention',
   getParentRoute: () => SiteRoute,
 } as any)
+const AdminAvisRoute = AdminAvisRouteImport.update({
+  id: '/admin/avis',
+  path: '/admin/avis',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SiteArIndexRoute = SiteArIndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => SiteArRoute,
+} as any)
+const SiteArAvisRoute = SiteArAvisRouteImport.update({
+  id: '/avis',
+  path: '/avis',
   getParentRoute: () => SiteArRoute,
 } as any)
 const SiteArContactRoute = SiteArContactRouteImport.update({
@@ -211,6 +229,7 @@ export interface FileRoutesByFullPath {
   '/ambulance-martil': typeof SiteAmbulanceMartilRoute
   '/ambulance-mdiq': typeof SiteAmbulanceMdiqRoute
   '/ar': typeof SiteArRouteWithChildren
+  '/avis': typeof SiteAvisRoute
   '/blog': typeof SiteBlogRouteWithChildren
   '/contact': typeof SiteContactRoute
   '/faq': typeof SiteFaqRoute
@@ -219,6 +238,8 @@ export interface FileRoutesByFullPath {
   '/tarifs-devis': typeof SiteTarifsDevisRoute
   '/temoignages': typeof SiteTemoignagesRoute
   '/zone-intervention': typeof SiteZoneInterventionRoute
+  '/admin/avis': typeof AdminAvisRoute
+  '/ar/avis': typeof SiteArAvisRoute
   '/ar/contact': typeof SiteArContactRoute
   '/ar/faq': typeof SiteArFaqRoute
   '/blog/$': typeof SiteBlogSplatRoute
@@ -241,6 +262,7 @@ export interface FileRoutesByTo {
   '/ambulance-fnideq': typeof SiteAmbulanceFnideqRoute
   '/ambulance-martil': typeof SiteAmbulanceMartilRoute
   '/ambulance-mdiq': typeof SiteAmbulanceMdiqRoute
+  '/avis': typeof SiteAvisRoute
   '/contact': typeof SiteContactRoute
   '/faq': typeof SiteFaqRoute
   '/mentions-legales': typeof SiteMentionsLegalesRoute
@@ -248,7 +270,9 @@ export interface FileRoutesByTo {
   '/tarifs-devis': typeof SiteTarifsDevisRoute
   '/temoignages': typeof SiteTemoignagesRoute
   '/zone-intervention': typeof SiteZoneInterventionRoute
+  '/admin/avis': typeof AdminAvisRoute
   '/': typeof SiteIndexRoute
+  '/ar/avis': typeof SiteArAvisRoute
   '/ar/contact': typeof SiteArContactRoute
   '/ar/faq': typeof SiteArFaqRoute
   '/blog/$': typeof SiteBlogSplatRoute
@@ -274,6 +298,7 @@ export interface FileRoutesById {
   '/_site/ambulance-martil': typeof SiteAmbulanceMartilRoute
   '/_site/ambulance-mdiq': typeof SiteAmbulanceMdiqRoute
   '/_site/ar': typeof SiteArRouteWithChildren
+  '/_site/avis': typeof SiteAvisRoute
   '/_site/blog': typeof SiteBlogRouteWithChildren
   '/_site/contact': typeof SiteContactRoute
   '/_site/faq': typeof SiteFaqRoute
@@ -282,7 +307,9 @@ export interface FileRoutesById {
   '/_site/tarifs-devis': typeof SiteTarifsDevisRoute
   '/_site/temoignages': typeof SiteTemoignagesRoute
   '/_site/zone-intervention': typeof SiteZoneInterventionRoute
+  '/admin/avis': typeof AdminAvisRoute
   '/_site/': typeof SiteIndexRoute
+  '/_site/ar/avis': typeof SiteArAvisRoute
   '/_site/ar/contact': typeof SiteArContactRoute
   '/_site/ar/faq': typeof SiteArFaqRoute
   '/_site/blog/$': typeof SiteBlogSplatRoute
@@ -309,6 +336,7 @@ export interface FileRouteTypes {
     | '/ambulance-martil'
     | '/ambulance-mdiq'
     | '/ar'
+    | '/avis'
     | '/blog'
     | '/contact'
     | '/faq'
@@ -317,6 +345,8 @@ export interface FileRouteTypes {
     | '/tarifs-devis'
     | '/temoignages'
     | '/zone-intervention'
+    | '/admin/avis'
+    | '/ar/avis'
     | '/ar/contact'
     | '/ar/faq'
     | '/blog/$'
@@ -339,6 +369,7 @@ export interface FileRouteTypes {
     | '/ambulance-fnideq'
     | '/ambulance-martil'
     | '/ambulance-mdiq'
+    | '/avis'
     | '/contact'
     | '/faq'
     | '/mentions-legales'
@@ -346,7 +377,9 @@ export interface FileRouteTypes {
     | '/tarifs-devis'
     | '/temoignages'
     | '/zone-intervention'
+    | '/admin/avis'
     | '/'
+    | '/ar/avis'
     | '/ar/contact'
     | '/ar/faq'
     | '/blog/$'
@@ -371,6 +404,7 @@ export interface FileRouteTypes {
     | '/_site/ambulance-martil'
     | '/_site/ambulance-mdiq'
     | '/_site/ar'
+    | '/_site/avis'
     | '/_site/blog'
     | '/_site/contact'
     | '/_site/faq'
@@ -379,7 +413,9 @@ export interface FileRouteTypes {
     | '/_site/tarifs-devis'
     | '/_site/temoignages'
     | '/_site/zone-intervention'
+    | '/admin/avis'
     | '/_site/'
+    | '/_site/ar/avis'
     | '/_site/ar/contact'
     | '/_site/ar/faq'
     | '/_site/blog/$'
@@ -400,6 +436,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   SiteRoute: typeof SiteRouteWithChildren
+  AdminAvisRoute: typeof AdminAvisRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -451,6 +488,13 @@ declare module '@tanstack/react-router' {
       path: '/ar'
       fullPath: '/ar'
       preLoaderRoute: typeof SiteArRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/avis': {
+      id: '/_site/avis'
+      path: '/avis'
+      fullPath: '/avis'
+      preLoaderRoute: typeof SiteAvisRouteImport
       parentRoute: typeof SiteRoute
     }
     '/_site/blog': {
@@ -509,11 +553,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteZoneInterventionRouteImport
       parentRoute: typeof SiteRoute
     }
+    '/admin/avis': {
+      id: '/admin/avis'
+      path: '/admin/avis'
+      fullPath: '/admin/avis'
+      preLoaderRoute: typeof AdminAvisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/_site/ar/': {
       id: '/_site/ar/'
       path: '/'
       fullPath: '/ar/'
       preLoaderRoute: typeof SiteArIndexRouteImport
+      parentRoute: typeof SiteArRoute
+    }
+    '/_site/ar/avis': {
+      id: '/_site/ar/avis'
+      path: '/avis'
+      fullPath: '/ar/avis'
+      preLoaderRoute: typeof SiteArAvisRouteImport
       parentRoute: typeof SiteArRoute
     }
     '/_site/ar/contact': {
@@ -625,6 +683,7 @@ declare module '@tanstack/react-router' {
 }
 
 interface SiteArRouteChildren {
+  SiteArAvisRoute: typeof SiteArAvisRoute
   SiteArContactRoute: typeof SiteArContactRoute
   SiteArFaqRoute: typeof SiteArFaqRoute
   SiteArIndexRoute: typeof SiteArIndexRoute
@@ -633,6 +692,7 @@ interface SiteArRouteChildren {
 }
 
 const SiteArRouteChildren: SiteArRouteChildren = {
+  SiteArAvisRoute: SiteArAvisRoute,
   SiteArContactRoute: SiteArContactRoute,
   SiteArFaqRoute: SiteArFaqRoute,
   SiteArIndexRoute: SiteArIndexRoute,
@@ -665,6 +725,7 @@ interface SiteRouteChildren {
   SiteAmbulanceMartilRoute: typeof SiteAmbulanceMartilRoute
   SiteAmbulanceMdiqRoute: typeof SiteAmbulanceMdiqRoute
   SiteArRoute: typeof SiteArRouteWithChildren
+  SiteAvisRoute: typeof SiteAvisRoute
   SiteBlogRoute: typeof SiteBlogRouteWithChildren
   SiteContactRoute: typeof SiteContactRoute
   SiteFaqRoute: typeof SiteFaqRoute
@@ -690,6 +751,7 @@ const SiteRouteChildren: SiteRouteChildren = {
   SiteAmbulanceMartilRoute: SiteAmbulanceMartilRoute,
   SiteAmbulanceMdiqRoute: SiteAmbulanceMdiqRoute,
   SiteArRoute: SiteArRouteWithChildren,
+  SiteAvisRoute: SiteAvisRoute,
   SiteBlogRoute: SiteBlogRouteWithChildren,
   SiteContactRoute: SiteContactRoute,
   SiteFaqRoute: SiteFaqRoute,
@@ -717,6 +779,7 @@ const SiteRouteWithChildren = SiteRoute._addFileChildren(SiteRouteChildren)
 
 const rootRouteChildren: RootRouteChildren = {
   SiteRoute: SiteRouteWithChildren,
+  AdminAvisRoute: AdminAvisRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

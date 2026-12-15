@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { CtaBand, JsonLd } from "@/components/blocks";
-import { articleFaqs, articleJsonLd, breadcrumbJsonLd, faqJsonLd, pageMeta } from "@/lib/site";
+import { articleFaqs, articleJsonLd, breadcrumbJsonLd, faqJsonLd, pageMeta, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/blog/ambulance-privee-ou-samu")({
   head: () =>
@@ -15,6 +15,7 @@ export const Route = createFileRoute("/_site/blog/ambulance-privee-ou-samu")({
 function Article() {
   return (
     <main id="contenu">
+      <JsonLd data={webPageJsonLd({ path: "/blog/ambulance-privee-ou-samu", name: "Ambulance privée ou SAMU : qui appeler ? | TAMUDA INJAD", description: "Urgence vitale : 15 ou 141. Transport organisé : une ambulance privée. Le guide pour choisir le bon numéro à Tétouan, avec un tableau comparatif des deux circuits." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },

@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArCtaBand } from "@/components/ar";
 import { JsonLd, SmartImg } from "@/components/blocks";
 import { servicesAr, servicesIndexAr } from "@/lib/content-ar";
-import { breadcrumbJsonLd, pageMeta, siteUrl } from "@/lib/site";
+import { breadcrumbJsonLd, pageMeta, siteUrl, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/ar/services/")({
   head: () =>
@@ -17,6 +17,7 @@ export const Route = createFileRoute("/_site/ar/services/")({
 function ServicesIndexAr() {
   return (
     <main id="contenu">
+      <JsonLd data={webPageJsonLd({ path: "/ar/services", name: "خدمات سيارة الإسعاف بتطوان | TAMUDA INJAD", description: "الخدمات الخمس لـ TAMUDA INJAD بتطوان: النقل الصحي، التدخل 24 ساعة/24، المرافقة الطبية، النقل بين المؤسسات الاستشفائية، الحالات الطارئة والإنقاذ." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "الرئيسية", url: `${siteUrl}/ar` },

@@ -730,6 +730,7 @@ export const arLabels = {
   about: "من نحن",
   services: "خدماتنا",
   zone: "منطقة التدخل",
+  reviews: "آراء العملاء",
   faq: "الأسئلة الشائعة",
   contact: "اتصل بنا",
   call: "اتصال",

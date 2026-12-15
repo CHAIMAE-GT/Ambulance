@@ -58,7 +58,11 @@ test("non-.sql entries are dropped (readdir also yields the auth/ directory)", (
 
 test("the auth schema ships outside the globbed directory", () => {
   const migrationsDir = join(projectRoot(), "migrations");
-  assert.deepEqual(pendingMigrations(readdirSync(migrationsDir), []), []);
+  // Le dossier racine porte les migrations applicatives (par ex. les avis) ;
+  // ce que ce test protège, c'est que le schéma d'authentification NE soit PAS
+  // dans le répertoire globbé, où il serait appliqué comme une migration d'app.
+  const rootMigrations = pendingMigrations(readdirSync(migrationsDir), []).map((entry) => entry.name);
+  assert.equal(rootMigrations.includes(AUTH_MIGRATION), false);
   assert.ok(readdirSync(join(migrationsDir, "auth")).includes("0001_auth.sql"));
 });
 

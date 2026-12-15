@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ArCtaBand } from "@/components/ar";
 import { FaqList, JsonLd } from "@/components/blocks";
 import { faqsAr, faqPageAr } from "@/lib/content-ar";
-import { breadcrumbJsonLd, pageMeta, siteUrl } from "@/lib/site";
+import { breadcrumbJsonLd, pageMeta, siteUrl, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/ar/faq")({
   head: () =>
@@ -17,6 +17,7 @@ export const Route = createFileRoute("/_site/ar/faq")({
 function FaqPageAr() {
   return (
     <main id="contenu">
+      <JsonLd data={webPageJsonLd({ path: "/ar/faq", name: "الأسئلة الشائعة حول النقل بتطوان | TAMUDA INJAD", description: "أجوبة واضحة: كيف تتواصل مع سيارة إسعاف بتطوان، كيف تنظّم نقلًا صحيًا أو نقلًا استشفائيًا أو مرافقة، ومن تتصل به في حالة طارئة تهدد الحياة." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "الرئيسية", url: `${siteUrl}/ar` },

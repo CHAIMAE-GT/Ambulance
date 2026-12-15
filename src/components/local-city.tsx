@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { Breadcrumb, CtaBand, FaqList, JsonLd, SmartImg } from "@/components/blocks";
-import { breadcrumbJsonLd, company, siteUrl } from "@/lib/site";
+import { breadcrumbJsonLd, company, siteUrl, webPageJsonLd } from "@/lib/site";
 import { localCities, localCityJsonLd, type LocalCity } from "@/lib/local-cities";
 
 export function LocalCityBody({ city }: { city: LocalCity }) {
@@ -18,6 +18,13 @@ export function LocalCityBody({ city }: { city: LocalCity }) {
         />
       ) : null}
       <JsonLd data={localCityJsonLd(city)} />
+      <JsonLd
+        data={webPageJsonLd({
+          path: `/${city.slug}`,
+          name: city.seoTitle,
+          description: city.description,
+        })}
+      />
       <header className="relative isolate overflow-hidden bg-navy text-white">
         <SmartImg
           src={city.image}

@@ -10,6 +10,7 @@ import {
   mapEmbedUrl,
   siteUrl,
   services,
+  webPageJsonLd,
   type Faq,
   type Service,
 } from "@/lib/site";
@@ -230,6 +231,13 @@ export function ServiceBody({ service }: { service: Service }) {
           ])}
         />
       ) : null}
+      <JsonLd
+        data={webPageJsonLd({
+          path: `/services/${service.slug}`,
+          name: service.title,
+          description: service.description,
+        })}
+      />
       <header className="relative isolate overflow-hidden bg-navy text-white">
         <SmartImg
           src={service.image}

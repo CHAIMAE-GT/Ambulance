@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, Navigation } from "lucide-react";
 import { useState, type FormEvent } from "react";
 import { Breadcrumb, FaqList, JsonLd, SmartImg } from "@/components/blocks";
-import { company, breadcrumbJsonLd, directionsUrl, mapEmbedUrl, siteUrl, type Faq, type Service } from "@/lib/site";
+import { company, breadcrumbJsonLd, directionsUrl, mapEmbedUrl, siteUrl, webPageJsonLd, type Faq, type Service } from "@/lib/site";
 import {
   contactAr,
   serviceJsonLdAr,
@@ -100,6 +100,13 @@ export function ArServiceBody({ service }: { service: Service }) {
         />
       ) : null}
       <JsonLd data={serviceJsonLdAr(service)} />
+      <JsonLd
+        data={webPageJsonLd({
+          path: `/ar/services/${service.slug}`,
+          name: service.title,
+          description: service.description,
+        })}
+      />
       <header className="relative isolate overflow-hidden bg-navy text-white">
         <SmartImg
           src={service.image}

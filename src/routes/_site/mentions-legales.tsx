@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { company, pageMeta, breadcrumbJsonLd } from "@/lib/site";
+import { company, pageMeta, breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 import { JsonLd } from "@/components/blocks";
 
 export const Route = createFileRoute("/_site/mentions-legales")({
@@ -15,6 +15,7 @@ export const Route = createFileRoute("/_site/mentions-legales")({
 function Mentions() {
   return (
     <main id="contenu" className="wrap max-w-3xl py-16">
+      <JsonLd data={webPageJsonLd({ path: "/mentions-legales", name: "Mentions légales | TAMUDA INJAD", description: "Éditeur du site TAMUDA INJAD : adresse à Tétouan, téléphones et e-mail. Crédits des photographies illustratives." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },

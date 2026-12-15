@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { CtaBand, JsonLd, Phones, SmartImg } from "@/components/blocks";
-import { businessJsonLd, company, pageMeta, services, breadcrumbJsonLd } from "@/lib/site";
+import { businessJsonLd, company, pageMeta, services, breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/a-propos")({
   head: () =>
@@ -15,6 +15,7 @@ export const Route = createFileRoute("/_site/a-propos")({
 function About() {
   return (
     <main id="contenu">
+      <JsonLd data={webPageJsonLd({ path: "/a-propos", name: "À propos de TAMUDA INJAD | Ambulance à Tétouan", description: "TAMUDA INJAD est une entreprise de transport sanitaire établie avenue Hassan II, Riad Ouchak, à Tétouan. Cinq prestations annoncées, trois téléphones, un e-mail." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },

@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { CtaBand, JsonLd, SmartImg } from "@/components/blocks";
-import { pageMeta, services, breadcrumbJsonLd } from "@/lib/site";
+import { pageMeta, services, breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/services/")({
   head: () =>
@@ -15,6 +15,7 @@ export const Route = createFileRoute("/_site/services/")({
 function ServicesIndex() {
   return (
     <main id="contenu">
+      <JsonLd data={webPageJsonLd({ path: "/services", name: "Services d’ambulance à Tétouan | TAMUDA INJAD", description: "Les cinq prestations de TAMUDA INJAD à Tétouan : transport sanitaire, intervention 24h/24, accompagnement médical, transfert hospitalier, urgences et secours." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },

@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { ArCtaBand, ArMapBlock } from "@/components/ar";
 import { FaqList, JsonLd, SmartImg } from "@/components/blocks";
 import { businessJsonLdAr, faqsAr, homeAr, reasonsAr, servicesAr, stepsAr, websiteJsonLdAr } from "@/lib/content-ar";
-import { company, pageMeta } from "@/lib/site";
+import { company, pageMeta, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/ar/")({
   head: () =>
@@ -19,6 +19,7 @@ export const Route = createFileRoute("/_site/ar/")({
 function Home() {
   return (
     <main id="contenu">
+      <JsonLd data={webPageJsonLd({ path: "/ar", name: "سيارة إسعاف بتطوان | النقل الصحي | TAMUDA INJAD", description: "TAMUDA INJAD، سيارة إسعاف ونقل صحي بتطوان. تدخل على مدار 24 ساعة، مرافقة طبية، نقل بين المؤسسات الاستشفائية، حالات طارئة وإنقاذ. شارع الحسن الثاني، حي رياض وشناك." })} />
       <JsonLd data={businessJsonLdAr()} />
       <JsonLd data={websiteJsonLdAr()} />
       <section className="relative isolate min-h-[88vh] overflow-hidden bg-navy text-white">
@@ -158,6 +159,22 @@ function Home() {
           الموقع والوصول
         </h2>
         <ArMapBlock />
+      </section>
+
+      <section className="wrap py-16" aria-labelledby="avis-home-ar">
+        <div className="card flex flex-col gap-4 p-8 md:flex-row md:items-center md:justify-between">
+          <div>
+            <h2 id="avis-home-ar" className="display text-3xl text-navy">
+              آراء عملائنا
+            </h2>
+            <p className="mt-2 max-w-2xl text-muted">
+              كل رأي يُقرأ قبل النشر: لا تظهر إلا الآراء التي تم التحقق منها. لا يكتب الموقع أي رأي.
+            </p>
+          </div>
+          <Link to="/ar/avis" className="btn btn-line shrink-0">
+            اقرأوا الآراء أو أرسلوا رأيكم
+          </Link>
+        </div>
       </section>
 
       <section className="bg-white py-20" aria-labelledby="faq-home-ar">

@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { CtaBand, JsonLd, MapBlock, SmartImg } from "@/components/blocks";
-import { businessJsonLd, pageMeta, breadcrumbJsonLd } from "@/lib/site";
+import { businessJsonLd, pageMeta, breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/zone-intervention")({
   head: () =>
@@ -15,6 +15,7 @@ export const Route = createFileRoute("/_site/zone-intervention")({
 function Zone() {
   return (
     <main id="contenu">
+      <JsonLd data={webPageJsonLd({ path: "/zone-intervention", name: "Ambulance à Tétouan : localisation et zone | TAMUDA INJAD", description: "TAMUDA INJAD est établie avenue Hassan II, immeuble Mtalssi, n° 2, Riad Ouchak, à Tétouan. La carte et l’itinéraire. Les destinations hors ville sont confirmées à chaque demande." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { CtaBand, FaqList, JsonLd } from "@/components/blocks";
-import { faqs, pageMeta, breadcrumbJsonLd } from "@/lib/site";
+import { faqs, pageMeta, breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/faq")({
   head: () =>
@@ -15,6 +15,7 @@ export const Route = createFileRoute("/_site/faq")({
 function FaqPage() {
   return (
     <main id="contenu">
+      <JsonLd data={webPageJsonLd({ path: "/faq", name: "FAQ ambulance à Tétouan | TAMUDA INJAD", description: "Réponses claires : comment joindre une ambulance à Tétouan, organiser un transport sanitaire, un transfert ou un accompagnement, et qui appeler en urgence vitale." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },

@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { company, pageMeta, breadcrumbJsonLd } from "@/lib/site";
+import { company, pageMeta, breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 import { JsonLd } from "@/components/blocks";
 
 export const Route = createFileRoute("/_site/politique-confidentialite")({
@@ -15,6 +15,7 @@ export const Route = createFileRoute("/_site/politique-confidentialite")({
 function Privacy() {
   return (
     <main id="contenu" className="wrap max-w-3xl py-16">
+      <JsonLd data={webPageJsonLd({ path: "/politique-confidentialite", name: "Politique de confidentialité | TAMUDA INJAD", description: "Le formulaire de TAMUDA INJAD ouvre votre messagerie. Le site ne conserve pas les messages ni de dossier médical." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },

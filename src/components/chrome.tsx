@@ -9,6 +9,7 @@ const links = [
   { to: "/", label: "Accueil" },
   { to: "/a-propos", label: "À propos" },
   { to: "/zone-intervention", label: "Zone d'intervention" },
+  { to: "/avis", label: "Avis" },
   { to: "/faq", label: "FAQ" },
   { to: "/contact", label: "Contact" },
 ] as const;
@@ -122,6 +123,9 @@ export function SiteHeader() {
           </div>
           {ar ? (
             <>
+              <Link to="/ar/avis" className={navLinkClass(isActive(path, "/ar/avis"))}>
+                {arLabels.reviews}
+              </Link>
               <Link to="/ar/faq" className={navLinkClass(isActive(path, "/ar/faq"))}>
                 {arLabels.faq}
               </Link>
@@ -205,6 +209,9 @@ export function SiteHeader() {
             ) : null}
             {ar ? (
               <>
+                <Link to="/ar/avis" className="min-h-11 py-2 font-semibold text-navy">
+                  {arLabels.reviews}
+                </Link>
                 <Link to="/ar/faq" className="min-h-11 py-2 font-semibold text-navy">
                   {arLabels.faq}
                 </Link>
@@ -217,6 +224,9 @@ export function SiteHeader() {
               </>
             ) : (
               <>
+                <Link to="/avis" className="min-h-11 py-2 font-semibold text-navy">
+                  Avis
+                </Link>
                 <Link to="/zone-intervention" className="min-h-11 py-2 font-semibold text-navy">
                   Zone d'intervention
                 </Link>
@@ -288,6 +298,11 @@ export function SiteFooter() {
                   </Link>
                 </li>
                 <li>
+                  <Link to="/ar/avis" className="hover:text-white/70">
+                    {arLabels.reviews}
+                  </Link>
+                </li>
+                <li>
                   <Link to="/ar/faq" className="hover:text-white/70">
                     {arLabels.faq}
                   </Link>
@@ -308,6 +323,11 @@ export function SiteFooter() {
                 <li>
                   <Link to="/a-propos" className="hover:text-white/70">
                     À propos
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/avis" className="hover:text-white/70">
+                    Avis clients
                   </Link>
                 </li>
                 <li>

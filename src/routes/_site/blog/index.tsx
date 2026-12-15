@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { JsonLd } from "@/components/blocks";
-import { breadcrumbJsonLd, pageMeta } from "@/lib/site";
+import { breadcrumbJsonLd, pageMeta, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/blog/")({
   head: () =>
@@ -15,6 +15,7 @@ export const Route = createFileRoute("/_site/blog/")({
 function BlogIndex() {
   return (
     <main id="contenu">
+      <JsonLd data={webPageJsonLd({ path: "/blog", name: "Blog | TAMUDA INJAD, transport sanitaire à Tétouan", description: "Articles pratiques sur le transport sanitaire à Tétouan : qui appeler, comment organiser un trajet, ce que couvre une ambulance privée." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },
