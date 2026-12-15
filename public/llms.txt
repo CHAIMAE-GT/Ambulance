@@ -24,6 +24,10 @@ TAMUDA INJAD est une entreprise privée, pas le SAMU. En urgence vitale au Maroc
 - [Transfert hospitalier](https://ambulancetamuda.vercel.app/services/transfert-hospitalier) : trajet entre deux établissements ou vers une adresse.
 - [Urgences et secours](https://ambulancetamuda.vercel.app/services/urgences-secours) : cadre d'intervention et numéros publics.
 
+## Avis clients
+
+- [Avis de nos clients](https://ambulancetamuda.vercel.app/avis) : seuls les avis vérifiés par l'entreprise sont publiés ; aucun avis n'est rédigé par le site. Page arabe : /ar/avis.
+
 ## Zones desservies
 
 - [Tétouan et zone d'intervention](https://ambulancetamuda.vercel.app/zone-intervention) : siège avenue Hassan II, Riad Ouchak ; déplacements dans la région du Rif occidental.
