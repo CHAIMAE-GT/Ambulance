@@ -1,6 +1,13 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { normalizeSiteUrl, renderRobotsTxt, renderSitemap, sitemapPaths, updateLlmsSite } from "./sync-seo-files.mjs";
+import {
+  alternatesFor,
+  normalizeSiteUrl,
+  renderRobotsTxt,
+  renderSitemap,
+  sitemapPaths,
+  updateLlmsSite,
+} from "./sync-seo-files.mjs";
 
 test("site URL accepts only an HTTPS origin", () => {
   assert.equal(normalizeSiteUrl("https://example.test"), "https://example.test");
@@ -16,7 +23,13 @@ test("robots.txt lists the AI crawlers and the sitemap", () => {
   assert.ok(robots.includes("Sitemap: https://example.test/sitemap.xml"));
 });
 
-test("sitemap lists all 13 routes with a lastmod date", () => {
+test("robots.txt keeps the admin and API paths out of the index", () => {
+  const robots = renderRobotsTxt("https://example.test");
+  assert.ok(robots.includes("Disallow: /admin"));
+  assert.ok(robots.includes("Disallow: /api/"));
+});
+
+test("sitemap lists every real page with a lastmod date", () => {
   const sitemap = renderSitemap("https://example.test");
   assert.equal((sitemap.match(/<loc>/g) ?? []).length, sitemapPaths.length);
   assert.ok(sitemapPaths.every((path) => sitemap.includes(`<loc>https://example.test${path}</loc>`)));
@@ -32,4 +45,33 @@ test("llms.txt gets one site URL and no domain placeholder", () => {
   assert.equal((llms.match(/^Site:/gm) ?? []).length, 1);
   assert.ok(llms.includes("https://example.test/faq"));
   assert.doesNotMatch(llms, /VOTRE-DOMAINE/);
+});
+
+test("sitemap keeps the FR/AR alternates instead of dropping them at build time", () => {
+  const sitemap = renderSitemap("https://example.test");
+  assert.match(sitemap, /xmlns:xhtml="http:\/\/www\.w3\.org\/1999\/xhtml"/);
+  assert.ok(
+    sitemap.includes(
+      '<xhtml:link rel="alternate" hreflang="ar-MA" href="https://example.test/ar" />',
+    ),
+  );
+  assert.ok(
+    sitemap.includes(
+      '<xhtml:link rel="alternate" hreflang="fr-MA" href="https://example.test/services" />',
+    ),
+  );
+  // Une page sans traduction ne porte aucun alternate.
+  const aPropos = sitemap.slice(sitemap.indexOf("<loc>https://example.test/a-propos</loc>"));
+  assert.doesNotMatch(aPropos.slice(0, 400), /xhtml:link/);
+});
+
+test("alternates are reciprocal for every declared pair", () => {
+  for (const path of ["/", "/services", "/faq", "/avis"]) {
+    const alternatesFr = alternatesFor(path);
+    assert.ok(alternatesFr, `missing alternates for ${path}`);
+    const ar = alternatesFr.find((entry) => entry.path.startsWith("/ar"));
+    assert.ok(ar);
+    const alternatesAr = alternatesFor(ar.path);
+    assert.equal(alternatesAr.find((entry) => entry.hreflang === "fr-MA").path, path);
+  }
 });

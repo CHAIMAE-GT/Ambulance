@@ -2,6 +2,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import seoPages from "../seo-pages.json" with { type: "json" };
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -9,35 +10,36 @@ const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 // Après achat : définir SITE_URL dans Vercel (ou site.config.json) puis redéployer.
 const FALLBACK_SITE_URL = "https://ambulancetamuda.vercel.app";
 
+// Paires de traduction FR/AR déclarées dans seo-pages.json : le sitemap et les
+// hreflang du site lisent la même source, sinon les deux divergent au premier
+// ajout de page.
+export const pagePairs = seoPages.pairs;
+
+// Toutes les pages indexables : paires FR/AR puis pages françaises seules.
+// Chaque entrée doit répondre 200 ; les redirections, 404 et pages privées
+// n'entrent jamais ici.
 export const sitemapPaths = [
-  "/",
-  "/a-propos",
-  "/services",
-  "/services/transport-sanitaire",
-  "/services/intervention-24h",
-  "/services/accompagnement-medical",
-  "/services/transfert-hospitalier",
-  "/services/urgences-secours",
-  "/zone-intervention",
-  "/ambulance-martil",
-  "/ambulance-mdiq",
-  "/ambulance-fnideq",
-  "/faq",
-  "/contact",
-  "/mentions-legales",
-  "/politique-confidentialite",
-  "/blog",
-  "/blog/ambulance-privee-ou-samu",
-  "/ar",
-  "/ar/services",
-  "/ar/services/transport-sanitaire",
-  "/ar/services/intervention-24h",
-  "/ar/services/accompagnement-medical",
-  "/ar/services/transfert-hospitalier",
-  "/ar/services/urgences-secours",
-  "/ar/contact",
-  "/ar/faq",
-];
+  ...new Set([
+    ...pagePairs.flatMap((pair) => [pair.fr, pair.ar]),
+    ...seoPages.frOnly,
+    ...seoPages.arOnly,
+  ]),
+].sort((a, b) => (a === "/" ? -1 : b === "/" ? 1 : a.localeCompare(b)));
+
+/** Langues déclarées : marocain français et marocain arabe, plus x-default. */
+export const HREFLANG_FR = "fr-MA";
+export const HREFLANG_AR = "ar-MA";
+
+/** Alternates d'une URL, ou null quand la page n'a pas de traduction. */
+export function alternatesFor(path) {
+  const pair = pagePairs.find((entry) => entry.fr === path || entry.ar === path);
+  if (!pair) return null;
+  return [
+    { hreflang: HREFLANG_FR, path: pair.fr },
+    { hreflang: HREFLANG_AR, path: pair.ar },
+    { hreflang: "x-default", path: pair.fr },
+  ];
+}
 
 export function normalizeSiteUrl(value) {
   let url;
@@ -89,9 +91,17 @@ const IA_CRAWLERS = [
 
 export function renderRobotsTxt(siteUrl) {
   const origin = siteUrl ? normalizeSiteUrl(siteUrl) : null;
-  const lines = ["User-agent: *", "Allow: /", "", "# Crawlers d'IA générative : autorisés explicitement (GEO)"];
+  const lines = [
+    "User-agent: *",
+    "Allow: /",
+    // L'administration des avis et les endpoints d'API ne sont pas du contenu.
+    "Disallow: /admin",
+    "Disallow: /api/",
+    "",
+    "# Crawlers d'IA générative : autorisés explicitement (GEO)",
+  ];
   for (const bot of IA_CRAWLERS) {
-    lines.push("", `User-agent: ${bot}`, "Allow: /");
+    lines.push("", `User-agent: ${bot}`, "Allow: /", "Disallow: /admin", "Disallow: /api/");
   }
   if (origin) {
     lines.push("", `Sitemap: ${origin}/sitemap.xml`);
@@ -99,6 +109,12 @@ export function renderRobotsTxt(siteUrl) {
   return `${lines.join("\n")}\n`;
 }
 
+/**
+ * Sitemap avec alternates hreflang. Le générateur précédent produisait un
+ * sitemap sans xhtml:link : chaque build écrasait les alternates ajoutés à la
+ * main, et Google ne voyait plus la paire FR/AR. Les alternates viennent
+ * maintenant de seo-pages.json, comme ceux du <head>.
+ */
 export function renderSitemap(siteUrl, paths = sitemapPaths) {
   const origin = siteUrl ? normalizeSiteUrl(siteUrl) : null;
   if (
@@ -109,10 +125,32 @@ export function renderSitemap(siteUrl, paths = sitemapPaths) {
   }
 
   const lastmod = new Date().toISOString().slice(0, 10);
+  const changefreqFor = (path) => seoPages.changefreq[path] ?? "monthly";
+  const priorityFor = (path) => seoPages.priority[path] ?? "0.5";
+
   const urls = origin
-    ? paths.map((path) => `  <url><loc>${origin}${path}</loc><lastmod>${lastmod}</lastmod></url>`).join("\n")
+    ? paths
+        .map((path) => {
+          const alternates = alternatesFor(path);
+          const lines = [
+            "  <url>",
+            `    <loc>${origin}${path}</loc>`,
+            `    <lastmod>${lastmod}</lastmod>`,
+            `    <changefreq>${changefreqFor(path)}</changefreq>`,
+            `    <priority>${priorityFor(path)}</priority>`,
+            ...(alternates
+              ? alternates.map(
+                  (alternate) =>
+                    `    <xhtml:link rel="alternate" hreflang="${alternate.hreflang}" href="${origin}${alternate.path}" />`,
+                )
+              : []),
+            "  </url>",
+          ];
+          return lines.join("\n");
+        })
+        .join("\n")
     : "  <!-- Public domain pending confirmation; configure site.config.json to publish sitemap URLs. -->";
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls}\n</urlset>\n`;
 }
 
 export function updateLlmsSite(content, siteUrl) {

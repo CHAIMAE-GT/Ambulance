@@ -1,4 +1,5 @@
 import siteConfig from "../../site.config.json";
+import seoPages from "../../seo-pages.json";
 
 // URL de base du site, définie à UN SEUL endroit :
 // 1. variable d'environnement SITE_URL (à définir dans Vercel après l'achat du domaine),
@@ -1850,19 +1851,9 @@ export const steps = [
   },
 ];
 
-// Pages qui existent aussi en arabe sous /ar/... : sert aux hreflang croisés
-// (page FR -> /ar/... et page /ar/... -> FR) et au sélecteur de langue.
-const AR_PATHS = new Set([
-  "/ar",
-  "/ar/services",
-  "/ar/services/transport-sanitaire",
-  "/ar/services/intervention-24h",
-  "/ar/services/accompagnement-medical",
-  "/ar/services/transfert-hospitalier",
-  "/ar/services/urgences-secours",
-  "/ar/contact",
-  "/ar/faq",
-]);
+// Paires FR/AR et pages indexables : source unique partagée avec le sitemap
+// (seo-pages.json, lu aussi par scripts/sync-seo-files.mjs).
+const AR_PATHS = new Set<string>(seoPages.pairs.map((pair) => pair.ar));
 
 export function hasArVersion(path: string): boolean {
   const normalized = path === "" ? "/" : path;
@@ -1871,35 +1862,40 @@ export function hasArVersion(path: string): boolean {
   return AR_PATHS.has(arPath);
 }
 
+/** URL absolue d'une page, avec la barre finale de la racine comme dans le sitemap. */
+function pageUrl(path: string) {
+  if (path === "/" || path === "") return `${siteUrl}/`;
+  return new URL(path, `${siteUrl}/`).href;
+}
+
+const HREFLANG_FR = "fr-MA";
+const HREFLANG_AR = "ar-MA";
+
 export function pageMeta(
   title: string,
   description: string,
   path: string,
   extraLinks: (Record<string, string> & { rel: string })[] = [],
+  image = "/photos/ville.jpg",
 ) {
-  const canonical = path === "/" ? siteUrl : new URL(path, `${siteUrl}/`).href;
+  const canonical = pageUrl(path);
   const isAr = path === "/ar" || path.startsWith("/ar/");
-  const frPath = isAr ? path.slice(3) || "/" : path;
-  const arPath = isAr ? path : path === "/" ? "/ar" : `/ar${path}`;
-  const ogImage = absolute("/photos/ville.jpg");
-  const twitterImage = absolute("/images/logo.png");
+  // `hrefLang` (casse React) et non `hreflang` : le HTML parse les noms
+  // d'attributs sans tenir compte de la casse, et React n'émet aucune alerte
+  // sur la casse canonique. Vérifié dans le DOM : l'attribut ressort en
+  // `hreflang`.
   const links: (Record<string, string> & { rel: string })[] = [{ rel: "canonical", href: canonical }];
-  // hreflang croisé, uniquement lorsque la contrepartie existe réellement.
-  if (isAr) {
-    const frHref = new URL(frPath, `${siteUrl}/`).href;
+  const pair = seoPages.pairs.find((entry) => entry.fr === path || entry.ar === path);
+  if (pair) {
+    // hreflang croisé, uniquement lorsque la contrepartie existe réellement.
     links.push(
-      { rel: "alternate", hrefLang: "ar", href: canonical },
-      { rel: "alternate", hrefLang: "fr", href: frHref },
-      { rel: "alternate", hrefLang: "x-default", href: frHref },
-    );
-  } else if (AR_PATHS.has(arPath)) {
-    const arHref = new URL(arPath, `${siteUrl}/`).href;
-    links.push(
-      { rel: "alternate", hrefLang: "fr", href: canonical },
-      { rel: "alternate", hrefLang: "ar", href: arHref },
-      { rel: "alternate", hrefLang: "x-default", href: canonical },
+      { rel: "alternate", hrefLang: HREFLANG_FR, href: pageUrl(pair.fr) },
+      { rel: "alternate", hrefLang: HREFLANG_AR, href: pageUrl(pair.ar) },
+      { rel: "alternate", hrefLang: "x-default", href: pageUrl(pair.fr) },
     );
   }
+  const ogImage = absolute(image);
+  const twitterImage = absolute("/images/logo.png");
   return {
     meta: [
       { title },
@@ -1910,7 +1906,12 @@ export function pageMeta(
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: company.name },
       { property: "og:locale", content: isAr ? "ar_MA" : "fr_MA" },
+      {
+        property: "og:locale:alternate",
+        content: isAr ? "fr_MA" : "ar_MA",
+      },
       { property: "og:image", content: ogImage },
+      { property: "og:image:alt", content: company.name },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
@@ -1920,6 +1921,46 @@ export function pageMeta(
       { name: "geo.region", content: "MA-01" },
     ],
     links: [...links, ...extraLinks],
+  };
+}
+
+/**
+ * WebPage de la page courante : rattache la page au site et à l'entreprise.
+ * L'entreprise reste décrite une seule fois (businessJsonLd) ; Organization
+ * serait un doublon du même nœud, LocalBusiness en étant un sous-type.
+ */
+export function webPageJsonLd(options: {
+  path: string;
+  name: string;
+  description: string;
+  breadcrumb?: { name: string; url: string }[];
+}) {
+  const url = pageUrl(options.path);
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${url}#webpage`,
+    url,
+    name: options.name,
+    description: options.description,
+    inLanguage: options.path === "/ar" || options.path.startsWith("/ar/") ? "ar-MA" : "fr-MA",
+    isPartOf: { "@id": `${siteUrl}/#website` },
+    about: { "@id": `${siteUrl}/#business` },
+    ...(options.breadcrumb
+      ? {
+          // Fil d'Ariane imbriqué : sans @context interne, il hérite de celui
+          // de la page dans le même bloc JSON-LD.
+          breadcrumb: {
+            "@type": "BreadcrumbList",
+            itemListElement: options.breadcrumb.map((item, index) => ({
+              "@type": "ListItem",
+              position: index + 1,
+              name: item.name,
+              item: item.url.startsWith("http") ? item.url : `${siteUrl}${item.url}`,
+            })),
+          },
+        }
+      : {}),
   };
 }
 
@@ -1985,9 +2026,10 @@ export function websiteJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${siteUrl}/#website`,
     name: "TAMUDA INJAD",
     url: `${siteUrl}/`,
-    inLanguage: "fr",
+    inLanguage: ["fr-MA", "ar-MA"],
     publisher: { "@id": `${siteUrl}/#business` },
   };
 }
