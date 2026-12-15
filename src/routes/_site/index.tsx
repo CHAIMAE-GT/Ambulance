@@ -9,7 +9,7 @@ export const Route = createFileRoute("/_site/")({
       "Ambulance à Tétouan | Transport sanitaire | TAMUDA INJAD",
       "TAMUDA INJAD, ambulance et transport sanitaire à Tétouan. Intervention 24h/24, accompagnement médical, transfert hospitalier, urgences et secours. Avenue Hassan II, Riad Ouchak.",
       "/",
-      [{ rel: "preload", as: "image", href: "/photos/ville.webp" }],
+      [{ rel: "preload", as: "video", href: "/videos/tamuda-injad.mp4", type: "video/mp4" }],
     ),
   component: Home,
 });
@@ -20,15 +20,18 @@ function Home() {
       <JsonLd data={businessJsonLd()} />
       <JsonLd data={websiteJsonLd()} />
       <section className="relative isolate min-h-[88vh] overflow-hidden bg-navy text-white">
-        <SmartImg
-          src="/photos/ville.jpg"
-          alt="Tétouan et les montagnes du Rif, vue depuis la ville."
-          width={1280}
-          height={960}
-          data-parallax
+        <video
           className="hero-photo absolute inset-0 h-full w-full object-cover"
-          fetchPriority="high"
-        />
+          poster="/photos/agence-tamuda.jpg"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          aria-label="Vidéo de présentation de TAMUDA INJAD"
+        >
+          <source src="/videos/tamuda-injad.mp4" type="video/mp4" />
+        </video>
         <div className="absolute inset-0 bg-navy/65" />
         <div className="wrap relative flex min-h-[88vh] flex-col justify-end py-16 md:py-20">
           <p className="eyebrow hero-rise text-white before:bg-white">Tétouan · Transport sanitaire</p>
@@ -48,7 +51,7 @@ function Home() {
             </Link>
           </div>
           <p className="mt-6 max-w-xl text-xs text-white/70">
-            Photographie de Tétouan, pas des locaux de l’entreprise. En urgence vitale : 15 ou 141.
+            Vidéo de présentation de l’entreprise. En urgence vitale : 15 ou 141.
           </p>
         </div>
       </section>

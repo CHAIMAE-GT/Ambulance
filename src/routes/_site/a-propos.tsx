@@ -34,8 +34,8 @@ function About() {
             </p>
           </div>
           <SmartImg
-            src="/photos/palais.jpg"
-            alt="Architecture blanche et palmiers à Tétouan."
+            src="/photos/agence-tamuda.jpg"
+            alt="Vue aérienne des locaux de TAMUDA INJAD et de plusieurs ambulances à Tétouan."
             width={1600}
             height={969}
             className="aspect-video w-full rounded-2xl object-cover"

@@ -88,9 +88,8 @@ export const services: Service[] = [
     description:
       "TAMUDA INJAD organise le transport sanitaire à Tétouan : trajet en ambulance confirmé par téléphone, entre une adresse et un établissement. Pas de tarif publié, pas d’urgence vitale.",
     card: "Un trajet en ambulance lorsque la personne doit être déplacée dans des conditions adaptées à sa mobilité, après confirmation de la demande.",
-    image: "/photos/interieur.jpg",
-    imageAlt:
-      "Illustration d’un habitacle d’ambulance avec un brancard vide et du matériel rangé. Image non contractuelle, ce n’est pas un véhicule de TAMUDA INJAD.",
+    image: "/photos/flotte-tamuda.jpg",
+    imageAlt: "Plusieurs ambulances TAMUDA INJAD stationnées devant les locaux à Tétouan.",
     intro: [
       "Le transport sanitaire est le déplacement d’une personne en ambulance, lorsque marcher ou utiliser un véhicule ordinaire n’est pas adapté. TAMUDA INJAD, établie à Tétouan, prend ce type de demande et confirme ce qui peut être organisé avant le départ.",
       "Il ne s’agit ni d’une consultation, ni d’un avis sur un traitement. Le site décrit la prestation annoncée par l’entreprise. Le détail de chaque trajet — horaire, lieu de prise en charge, modalités — est fixé directement avec elle.",
@@ -416,8 +415,8 @@ export const services: Service[] = [
     description:
       "TAMUDA INJAD annonce une intervention 24h/24 et 7j/7 à Tétouan. Trois numéros pour appeler à toute heure. Le transport est confirmé lors de l’échange, sans délai publié.",
     card: "Une ligne ouverte de jour comme de nuit. La réalisation d’un trajet précis est confirmée au moment de l’appel, sans délai d’arrivée affiché.",
-    image: "/photos/nuit.jpg",
-    imageAlt: "Tétouan de nuit, lumières de la ville au pied des montagnes.",
+    image: "/photos/intervention-tamuda.jpg",
+    imageAlt: "Ambulances TAMUDA INJAD dans une rue de Tétouan.",
     intro: [
       "L’intervention 24h/24 et 7j/7 est l’une des cinq prestations annoncées par TAMUDA INJAD. Concrètement, les trois numéros de l’entreprise peuvent être composés à toute heure, y compris la nuit, le week-end et les jours fériés.",
       "Décrocher ou rappeler ne signifie pas qu’un véhicule est déjà en route. Chaque transport est confirmé après un échange : lieu, destination, moment, personne joignable. Aucun délai d’arrivée n’est publié sur ce site, parce qu’aucun délai n’a été communiqué.",
@@ -710,9 +709,8 @@ export const services: Service[] = [
     description:
       "Accompagnement médical annoncé par TAMUDA INJAD à Tétouan : présence prévue pendant un transport sanitaire. Les modalités exactes sont confirmées par l’entreprise, sans protocole de soins sur ce site.",
     card: "Une présence prévue pendant le trajet, lorsque la demande le justifie. Les conditions exactes sont dites par l’entreprise, pas sur cette page.",
-    image: "/photos/cabine.jpg",
-    imageAlt:
-      "Illustration d’une cabine sanitaire avec brancard et prises murales, sans patient. Image non contractuelle.",
+    image: "/photos/equipe-tamuda.jpg",
+    imageAlt: "L’équipe de TAMUDA INJAD réunie devant ses locaux à Tétouan.",
     intro: [
       "L’accompagnement médical est une prestation distincte du simple déplacement. Elle désigne, dans l’offre annoncée par TAMUDA INJAD, une présence associée au trajet, lorsque la demande le prévoit.",
       "Ce site ne décrit pas qui monte à bord, quel diplôme est requis, ni quels gestes sont réalisés. Ces précisions n’ont pas été communiquées pour publication. Elles se demandent directement à l’entreprise, en même temps que le trajet.",
@@ -1026,9 +1024,8 @@ export const services: Service[] = [
     description:
       "Transfert hospitalier avec TAMUDA INJAD à Tétouan : trajet entre deux établissements ou vers une adresse, organisé après confirmation. Coordonnées, préparation et limites du service.",
     card: "Organiser un trajet entre deux établissements de santé, ou entre un établissement et une adresse, une fois la demande confirmée.",
-    image: "/photos/palais.jpg",
-    imageAlt:
-      "Architecture blanche et palmiers à Tétouan, place et enceinte de la ville sous un ciel bleu.",
+    image: "/photos/ambulance-tamuda.jpg",
+    imageAlt: "Ambulances TAMUDA INJAD garées devant les locaux, vues depuis la rue.",
     intro: [
       "Le transfert hospitalier est le déplacement d’une personne depuis un établissement de santé vers un autre, ou entre un établissement et une adresse convenue — souvent le domicile. TAMUDA INJAD l’annonce parmi ses prestations, depuis Tétouan.",
       "L’entreprise ne se substitue pas à l’établissement. Elle organise le trajet qui lui est demandé, après en avoir confirmé la possibilité. L’heure de sortie, le service d’accueil et le nom d’un interlocuteur sur place sont les points qui rendent cette organisation possible.",
@@ -1368,8 +1365,8 @@ export const services: Service[] = [
     description:
       "Urgences et secours : TAMUDA INJAD est une entreprise de transport à Tétouan, pas le SAMU. En urgence vitale, appelez le 15 ou le 141. Sinon, contactez l’entreprise pour un transport.",
     card: "Une prestation annoncée par l’entreprise, distincte des secours publics. En danger immédiat : 15 ou 141, avant tout autre appel.",
-    image: "/photos/kasbah.jpg",
-    imageAlt: "Remparts et montagnes du Rif aux abords de Tétouan, sous un ciel clair.",
+    image: "/photos/base-tamuda.jpg",
+    imageAlt: "Vue aérienne des ambulances et des locaux de TAMUDA INJAD à Tétouan.",
     intro: [
       "Urgences et secours figure parmi les services annoncés par TAMUDA INJAD. Cette page sert d’abord à éviter une confusion : l’entreprise n’est pas la Protection civile et n’est pas le SAMU.",
       "Si une vie est en danger — personne inconsciente, qui respire mal, accident, incendie, douleur thoracique brutale — composez le 15 ou le 141 avant d’appeler TAMUDA INJAD. Ces numéros sont ceux des secours publics au Maroc.",
@@ -1891,16 +1888,16 @@ export function pageMeta(
   if (isAr) {
     const frHref = new URL(frPath, `${siteUrl}/`).href;
     links.push(
-      { rel: "alternate", hreflang: "ar", href: canonical },
-      { rel: "alternate", hreflang: "fr", href: frHref },
-      { rel: "alternate", hreflang: "x-default", href: frHref },
+      { rel: "alternate", hrefLang: "ar", href: canonical },
+      { rel: "alternate", hrefLang: "fr", href: frHref },
+      { rel: "alternate", hrefLang: "x-default", href: frHref },
     );
   } else if (AR_PATHS.has(arPath)) {
     const arHref = new URL(arPath, `${siteUrl}/`).href;
     links.push(
-      { rel: "alternate", hreflang: "fr", href: canonical },
-      { rel: "alternate", hreflang: "ar", href: arHref },
-      { rel: "alternate", hreflang: "x-default", href: canonical },
+      { rel: "alternate", hrefLang: "fr", href: canonical },
+      { rel: "alternate", hrefLang: "ar", href: arHref },
+      { rel: "alternate", hrefLang: "x-default", href: canonical },
     );
   }
   return {
