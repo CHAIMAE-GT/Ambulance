@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { CtaBand, FaqList, JsonLd, MapBlock, Phones, SmartImg } from "@/components/blocks";
-import { businessJsonLd, company, faqs, pageMeta, reasons, services, steps, websiteJsonLd } from "@/lib/site";
+import { businessJsonLd, company, faqs, pageMeta, reasons, services, steps, webPageJsonLd, websiteJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/")({
   head: () =>
@@ -9,7 +9,10 @@ export const Route = createFileRoute("/_site/")({
       "Ambulance à Tétouan | Transport sanitaire | TAMUDA INJAD",
       "TAMUDA INJAD, ambulance et transport sanitaire à Tétouan. Intervention 24h/24, accompagnement médical, transfert hospitalier, urgences et secours. Avenue Hassan II, Riad Ouchak.",
       "/",
-      [{ rel: "preload", as: "video", href: "/videos/tamuda-injad.mp4", type: "video/mp4" }],
+      // Pas de preload de la vidéo : le fichier pèse plusieurs mégaoctets et
+      // freinait le LCP. L'affiche (poster) est servie tout de suite, la vidéo
+      // démarre ensuite, en 480p sous 768 px.
+      [],
     ),
   component: Home,
 });
@@ -19,6 +22,14 @@ function Home() {
     <main id="contenu">
       <JsonLd data={businessJsonLd()} />
       <JsonLd data={websiteJsonLd()} />
+      <JsonLd
+        data={webPageJsonLd({
+          path: "/",
+          name: "Ambulance à Tétouan, joignable à toute heure.",
+          description:
+            "TAMUDA INJAD, ambulance et transport sanitaire à Tétouan : cinq prestations annoncées, trois numéros, une adresse à Riad Ouchak.",
+        })}
+      />
       <section className="relative isolate min-h-[88vh] overflow-hidden bg-navy text-white">
         <video
           className="hero-photo absolute inset-0 h-full w-full object-cover"
@@ -27,10 +38,11 @@ function Home() {
           muted
           loop
           playsInline
-          preload="metadata"
+          preload="none"
           aria-label="Vidéo de présentation de TAMUDA INJAD"
         >
-          <source src="/videos/tamuda-injad.mp4" type="video/mp4" />
+          <source src="/videos/tamuda-injad-480.mp4" type="video/mp4" media="(max-width: 767px)" />
+          <source src="/videos/tamuda-injad-720.mp4" type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-navy/65" />
         <div className="wrap relative flex min-h-[88vh] flex-col justify-end py-16 md:py-20">
@@ -179,6 +191,23 @@ function Home() {
           Localisation et accès
         </h2>
         <MapBlock />
+      </section>
+
+      <section className="wrap py-16" aria-labelledby="avis-home">
+        <div className="card flex flex-col gap-4 p-8 md:flex-row md:items-center md:justify-between">
+          <div>
+            <h2 id="avis-home" className="display text-3xl text-navy">
+              Les avis de nos clients
+            </h2>
+            <p className="mt-2 max-w-2xl text-muted">
+              Chaque avis est relu avant publication : seuls les retours vérifiés apparaissent. Aucun avis n’est
+              rédigé par l’entreprise.
+            </p>
+          </div>
+          <Link to="/avis" className="btn btn-line shrink-0">
+            Lire les avis, déposer le vôtre
+          </Link>
+        </div>
       </section>
 
       <section className="bg-white py-20" aria-labelledby="faq-home">
