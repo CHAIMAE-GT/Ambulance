@@ -1,9 +1,22 @@
-import { createRootRoute, HeadContent, Outlet, Scripts, useLocation } from "@tanstack/react-router";
+import { createRootRoute, HeadContent, Outlet, Scripts, useLocation, redirect } from "@tanstack/react-router";
+import { normalizePath } from "@/lib/redirects";
 import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
 export const Route = createRootRoute({
+  // /AR, /Services/… : une seule redirection 301 vers l'URL canonique, avant
+  // que la route corresponde et rende une page dupliquée.
+  beforeLoad: ({ location }) => {
+    const normalized = normalizePath(location.pathname);
+    if (normalized) {
+      throw redirect({
+        href: `${normalized.pathname}${location.searchStr ?? ""}`,
+        statusCode: normalized.statusCode,
+        replace: true,
+      });
+    }
+  },
   head: () => ({
     meta: [
       { charSet: "utf-8" },
@@ -22,6 +35,12 @@ export const Route = createRootRoute({
       { rel: "stylesheet", href: appCss },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      // Chargées ici plutôt qu'en @import dans la feuille de style : l'@import
+      // ajoutait un aller-retour bloquant après le téléchargement du CSS.
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap",
+      },
       { rel: "apple-touch-icon", href: "/__grok/icon-180.png" },
     ],
   }),
