@@ -70,6 +70,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/accompagner-proche-transport-sanitaire" />
   </url>
   <url>
+    <loc>https://ambulancetamuda.vercel.app/ar/blog/ambulance-nuit-tetouan</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/ambulance-nuit-tetouan" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/ambulance-nuit-tetouan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/ambulance-nuit-tetouan" />
+  </url>
+  <url>
     <loc>https://ambulancetamuda.vercel.app/ar/blog/ambulance-privee-ou-samu</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -131,6 +140,15 @@
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/transport-dialyse-tetouan" />
     <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/transport-dialyse-tetouan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/transport-dialyse-tetouan" />
+  </url>
+  <url>
+    <loc>https://ambulancetamuda.vercel.app/ar/blog/transport-personne-agee-tetouan</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/transport-personne-agee-tetouan" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/transport-personne-agee-tetouan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/transport-personne-agee-tetouan" />
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ar/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca</loc>
@@ -241,6 +259,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/accompagner-proche-transport-sanitaire" />
   </url>
   <url>
+    <loc>https://ambulancetamuda.vercel.app/blog/ambulance-nuit-tetouan</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/ambulance-nuit-tetouan" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/ambulance-nuit-tetouan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/ambulance-nuit-tetouan" />
+  </url>
+  <url>
     <loc>https://ambulancetamuda.vercel.app/blog/ambulance-privee-ou-samu</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -302,6 +329,15 @@
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/transport-dialyse-tetouan" />
     <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/transport-dialyse-tetouan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/transport-dialyse-tetouan" />
+  </url>
+  <url>
+    <loc>https://ambulancetamuda.vercel.app/blog/transport-personne-agee-tetouan</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/transport-personne-agee-tetouan" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/transport-personne-agee-tetouan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/transport-personne-agee-tetouan" />
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca</loc>

@@ -36,8 +36,10 @@ Requêtes secondaires à intégrer naturellement dans les articles : « comment 
 | 8 | Transport sanitaire entre Tétouan et Tanger, Rabat ou Casablanca | `/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca` | `/ar/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca` | 17 décembre 2026 |
 | 9 | Facture de transport sanitaire : ce qu'elle contient, ce qu'elle ne dit pas | `/blog/facture-transport-sanitaire` | `/ar/blog/facture-transport-sanitaire` | 17 décembre 2026 |
 | 10 | 15, 141, 19, 177 : qui fait quoi au Maroc | `/blog/numeros-urgence-maroc` | `/ar/blog/numeros-urgence-maroc` | 17 décembre 2026 |
+| 11 | Transporter un parent âgé à Tétouan sans voiture adaptée | `/blog/transport-personne-agee-tetouan` | `/ar/blog/transport-personne-agee-tetouan` | 17 décembre 2026 |
+| 12 | Ambulance de nuit à Tétouan : comment joindre l'entreprise | `/blog/ambulance-nuit-tetouan` | `/ar/blog/ambulance-nuit-tetouan` | 17 décembre 2026 |
 
-Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les articles 4 à 12 restent au calendrier ci-dessous.
+Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Seul l'article 7 reste au calendrier ci-dessous, en attente de confirmation des villes réellement desservies.
 
 ## 3. Calendrier éditorial — 12 articles
 
@@ -146,7 +148,7 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/services/urgences-secours`, `/blog/ambulance-privee-ou-samu`, `/contact`
 - **Arabe** : `أرقام الطوارئ في المغرب: 15، 141، 19، 177`
 
-### Article 11 — Transporter un parent âgé qui ne peut plus prendre un taxi
+### Article 11 — Transporter un parent âgé qui ne peut plus prendre un taxi — **publié**
 
 - **Mot-clé principal** : transport personne âgée Tétouan
 - **Intention** : informationnelle puis commerciale
@@ -156,7 +158,7 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/services/transport-sanitaire`, `/services/accompagnement-medical`, `/contact`
 - **Arabe** : `نقل شخص مسنّ بتطوان دون سيارة مهيأة`
 
-### Article 12 — Nuit, week-end, jours fériés : joindre une ambulance à Tétouan
+### Article 12 — Nuit, week-end, jours fériés : joindre une ambulance à Tétouan — **publié**
 
 - **Mot-clé principal** : ambulance de nuit Tétouan
 - **Intention** : commerciale urgente
