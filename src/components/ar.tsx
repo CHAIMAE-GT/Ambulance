@@ -189,7 +189,7 @@ export function ArServiceBody({ service }: { service: Service }) {
               decoding="async"
             />
             <div className="p-5 text-sm text-muted">
-              <p>{service.secondary?.caption ?? "صورة توضيحية، تختلف عن إمكانات الشركة."}</p>
+              <p>{service.imageCaption ?? service.secondary?.caption ?? "صورة توضيحية، تختلف عن إمكانات الشركة."}</p>
               <div className="mt-4 border-t border-line pt-4">
                 <p className="font-semibold text-navy">الاتصال بـ TAMUDA INJAD</p>
                 <ul className="mt-1 flex flex-col gap-1">
@@ -215,8 +215,8 @@ export function ArServiceBody({ service }: { service: Service }) {
             <SmartImg
               src={service.secondary.src}
               alt={service.secondary.alt}
-              width={1280}
-              height={960}
+              width={service.secondary.width ?? 1280}
+              height={service.secondary.height ?? 960}
               className="h-full w-full object-cover"
               loading="lazy"
               decoding="async"

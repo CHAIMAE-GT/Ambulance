@@ -74,9 +74,10 @@ export type Service = {
   card: string;
   image: string;
   imageAlt: string;
+  imageCaption?: string;
   intro: string[];
   sections: { heading: string; paragraphs: string[]; points?: string[]; steps?: string[] }[];
-  secondary?: { src: string; alt: string; caption: string };
+  secondary?: { src: string; alt: string; caption: string; width?: number; height?: number };
   faqs: Faq[];
 };
 
@@ -91,6 +92,7 @@ export const services: Service[] = [
     card: "Un trajet en ambulance lorsque la personne doit être déplacée dans des conditions adaptées à sa mobilité, après confirmation de la demande.",
     image: "/photos/flotte-tamuda.jpg",
     imageAlt: "Plusieurs ambulances TAMUDA INJAD stationnées devant les locaux à Tétouan.",
+    imageCaption: "Ambulances TAMUDA INJAD stationnées devant les locaux, à Tétouan.",
     intro: [
       "Le transport sanitaire est le déplacement d’une personne en ambulance, lorsque marcher ou utiliser un véhicule ordinaire n’est pas adapté. TAMUDA INJAD, établie à Tétouan, prend ce type de demande et confirme ce qui peut être organisé avant le départ.",
       "Il ne s’agit ni d’une consultation, ni d’un avis sur un traitement. Le site décrit la prestation annoncée par l’entreprise. Le détail de chaque trajet — horaire, lieu de prise en charge, modalités — est fixé directement avec elle.",
@@ -165,9 +167,11 @@ export const services: Service[] = [
       },
     ],
     secondary: {
-      src: "/photos/ville.jpg",
-      alt: "Vue de Tétouan et des montagnes du Rif, depuis les toits de la ville.",
-      caption: "Tétouan, ville d’établissement de TAMUDA INJAD. Photographie de la ville, pas des locaux de l’entreprise.",
+      src: "/photos/brancard-ambulance.jpg",
+      width: 1600,
+      height: 900,
+      alt: "Membre d’équipe TAMUDA INJAD ouvrant l’arrière d’une ambulance ; brancard visible à l’intérieur, sans patient.",
+      caption: "Brancard dans une ambulance TAMUDA INJAD, sans patient.",
     },
     faqs: [
       {
@@ -198,6 +202,7 @@ export const services: Service[] = [
     card: "Une ligne ouverte de jour comme de nuit. La réalisation d’un trajet précis est confirmée au moment de l’appel, sans délai d’arrivée affiché.",
     image: "/photos/intervention-tamuda.jpg",
     imageAlt: "Ambulances TAMUDA INJAD dans une rue de Tétouan.",
+    imageCaption: "Ambulances TAMUDA INJAD dans une rue de Tétouan.",
     intro: [
       "L’intervention 24h/24 et 7j/7 est l’une des cinq prestations annoncées par TAMUDA INJAD. Concrètement, les trois numéros de l’entreprise peuvent être composés à toute heure, y compris la nuit, le week-end et les jours fériés.",
       "Décrocher ou rappeler ne signifie pas qu’un véhicule est déjà en route. Chaque transport est confirmé après un échange : lieu, destination, moment, personne joignable. Aucun délai d’arrivée n’est publié sur ce site, parce qu’aucun délai n’a été communiqué.",
@@ -266,10 +271,11 @@ export const services: Service[] = [
       },
     ],
     secondary: {
-      src: "/photos/interieur.jpg",
-      alt: "Brancard et équipement dans un habitacle d’ambulance, sans patient.",
-      caption:
-        "Habitacle d’ambulance montré à titre d’illustration. Ce n’est pas le matériel ni un véhicule de TAMUDA INJAD.",
+      src: "/photos/ambulances-file-rue.jpg",
+      width: 1600,
+      height: 900,
+      alt: "File d’ambulances TAMUDA INJAD dans une rue bordée de palmiers.",
+      caption: "Quatre ambulances TAMUDA INJAD en file dans une rue bordée de palmiers.",
     },
     faqs: [
       {
@@ -298,8 +304,9 @@ export const services: Service[] = [
     description:
       "Accompagnement médical annoncé par TAMUDA INJAD à Tétouan : présence prévue pendant un transport sanitaire. Les modalités exactes sont confirmées par l’entreprise, sans protocole de soins sur ce site.",
     card: "Une présence prévue pendant le trajet, lorsque la demande le justifie. Les conditions exactes sont dites par l’entreprise, pas sur cette page.",
-    image: "/photos/equipe-tamuda.jpg",
-    imageAlt: "L’équipe de TAMUDA INJAD réunie devant ses locaux à Tétouan.",
+    image: "/photos/cabine-ambulance-interieur.jpg",
+    imageAlt: "Membre d’équipe en tenue devant le moniteur patient, dans l’habitacle d’une ambulance TAMUDA INJAD.",
+    imageCaption: "Dans l’habitacle d’une ambulance TAMUDA INJAD : un membre d’équipe devant le moniteur patient.",
     intro: [
       "L’accompagnement médical est une prestation distincte du simple déplacement. Elle désigne, dans l’offre annoncée par TAMUDA INJAD, une présence associée au trajet, lorsque la demande le prévoit.",
       "Ce site ne décrit pas qui monte à bord, quel diplôme est requis, ni quels gestes sont réalisés. Ces précisions n’ont pas été communiquées pour publication. Elles se demandent directement à l’entreprise, en même temps que le trajet.",
@@ -367,9 +374,11 @@ export const services: Service[] = [
       },
     ],
     secondary: {
-      src: "/photos/interieur.jpg",
-      alt: "Arrière ouvert d’une ambulance, brancard vide, sans visage de patient.",
-      caption: "Illustration d’un aménagement sanitaire. Ce n’est pas la flotte de TAMUDA INJAD.",
+      src: "/photos/moniteur-patient.jpg",
+      width: 1600,
+      height: 900,
+      alt: "Écran d’un moniteur patient allumé, à côté d’un détendeur de bouteille de gaz, dans l’habitacle.",
+      caption: "Moniteur patient allumé dans l’habitacle d’une ambulance TAMUDA INJAD, sans patient.",
     },
     faqs: [
       {
@@ -400,6 +409,7 @@ export const services: Service[] = [
     card: "Organiser un trajet entre deux établissements de santé, ou entre un établissement et une adresse, une fois la demande confirmée.",
     image: "/photos/ambulance-tamuda.jpg",
     imageAlt: "Ambulances TAMUDA INJAD garées devant les locaux, vues depuis la rue.",
+    imageCaption: "L’équipe TAMUDA INJAD réunie devant ses locaux à Tétouan.",
     intro: [
       "Le transfert hospitalier est le déplacement d’une personne depuis un établissement de santé vers un autre, ou entre un établissement et une adresse convenue — souvent le domicile. TAMUDA INJAD l’annonce parmi ses prestations, depuis Tétouan.",
       "L’entreprise ne se substitue pas à l’établissement. Elle organise le trajet qui lui est demandé, après en avoir confirmé la possibilité. L’heure de sortie, le service d’accueil et le nom d’un interlocuteur sur place sont les points qui rendent cette organisation possible.",
@@ -472,9 +482,11 @@ export const services: Service[] = [
       },
     ],
     secondary: {
-      src: "/photos/medina.jpg",
-      alt: "Ruelle blanche de la médina de Tétouan, arches et balcons.",
-      caption: "Médina de Tétouan. Les accès étroits se signalent au moment de la demande : cette photo n’est pas le siège de l’entreprise.",
+      src: "/photos/materiel-etagere.jpg",
+      width: 1600,
+      height: 900,
+      alt: "Étagère de matériel : boîtes de colliers cervicaux, tensiomètre et tubulures, dans une ambulance.",
+      caption: "Étagère de matériel dans l’habitacle d’une ambulance TAMUDA INJAD, sans patient.",
     },
     faqs: [
       {
@@ -505,6 +517,7 @@ export const services: Service[] = [
     card: "Une prestation annoncée par l’entreprise, distincte des secours publics. En danger immédiat : 15 ou 141, avant tout autre appel.",
     image: "/photos/base-tamuda.jpg",
     imageAlt: "Vue aérienne des ambulances et des locaux de TAMUDA INJAD à Tétouan.",
+    imageCaption: "Vue aérienne des ambulances et des locaux de TAMUDA INJAD à Tétouan.",
     intro: [
       "Urgences et secours figure parmi les services annoncés par TAMUDA INJAD. Cette page sert d’abord à éviter une confusion : l’entreprise n’est pas la Protection civile et n’est pas le SAMU.",
       "Si une vie est en danger — personne inconsciente, qui respire mal, accident, incendie, douleur thoracique brutale — composez le 15 ou le 141 avant d’appeler TAMUDA INJAD. Ces numéros sont ceux des secours publics au Maroc.",
@@ -578,9 +591,11 @@ export const services: Service[] = [
       },
     ],
     secondary: {
-      src: "/photos/nuit.jpg",
-      alt: "Tétouan la nuit, toits blancs et lumières au loin.",
-      caption: "Tétouan la nuit. L’intervention 24h/24 est une autre page : elle ne remplace pas les secours publics.",
+      src: "/photos/sac-urgences-ouvert.jpg",
+      width: 1600,
+      height: 900,
+      alt: "Sacoche de secours ouverte : gants d’examen, boîtes et matériel emballé.",
+      caption: "Sacoche de secours ouverte : gants d’examen, boîtes et matériel emballé.",
     },
     faqs: [
       {

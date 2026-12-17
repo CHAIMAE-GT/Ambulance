@@ -320,7 +320,7 @@ export function ServiceBody({ service }: { service: Service }) {
               decoding="async"
             />
             <div className="p-5 text-sm text-muted">
-              <p>{service.secondary?.caption ?? "Image illustrative, distincte des moyens de l’entreprise."}</p>
+              <p>{service.imageCaption ?? service.secondary?.caption ?? "Image illustrative, distincte des moyens de l’entreprise."}</p>
               <div className="mt-4 border-t border-line pt-4">
                 <p className="font-semibold text-navy">Joindre TAMUDA INJAD</p>
                 <Phones />
@@ -335,8 +335,8 @@ export function ServiceBody({ service }: { service: Service }) {
             src={service.secondary.src}
             alt={service.secondary.alt}
             caption={service.secondary.caption}
-            width={1280}
-            height={960}
+            width={service.secondary.width ?? 1280}
+            height={service.secondary.height ?? 960}
             className="overflow-hidden"
           />
         </div>

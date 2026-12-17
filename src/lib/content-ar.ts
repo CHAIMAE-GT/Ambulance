@@ -1,3 +1,4 @@
+import { galleryPhotos } from "./gallery";
 import { siteUrl, type Faq, type Service } from "./site";
 
 // Version arabe (ar standard, lisible au Maroc). Règle inchangée : rien n'est
@@ -13,9 +14,9 @@ export const servicesAr: Service[] = [
     description:
       "تنظّم TAMUDA INJAD النقل الصحي بتطوان: رحلة بسيارة إسعاف تُؤكَّد هاتفيًا، بين عنوان ومؤسسة. لا أسعار منشورة، ولا حالات طارئة تهدد الحياة.",
     card: "رحلة بسيارة إسعاف عندما يلزم نقل شخص في ظروف ملائمة لحركيته، بعد تأكيد الطلب.",
-    image: "/photos/interieur.jpg",
-    imageAlt:
-      "صورة توضيحية لحيّز سيارة إسعاف مع حِمالة فارغة ومعدات مرتبة. صورة غير تعاقدية، وليست سيارة تابعة لـ TAMUDA INJAD.",
+    image: galleryPhotos.brancard.src,
+    imageAlt: galleryPhotos.brancard.ar.alt,
+    imageCaption: "حِمالة فارغة داخل سيارة إسعاف تابعة لـ TAMUDA INJAD.",
     intro: [
       "النقل الصحي هو نقل شخص بسيارة إسعاف عندما لا يكون المشي أو استخدام سيارة عادية مناسبًا. تتولى TAMUDA INJAD، المؤسسة بتطوان، هذا النوع من الطلبات وتؤكد ما يمكن تنظيمه قبل الانطلاق.",
       "المعني هنا لا يكون استشارة ولا رأيًا في علاج. الموقع يصف الخدمة المعلَن عنها من طرف الشركة. تفاصيل كل رحلة — التوقيت، مكان الاستلام، الشروط — تُحدَّد مباشرة معها.",
@@ -121,8 +122,9 @@ export const servicesAr: Service[] = [
     description:
       "تعلن TAMUDA INJAD تدخلًا على مدار 24 ساعة و7 أيام في الأسبوع بتطوان. ثلاثة أرقام للاتصال في أي وقت. يُؤكَّد النقل عند الحوار، دون مدة منشورة.",
     card: "خط مفتوح نهارًا وليلًا. إنجاز الرحلة المطلوبة يُؤكَّد لحظة الاتصال، دون مدة وصول معروضة.",
-    image: "/photos/nuit.jpg",
-    imageAlt: "تطوان ليلًا، أنوار المدينة عند سفح الجبال.",
+    image: galleryPhotos.cortege.src,
+    imageAlt: galleryPhotos.cortege.ar.alt,
+    imageCaption: "منظر جوي لسيارات إسعاف TAMUDA INJAD في شارع.",
     intro: [
       "التدخل على مدار 24 ساعة و7 أيام في الأسبوع إحدى الخدمات الخمس المعلَن عنها من طرف TAMUDA INJAD. وعمليًا، يمكن الاتصال بالأرقام الثلاثة للشركة في أي وقت، بما في ذلك الليل ونهاية الأسبوع وأيام العطل.",
       "الرد على الاتصال أو إعادة الاتصال لا تعني أن سيارة في الطريق بالفعل. يُؤكَّد كل نقل بعد حوار: المكان، الوجهة، الوقت، الشخص القابلة للاتصال. لا تُنشر أي مدة وصول على هذا الموقع، لأنه لم تُبلَّغ أي مدة.",
@@ -191,9 +193,11 @@ export const servicesAr: Service[] = [
       },
     ],
     secondary: {
-      src: "/photos/interieur.jpg",
-      alt: "حِمالة ومعدات داخل حيّز سيارة إسعاف، دون مريض.",
-      caption: "حيّز سيارة إسعاف معروض للتوضيح. ليس معدات ولا سيارة تابعة لـ TAMUDA INJAD.",
+      src: galleryPhotos.ambulancesFileRue.src,
+      width: 1600,
+      height: 900,
+      alt: galleryPhotos.ambulancesFileRue.ar.alt,
+      caption: galleryPhotos.ambulancesFileRue.ar.caption,
     },
     faqs: [
       {
@@ -222,8 +226,9 @@ export const servicesAr: Service[] = [
     description:
       "مرافقة طبية معلَن عنها من TAMUDA INJAD بتطوان: حضور مقرَّر أثناء النقل الصحي. تُؤكَّد التفاصيل الدقيقة من الشركة، دون أي بروتوكول علاجي على هذا الموقع.",
     card: "حضور مقرَّر أثناء الرحلة عندما تبرّره الطلبية. الشروط الدقيقة تقولها الشركة، لا هذه الصفحة.",
-    image: "/photos/cabine.jpg",
-    imageAlt: "صورة توضيحية لحيّز صحي مع حِمالة ومقابس جدارية، دون مريض. صورة غير تعاقدية.",
+    image: galleryPhotos.cabineInterieur.src,
+    imageAlt: galleryPhotos.cabineInterieur.ar.alt,
+    imageCaption: "عضو من الفريق أمام شاشة مراقبة المريض داخل سيارة إسعاف TAMUDA INJAD.",
     intro: [
       "المرافقة الطبية خدمة تختلف عن مجرد النقل. تعني، في العرض المعلَن عنه من TAMUDA INJAD، حضورًا مقترنًا بالرحلة عندما تتوقعه الطلبية.",
       "لا يصف هذا الموقع من يصعد إلى السيارة، ولا أي شهادة مطلوبة، ولا أي إجراءات تُنجَز. هذه التفاصيل لم تُبلَّغ للنشر. تُطلَب مباشرة من الشركة، في الوقت نفسه مع الرحلة.",
@@ -291,9 +296,11 @@ export const servicesAr: Service[] = [
       },
     ],
     secondary: {
-      src: "/photos/interieur.jpg",
-      alt: "مؤخرة سيارة إسعاف مفتوحة، حِمالة فارغة، دون وجه مريض.",
-      caption: "صورة توضيحية لتجهيز صحي. ليست أسطول TAMUDA INJAD.",
+      src: galleryPhotos.moniteurPatient.src,
+      width: 1600,
+      height: 900,
+      alt: galleryPhotos.moniteurPatient.ar.alt,
+      caption: galleryPhotos.moniteurPatient.ar.caption,
     },
     faqs: [
       {
@@ -322,8 +329,9 @@ export const servicesAr: Service[] = [
     description:
       "النقل بين المؤسسات الاستشفائية مع TAMUDA INJAD بتطوان: رحلة بين مؤسستين أو نحو عنوان، تُنظَّم بعد التأكيد. بيانات الاتصال، التحضير وحدود الخدمة.",
     card: "تنظيم رحلة بين مؤسستين للعلاج، أو بين مؤسسة وعنوان، بعد تأكيد الطلبية.",
-    image: "/photos/palais.jpg",
-    imageAlt: "عمارة بيضاء ونخيل بتطوان، ساحة وسور المدينة تحت سماء زرقاء.",
+    image: galleryPhotos.equipe.src,
+    imageAlt: galleryPhotos.equipe.ar.alt,
+    imageCaption: "السيارات والفريق أمام مقر TAMUDA INJAD.",
     intro: [
       "النقل الاستشفائي هو نقل شخص من مؤسسة صحية إلى أخرى، أو بين مؤسسة وعنوان متفق عليه — غالبًا المنزل. تعلن عنه TAMUDA INJAD ضمن خدماتها، من تطوان.",
       "الشركة لا تحل محل المؤسسة. إنها تنظم الرحلة المطلوبة منها، بعد تأكيد إمكانيتها. ساعة الخروج، قسم الاستقبال واسم مُحاوِر في المكان هي النقاط التي تجعل هذا التنظيم ممكنًا.",
@@ -396,9 +404,11 @@ export const servicesAr: Service[] = [
       },
     ],
     secondary: {
-      src: "/photos/medina.jpg",
-      alt: "زقاق أبيض في مدينة تطوان العتيقة، أقواس وشرفات.",
-      caption: "المدينة العتيقة بتطوان. الوصول الضيق يُبلَّغ لحظة الطلب: هذه الصورة ليست مقر الشركة.",
+      src: galleryPhotos.etagereMateriel.src,
+      width: 1600,
+      height: 900,
+      alt: galleryPhotos.etagereMateriel.ar.alt,
+      caption: galleryPhotos.etagereMateriel.ar.caption,
     },
     faqs: [
       {
@@ -429,6 +439,7 @@ export const servicesAr: Service[] = [
     card: "خدمة معلَن عنها من الشركة، تختلف عن خدمات الإنقاذ العمومية. في خطر فوري: 15 أو 141، قبل أي اتصال آخر.",
     image: "/photos/kasbah.jpg",
     imageAlt: "أسوار وجبال الريف على أطراف تطوان تحت سماء صافية.",
+    imageCaption: "أسوار وجبال الريف على أطراف تطوان.",
     intro: [
       "تظهر «الحالات الطارئة والإنقاذ» ضمن الخدمات المعلَن عنها من TAMUDA INJAD. هذه الصفحة تهدف أولًا إلى تفادي اللبس: الشركة ليست الوقاية المدنية ولا المساعدة الطبية المستعجلة.",
       "إذا كانت حياة مهددة — شخص فاقد للوعي، يتنفس بصعوبة، حادث، حريق، ألم حاد مفاجئ في الصدر — اتصل بالرقم 15 أو 141 قبل الاتصال بـ TAMUDA INJAD. هذان هما رقما خدمات الإنقاذ العمومية بالمغرب.",
@@ -501,9 +512,11 @@ export const servicesAr: Service[] = [
       },
     ],
     secondary: {
-      src: "/photos/nuit.jpg",
-      alt: "تطوان ليلًا، أسطح بيضاء وأنوار في الأفق.",
-      caption: "تطوان ليلًا. التدخل على مدار 24 ساعة صفحة أخرى: لا تحل محل خدمات الإنقاذ العمومية.",
+      src: galleryPhotos.sacUrgences.src,
+      width: 1600,
+      height: 900,
+      alt: galleryPhotos.sacUrgences.ar.alt,
+      caption: galleryPhotos.sacUrgences.ar.caption,
     },
     faqs: [
       {

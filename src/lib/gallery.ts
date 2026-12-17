@@ -144,12 +144,122 @@ export const galleryPhotos = {
       caption: "سيارة إسعاف TAMUDA INJAD وكتابتها بالعربية.",
     },
   },
+  pousseSeringue: {
+    src: "/photos/materiel-pousse-seringue.jpg",
+    ...size,
+    fr: {
+      alt: "Pousse-seringue électrique et moniteur médical avec leurs câbles, sans patient.",
+      caption: "Pousse-seringue électrique et moniteur, dans l’habitacle, sans patient.",
+    },
+    ar: {
+      alt: "مضخة حقن كهربائية وشاشة مراقبة مع أسلاكهما، دون مريض.",
+      caption: "مضخة حقن وشاشة مراقبة داخل المقصورة، دون مريض.",
+    },
+  },
+  sacUrgences: {
+    src: "/photos/sac-urgences-ouvert.jpg",
+    ...size,
+    fr: {
+      alt: "Sacoche de secours ouverte : gants d’examen, boîtes et matériel emballé.",
+      caption: "Sacoche de secours ouverte : gants d’examen, boîtes et matériel emballé.",
+    },
+    ar: {
+      alt: "حقيبة إسعاف مفتوحة: قفازات فحص وعلب ومعدات مغلّفة.",
+      caption: "حقيبة إسعاف مفتوحة: قفازات وعلب ومعدات مغلّفة.",
+    },
+  },
+  ambulancesFileRue: {
+    src: "/photos/ambulances-file-rue.jpg",
+    ...size,
+    fr: {
+      alt: "File d’ambulances TAMUDA INJAD dans une rue bordée de palmiers.",
+      caption: "Quatre ambulances TAMUDA INJAD en file dans une rue bordée de palmiers.",
+    },
+    ar: {
+      alt: "صفّ من سيارات إسعاف TAMUDA INJAD في شارع تحيط به النخيل.",
+      caption: "سيارات إسعاف TAMUDA INJAD في شارع تحيط به النخيل.",
+    },
+  },
+  etagereMateriel: {
+    src: "/photos/materiel-etagere.jpg",
+    ...size,
+    fr: {
+      alt: "Étagère de matériel : boîtes de colliers cervicaux, tensiomètre et tubulures, dans une ambulance.",
+      caption: "Étagère de matériel dans l’habitacle : colliers cervicaux, tensiomètre, tubulures.",
+    },
+    ar: {
+      alt: "رفّ معدات داخل المقصورة: علب أطواق عنقية، جهاز قياس ضغط وأنابيب.",
+      caption: "رفّ معدات داخل المقصورة: أطواق عنقية وجهاز ضغط وأنابيب.",
+    },
+  },
+  agenceAerienneMatin: {
+    src: "/photos/agence-aerienne-matin.jpg",
+    ...size,
+    fr: {
+      alt: "Vue aérienne des locaux de TAMUDA INJAD, des ambulances stationnées devant et du carrefour voisin.",
+      caption: "Vue aérienne des locaux de TAMUDA INJAD et des ambulances stationnées devant.",
+    },
+    ar: {
+      alt: "منظر جوي لمقر TAMUDA INJAD وسيارات الإسعاف المتوقفة أمامه والدوّار المجاور.",
+      caption: "المقر وسيارات الإسعاف أمامه، منظر جوي.",
+    },
+  },
+  moniteurPatient: {
+    src: "/photos/moniteur-patient.jpg",
+    ...size,
+    fr: {
+      alt: "Écran d’un moniteur patient allumé, à côté d’un détendeur de bouteille de gaz, dans l’habitacle.",
+      caption: "Moniteur patient allumé dans l’habitacle, à côté du détendeur, sans patient.",
+    },
+    ar: {
+      alt: "شاشة مراقبة المريض مشتغلة داخل المقصورة، إلى جانب منظّم أسطوانة الغاز.",
+      caption: "شاشة المراقبة مشتغلة داخل المقصورة، دون مريض.",
+    },
+  },
+  appareilOxygene: {
+    src: "/photos/appareil-oxygene.jpg",
+    ...size,
+    fr: {
+      alt: "Écran de commande d’un appareil OxyMag avec choix du profil patient et sa tubulure.",
+      caption: "Appareil OxyMag et sa tubulure, dans l’habitacle.",
+    },
+    ar: {
+      alt: "شاشة تحكّم في جهاز OxyMag مع اختيار فئة المريض وأنبوبه.",
+      caption: "جهاز OxyMag وأنبوبه داخل المقصورة.",
+    },
+  },
+  agenceAerienneQuartier: {
+    src: "/photos/agence-aerienne-quartier.jpg",
+    ...size,
+    fr: {
+      alt: "Vue aérienne rapprochée des locaux de TAMUDA INJAD et des ambulances alignées devant, dans le quartier.",
+      caption: "Vue aérienne des locaux et des ambulances alignées devant.",
+    },
+    ar: {
+      alt: "منظر جوي قريب لمقر TAMUDA INJAD وسيارات الإسعاف المصطفة أمامه في الحي.",
+      caption: "المقر والسيارات المصطفة أمامه، منظر جوي.",
+    },
+  },
+  cabineInterieur: {
+    src: "/photos/cabine-ambulance-interieur.jpg",
+    ...size,
+    fr: {
+      alt: "Membre d’équipe en tenue devant le moniteur patient, dans l’habitacle d’une ambulance TAMUDA INJAD.",
+      caption: "Dans l’habitacle : un membre d’équipe devant le moniteur patient et les bouteilles.",
+    },
+    ar: {
+      alt: "عضو من الفريق بزيّه أمام شاشة مراقبة المريض داخل سيارة إسعاف تابعة لـ TAMUDA INJAD.",
+      caption: "داخل المقصورة: عضو من الفريق أمام شاشة مراقبة المريض والأسطوانات.",
+    },
+  },
 } satisfies Record<string, GalleryPhoto>;
 
 export const homeGalleryFr: GalleryPhoto[] = [
-  galleryPhotos.agenceAerienne,
+  galleryPhotos.agenceAerienneMatin,
   galleryPhotos.cortege,
   galleryPhotos.equipe,
+  galleryPhotos.ambulancesFileRue,
+  galleryPhotos.cabineInterieur,
   galleryPhotos.brancard,
   galleryPhotos.conducteur,
   galleryPhotos.giratoire,
@@ -157,9 +267,11 @@ export const homeGalleryFr: GalleryPhoto[] = [
 
 export const homeGalleryAr: GalleryPhoto[] = [
   galleryPhotos.marquageArabe,
-  galleryPhotos.agenceAerienne,
+  galleryPhotos.agenceAerienneMatin,
   galleryPhotos.cortege,
   galleryPhotos.equipe,
+  galleryPhotos.ambulancesFileRue,
+  galleryPhotos.cabineInterieur,
   galleryPhotos.brancard,
   galleryPhotos.carrefour,
 ];
@@ -167,10 +279,21 @@ export const homeGalleryAr: GalleryPhoto[] = [
 export const aboutGalleryFr: GalleryPhoto[] = [
   galleryPhotos.equipe,
   galleryPhotos.agenceAerienne,
+  galleryPhotos.agenceAerienneMatin,
   galleryPhotos.ambulanceAgence,
+  galleryPhotos.ambulancesFileRue,
   galleryPhotos.brancard,
   galleryPhotos.conducteur,
   galleryPhotos.marquageArabe,
+];
+
+export const equipmentGalleryFr: GalleryPhoto[] = [
+  galleryPhotos.cabineInterieur,
+  galleryPhotos.moniteurPatient,
+  galleryPhotos.appareilOxygene,
+  galleryPhotos.pousseSeringue,
+  galleryPhotos.etagereMateriel,
+  galleryPhotos.sacUrgences,
 ];
 
 export const zoneGalleryFr: GalleryPhoto[] = [
@@ -178,6 +301,8 @@ export const zoneGalleryFr: GalleryPhoto[] = [
   galleryPhotos.avenue,
   galleryPhotos.carrefour,
   galleryPhotos.agenceAerienne,
+  galleryPhotos.agenceAerienneMatin,
+  galleryPhotos.agenceAerienneQuartier,
 ];
 
 /** Traduit une liste de photos dans la langue demandée, pour le carrousel. */

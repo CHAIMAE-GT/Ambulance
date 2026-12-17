@@ -953,6 +953,7 @@ const accompagnerFr: BlogContent = {
       text: "L’accompagnant rassure, tient une main, parle — il ne soigne pas et ne monte pas à la place de quelqu’un d’autre. Le nombre de personnes autorisées à bord est une décision de l’entreprise, dite au téléphone : ne le supposez pas.",
     },
 
+    img(galleryPhotos.cabineInterieur, "fr"),
     { type: "h2", text: "À l’arrivée" },
     {
       type: "p",
@@ -1029,6 +1030,7 @@ const accompagnerAr: BlogContent = {
       text: "المرافق يطمئن، يمسك يدًا، يتحدث — ولا يعالج ولا يصعد مكان أحد. عدد الأشخاص المسموح لهم بالصعود قرار الشركة، يُقال هاتفيًا: لا تفترضوه.",
     },
 
+    img(galleryPhotos.cabineInterieur, "ar"),
     { type: "h2", text: "عند الوصول" },
     {
       type: "p",

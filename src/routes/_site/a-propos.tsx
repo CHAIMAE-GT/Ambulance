@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { CtaBand, JsonLd, Phones, SmartImg } from "@/components/blocks";
 import { PhotoCarousel } from "@/components/gallery";
-import { aboutGalleryFr, localizedPhotos } from "@/lib/gallery";
+import { aboutGalleryFr, equipmentGalleryFr, localizedPhotos } from "@/lib/gallery";
 import { businessJsonLd, company, pageMeta, services, breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/a-propos")({
@@ -98,6 +98,21 @@ function About() {
           items={localizedPhotos(aboutGalleryFr, "fr")}
           lang="fr"
           label="Photos de l’équipe et des véhicules TAMUDA INJAD"
+        />
+      </section>
+      <section className="wrap pb-16" aria-labelledby="galerie-equipement">
+        <p className="eyebrow">Dans l’habitacle</p>
+        <h2 id="galerie-equipement" className="display mt-3 max-w-2xl text-4xl text-navy">
+          Le matériel à bord, en images.
+        </h2>
+        <p className="mt-4 max-w-2xl text-muted">
+          Photos prises dans l’habitacle d’une ambulance de l’entreprise, sans patient. Les légendes décrivent ce
+          qui est visible, sans plus.
+        </p>
+        <PhotoCarousel
+          items={localizedPhotos(equipmentGalleryFr, "fr")}
+          lang="fr"
+          label="Matériel à bord d’une ambulance TAMUDA INJAD"
         />
       </section>
       <section className="bg-white py-14">

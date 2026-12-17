@@ -55,3 +55,7 @@ Dix photos fournies par l'entreprise (vues aériennes de la ville et du siège, 
 - plaques minéralogiques lisibles floutées avant publication ; légendes et textes alternatifs FR/AR dans `src/lib/gallery.ts` (test : `src/lib/gallery.test.ts`) ;
 - carrousels en chargement paresseux (`loading="lazy"`, `decoding="async"`), conteneur `aspect-video` et dimensions 1600 × 900 fixées : aucun décalage de mise en page ;
 - mesure locale de l'accueil après ajout : LCP 2 252 ms, CLS 0,017, transfert 3,29 Mo, 25 requêtes (inchangé par rapport à la mesure précédente, les photos du carrousel restant hors du premier écran et chargées à la demande).
+
+## Deuxième série de photos — 17 décembre 2026
+
+Neuf photos supplémentaires (habitacle, matériel, file d'ambulances, vues aériennes du siège ; la dixième pièce jointe était identique à `ambulance-marquage-arabe.jpg` déjà en ligne) ont été converties dans les mêmes conditions : 1600 × 900, WebP qualité 72 (64 pour les deux vues aériennes), JPEG qualité 78 en repli. Poids : 9 fichiers WebP = 0.84 Mo (32 à 234 Ko, moyenne 95 Ko), JPEG = 1.54 Mo. Elles enrichissent les carrousels d'accueil (8 images), d'À propos (8 + 6 pour le matériel) et de Zone d'intervention (6), remplacent les illustrations non contractuelles des pages services FR/AR par des photos réelles de l'entreprise, et illustrent l'article « Accompagner un proche ». Plaque lisible d'une ambulance floutée sur la photo de file en rue.
