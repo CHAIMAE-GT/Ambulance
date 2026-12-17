@@ -75,3 +75,13 @@ test("alternates are reciprocal for every declared pair", () => {
     assert.equal(alternatesAr.find((entry) => entry.hreflang === "fr-MA").path, path);
   }
 });
+
+test("llms.txt suit un changement de domaine même après une première synchronisation", () => {
+  const llms = updateLlmsSite(
+    "# TAMUDA INJAD\nSite: https://old.example\n\n- [X](https://ancetre.example/faq)\n",
+    "https://nouveau.example",
+  );
+  assert.ok(llms.includes("Site: https://nouveau.example"));
+  assert.ok(llms.includes("https://nouveau.example/faq"));
+  assert.doesNotMatch(llms, /ancetre\.example/);
+});

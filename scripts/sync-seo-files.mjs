@@ -163,6 +163,10 @@ export function updateLlmsSite(content, siteUrl) {
   lines.splice(1, 0, origin ? `Site: ${origin}` : "Domaine public : à confirmer.", "");
   let out = `${lines.join("\n")}\n`;
   if (origin) {
+    // Le domaine peut changer (SITE_URL) : on réécrit l'hôte de tous les liens
+    // Markdown, pas seulement le marqueur de départ, sinon un fichier déjà
+    // synchronisé garderait l'ancien domaine après un changement.
+    out = out.replace(/\]\(https:\/\/[^/)\s]+/g, `](${origin}`);
     out = out.split("https://VOTRE-DOMAINE.ma").join(origin);
   }
   return out;
