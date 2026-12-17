@@ -30,6 +30,9 @@ Requêtes secondaires à intégrer naturellement dans les articles : « comment 
 | 2 | Ambulance privée ou SAMU : qui appeler, quand ? (page pilier « urgence perçue ») | `/blog/ambulance-privee-ou-samu` | `/ar/blog/ambulance-privee-ou-samu` | 28 novembre 2026, complété le 17 décembre 2026 |
 | 1 | Organiser un transport sanitaire à Tétouan : les six informations à préparer | `/blog/organiser-transport-sanitaire-tetouan` | `/ar/blog/organiser-transport-sanitaire-tetouan` | 17 décembre 2026 |
 | 3 | Sortie d'hôpital à Tétouan : préparer le transport du retour | `/blog/sortie-hopital-tetouan` | `/ar/blog/sortie-hopital-tetouan` | 17 décembre 2026 |
+| 4 | Transport pour dialyse à Tétouan : organiser les allers-retours | `/blog/transport-dialyse-tetouan` | `/ar/blog/transport-dialyse-tetouan` | 17 décembre 2026 |
+| 5 | Personne alitée ou en fauteuil : quel transport demander à Tétouan ? | `/blog/personne-alitee-fauteuil-roulant` | `/ar/blog/personne-alitee-fauteuil-roulant` | 17 décembre 2026 |
+| 6 | Accompagner un proche pendant un transport sanitaire | `/blog/accompagner-proche-transport-sanitaire` | `/ar/blog/accompagner-proche-transport-sanitaire` | 17 décembre 2026 |
 
 Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les articles 4 à 12 restent au calendrier ci-dessous.
 
@@ -67,7 +70,7 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/services/transfert-hospitalier`, `/services/accompagnement-medical`, `/contact`
 - **Arabe** : `الخروج من المستشفى بتطوان: تحضير النقل`
 
-### Article 4 — Dialyse : organiser les allers-retours réguliers
+### Article 4 — Dialyse : organiser les allers-retours réguliers — **publié**
 
 - **Mot-clé principal** : transport dialyse Tétouan
 - **Intention** : transactionnelle récurrente
@@ -78,7 +81,7 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/services/transport-sanitaire`, `/services/intervention-24h`, `/contact`
 - **Arabe** : `غسيل الكلى بتطوان: تنظيم الذهاب والإياب`
 
-### Article 5 — Personne alitée ou en fauteuil : quel véhicule demander ?
+### Article 5 — Personne alitée ou en fauteuil : quel véhicule demander ? — **publié**
 
 - **Mot-clé principal** : ambulance personne alitée Tétouan
 - **Intention** : informationnelle puis commerciale
@@ -88,7 +91,7 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/services/transport-sanitaire`, `/zone-intervention`, `/contact`
 - **Arabe** : `شخص طريح الفراش أو على كرسي متحرك: أي وسيلة نقل؟`
 
-### Article 6 — Accompagner un proche pendant un transport sanitaire
+### Article 6 — Accompagner un proche pendant un transport sanitaire — **publié**
 
 - **Mot-clé principal** : accompagner proche transport ambulance
 - **Intention** : informationnelle

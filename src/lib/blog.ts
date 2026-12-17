@@ -538,6 +538,508 @@ const ambulancePriveeAr: BlogContent = {
   ],
 };
 
+const dialyseFr: BlogContent = {
+  title: "Transport pour dialyse à Tétouan : organiser les allers-retours",
+  seoTitle: "Transport pour dialyse à Tétouan : organiser les allers-retours",
+  description:
+    "Séances régulières, mêmes horaires : comment décrire une demande récurrente, ce qui se confirme à chaque trajet, et pourquoi aucun tarif n’est publié ici.",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  breadcrumb: "Transport pour dialyse à Tétouan",
+  lead: [
+    "Quand les séances reviennent chaque semaine aux mêmes horaires, la question n’est plus « comment organiser un trajet » mais « comment organiser le même trajet, plusieurs fois ». Voici comment décrire une demande récurrente et ce qui reste à confirmer à chaque fois.",
+    "Cet article ne dit rien de la fréquence ou des modalités des séances : elles appartiennent à l’équipe soignante. Il traite seulement du déplacement.",
+  ],
+  blocks: [
+    { type: "h2", text: "Décrire une demande qui se répète" },
+    {
+      type: "p",
+      text: "Une demande récurrente se décrit une première fois en entier : lieu de départ, établissement et entrée, jours et créneaux habituels, accès au logement, position de la personne pendant le trajet. Une fois ce cadre posé, chaque séance n’est plus qu’une confirmation — ou une modification.",
+    },
+    {
+      type: "p",
+      text: "Le site ne publie aucun engagement de récurrence : il décrit ce que l’entreprise annonce. Ce qu’elle peut confirmer, et selon quelles conditions, se dit au téléphone, séance par séance ou pour une période convenue.",
+    },
+
+    { type: "h2", text: "Ce qui peut changer d’une séance à l’autre" },
+    {
+      type: "ul",
+      items: [
+        "L’heure de la séance, décalée par l’établissement.",
+        "La durée sur place, qui décide de l’heure de retour.",
+        "La position de la personne pendant le trajet, si elle change.",
+        "L’accès au logement ou au service, en cas de travaux ou de déménagement.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Chacun de ces changements se signale par téléphone dès qu’il est connu. La règle reste celle de tous les trajets : rien n’est engagé sans confirmation expresse de l’entreprise.",
+    },
+
+    { type: "h2", text: "Attente sur place ou retour" },
+    {
+      type: "p",
+      text: "Deux organisations existent : le véhicule attend sur place, ou il revient chercher la personne à l’heure convenue. Laquelle s’applique à votre séance dépend de la disponibilité du moment — c’est une question à poser, pas une promesse à supposer. Demandez-le explicitement au premier appel, et faites-le confirmer pour chaque séance où l’horaire de fin est incertain.",
+    },
+
+    { type: "h2", text: "Questions à poser au premier appel" },
+    {
+      type: "ol",
+      items: [
+        "La demande peut-elle être confirmée séance par séance ?",
+        "Que se passe-t-il si la séance se termine plus tôt ou plus tard que prévu ?",
+        "Un changement d’heure doit-il être signalé la veille ou le jour même ?",
+        "Quelles informations l’entreprise souhaite-t-elle recevoir à chaque appel ?",
+      ],
+    },
+
+    { type: "h2", text: "Ce que le site ne dit pas" },
+    {
+      type: "p",
+      text: "Aucune fréquence de séances, aucun tarif, aucun délai : ces éléments ne sont ni publiés ni supposés ici. La fréquence relève de l’équipe soignante ; les conditions du trajet, de l’entreprise, au téléphone.",
+    },
+    {
+      type: "note",
+      text: "En cas de danger immédiat pour la vie, le 15 (Protection civile) ou le 141 (SAMU) restent les premiers numéros. TAMUDA INJAD est une entreprise privée de transport sanitaire.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services/transport-sanitaire", label: "Transport sanitaire : ce que couvre la prestation" },
+        { to: "/services/intervention-24h", label: "Intervention 24h/24" },
+        { to: "/contact", label: "Contacter TAMUDA INJAD" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "La fréquence des séances est-elle décidée par le transporteur ?",
+      a: "Non. La fréquence et les modalités des séances relèvent de l’équipe soignante. L’entreprise organise le déplacement aux jours et heures convenus.",
+    },
+    {
+      q: "Peut-on demander un transport récurrent ?",
+      a: "La demande se décrit une fois, puis se confirme trajet par trajet. L’entreprise dit au téléphone ce qu’elle peut confirmer et pour quelle période.",
+    },
+    {
+      q: "Le véhicule peut-il attendre sur place ?",
+      a: "C’est une des deux organisations possibles, avec le retour à l’heure convenue. Laquelle s’applique dépend de la disponibilité : à demander et à faire confirmer.",
+    },
+    {
+      q: "Un tarif pour les allers-retours est-il publié ?",
+      a: "Non. Le site ne publie aucun barème ; les conditions sont confirmées par téléphone avant le départ.",
+    },
+  ],
+};
+
+const dialyseAr: BlogContent = {
+  title: "غسيل الكلى بتطوان: تنظيم الذهاب والإياب",
+  seoTitle: "غسيل الكلى بتطوان: تنظيم الذهاب والإياب",
+  description:
+    "حصص منتظمة وفي التوقيت نفسه: كيف تصفون طلبًا متكررًا، وما يُؤكَّد في كل رحلة، ولماذا لا تُنشر أي تعريفة هنا.",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  breadcrumb: "غسيل الكلى بتطوان",
+  lead: [
+    "عندما تتكرر الحصص كل أسبوع في التوقيت نفسه، لم يعد السؤال «كيف ننظّم رحلة؟» بل «كيف ننظّم الرحلة نفسها مرات عديدة؟». إليكم كيف تصفون طلبًا متكررًا وما يبقى للتأكيد في كل مرة.",
+    "هذا المقال لا يقول شيئًا عن عدد الحصص أو شروطها: ذلك من شأن الفريق المعالج. هو يتناول التنقل فقط.",
+  ],
+  blocks: [
+    { type: "h2", text: "وصف طلب متكرر" },
+    {
+      type: "p",
+      text: "الطلب المتكرر يوصف مرة واحدة بالكامل: مكان الانطلاق، المؤسسة والمدخل، الأيام والفترات المعتادة، الولوج إلى المنزل، وضعية الشخص خلال الطريق. بعد هذا الإطار، لا تبقى لكل حصة إلا إعادة تأكيد — أو تعديل.",
+    },
+    {
+      type: "p",
+      text: "الموقع لا ينشر أي التزام بالتكرار: هو يصف ما تعلنه الشركة. وما يمكنها تأكيده وشروطه يُقال هاتفيًا، حصة بحصة أو لفترة متفق عليها.",
+    },
+
+    { type: "h2", text: "ما قد يتغيّر من حصة إلى أخرى" },
+    {
+      type: "ul",
+      items: [
+        "توقيت الحصة، إذا أجّلته المؤسسة.",
+        "مدة البقاء في المكان، وهي التي تحدد ساعة العودة.",
+        "وضعية الشخص خلال الطريق، إن تغيّرت.",
+        "الولوج إلى المنزل أو إلى المصلحة، في حال أشغال أو انتقال.",
+      ],
+    },
+    {
+      type: "p",
+      text: "كل تغيير من هذه يُبلَّغ بهاتف فور معرفته. والقاعدة هي قاعدة كل الرحلات: لا شيء يُلتزم دون تأكيد صريح من الشركة.",
+    },
+
+    { type: "h2", text: "الانتظار في المكان أم العودة" },
+    {
+      type: "p",
+      text: "هناك تنظيمان: أن تنتظر السيارة في المكان، أو أن تعود لاستقبال الشخص في الساعة المتفق عليها. أيّهما ينطبق على حصتكم يتوقف على التوفر في تلك اللحظة — وهو سؤال يُطرح، لا وعد يُفترض. اسألوا عنه صراحة عند أول اتصال، واطلبوا تأكيده في كل حصة يكون توقيت نهايتها غير مؤكد.",
+    },
+
+    { type: "h2", text: "أسئلة تُطرح عند أول اتصال" },
+    {
+      type: "ol",
+      items: [
+        "هل يمكن تأكيد الطلب حصة بحصة؟",
+        "ماذا يحدث إذا انتهت الحصة أبكر أو متأخرة عن المتوقع؟",
+        "هل يجب الإبلاغ عن تغيير التوقيت في المساء السابق أم في اليوم نفسه؟",
+        "ما المعلومات التي تريد الشركة استلامها في كل اتصال؟",
+      ],
+    },
+
+    { type: "h2", text: "ما لا يقوله الموقع" },
+    {
+      type: "p",
+      text: "لا عدد حصص، ولا تعريفة، ولا مدة: هذه العناصر لا تُنشر ولا تُفترض هنا. العدد من شأن الفريق المعالج؛ وشروط الرحلة من شأن الشركة، هاتفيًا.",
+    },
+    {
+      type: "note",
+      text: "في حالة خطر مباشر على الحياة، يبقى الرقمان 15 (الوقاية المدنية) أو 141 (المساعدة الطبية المستعجلة) أول ما يُتّصل به. TAMUDA INJAD شركة خاصة للنقل الصحي.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/transport-sanitaire", label: "النقل الصحي: ما تشمله الخدمة" },
+        { to: "/ar/services/intervention-24h", label: "التدخل 24 ساعة" },
+        { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "هل يحدّد الناقل عدد الحصص؟",
+      a: "لا. عدد الحصص وشروطها من شأن الفريق المعالج. الشركة تنظّم التنقّل في الأيام والساعات المتفق عليها.",
+    },
+    {
+      q: "هل يمكن طلب نقل متكرر؟",
+      a: "الطلب يوصف مرة واحدة ثم يُؤكَّد رحلة برحلة. الشركة تقول هاتفيًا ما يمكنها تأكيده ولأي فترة.",
+    },
+    {
+      q: "هل يمكن للسيارة أن تنتظر في المكان؟",
+      a: "هذا أحد التنظيمين الممكنين، إلى جانب العودة في الساعة المتفق عليها. أيّهما ينطبق يتوقف على التوفر: اسألوا واطلبوا التأكيد.",
+    },
+    {
+      q: "هل تُنشر تعريفة للذهاب والإياب؟",
+      a: "لا. الموقع لا ينشر أي جدول أثمنة؛ الشروط تُؤكَّد هاتفيًا قبل الانطلاق.",
+    },
+  ],
+};
+
+const personneAliteeFr: BlogContent = {
+  title: "Personne alitée ou en fauteuil : quel transport demander à Tétouan ?",
+  seoTitle: "Personne alitée ou en fauteuil : quel transport demander ?",
+  description:
+    "Allongée ou assise, étage, ascenseur, largeur de porte : les éléments qui déterminent le véhicule adapté, expliqués sans jargon et sans promesse de disponibilité.",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  breadcrumb: "Personne alitée ou en fauteuil",
+  lead: [
+    "Une personne qui ne peut plus marcher, ou plus rester assise longtemps, ne se déplace pas comme les autres. La bonne question n’est pas « quel véhicule existe ? » mais « comment la personne voyagera-t-elle ? ». Voici ce qui aide à le dire clairement.",
+    "Ce site n’annonce aucun type de véhicule ni de matériel : l’entreprise dit au téléphone ce qui est possible, trajet par trajet.",
+  ],
+  blocks: [
+    { type: "h2", text: "La question qui décide : allongée ou assise" },
+    {
+      type: "p",
+      text: "Tout part d’une seule information : la personne peut-elle rester assise pendant le trajet, oui ou non ? Si oui, un transport assis convient. Si non, le trajet doit permettre l’allongement. Cette réponse vient de l’équipe soignante ou de la famille qui connaît la personne — jamais de ce site.",
+    },
+    {
+      type: "p",
+      text: "Elle ne demande aucun diagnostic à écrire : « elle ne peut pas rester assise » suffit, et se dit au téléphone, pas dans un formulaire.",
+    },
+
+    { type: "h2", text: "Ce que l’accès change" },
+    {
+      type: "ul",
+      items: [
+        "L’étage : ascenseur, escalier, escalier étroit.",
+        "La porte d’entrée et le couloir : largeur, seuil, marche.",
+        "La place disponible devant l’immeuble pour s’arrêter.",
+        "La présence de quelqu’un pour aider à l’intérieur.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Ces éléments ne se devinent pas sur une carte : ils se disent. Un escalier sans ascenseur ne rend pas forcément un trajet impossible ; il le rend plus long, et l’entreprise a besoin de le savoir avant de répondre.",
+    },
+
+    { type: "h2", text: "Préparer le passage au domicile" },
+    {
+      type: "ul",
+      items: [
+        "Dégager le chemin de la porte au lit ou au fauteuil.",
+        "Prévoir un fauteuil ou un lit prêt à l’arrivée.",
+        "Demander à une deuxième personne d’être là pour tenir une porte ou porter un sac.",
+        "Éclairer l’escalier si le trajet se fait de nuit.",
+      ],
+    },
+
+    { type: "h2", text: "Demander confirmation" },
+    {
+      type: "p",
+      text: "Le site n’annonce ni brancard, ni siège, ni véhicule particulier : il ne peut pas promettre ce que l’entreprise n’a pas confirmé. Décrivez la position de la personne et l’accès, puis laissez l’entreprise répondre : elle dit ce qu’elle peut assurer pour ce trajet-là.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services/transport-sanitaire", label: "Transport sanitaire" },
+        { to: "/zone-intervention", label: "Zone d’intervention" },
+        { to: "/contact", label: "Contacter TAMUDA INJAD" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "Faut-il un brancard pour une personne alitée ?",
+      a: "La contrainte se décrit — la personne ne peut pas rester assise — et l’entreprise dit ce qu’elle peut assurer pour ce trajet. Le site ne présume aucun matériel.",
+    },
+    {
+      q: "Un logement en étage sans ascenseur est-il un obstacle ?",
+      a: "C’est une information à donner, pas une raison de renoncer. Elle fait partie de la demande et l’entreprise répond en connaissance de cause.",
+    },
+    {
+      q: "Le fauteuil roulant voyage-t-il avec la personne ?",
+      a: "À demander dès le premier appel : l’entreprise confirme si cela est possible pour ce trajet-là.",
+    },
+    {
+      q: "Quelles informations donner sans parler de diagnostic ?",
+      a: "Assise ou allongée, étage et accès, largeur de porte, personne présente à l’intérieur. C’est tout ce dont l’organisation a besoin.",
+    },
+  ],
+};
+
+const personneAliteeAr: BlogContent = {
+  title: "شخص طريح الفراش أو على كرسي متحرك: أي وسيلة نقل بتطوان؟",
+  seoTitle: "شخص طريح الفراش أو على كرسي متحرك: أي وسيلة نقل؟",
+  description:
+    "مستلقيًا أم جالسًا، الطابق، المصعد، عرض الباب: العناصر التي تحدد السيارة المناسبة، بشرح بسيط ودون وعد بالتوفر.",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  breadcrumb: "شخص طريح الفراش أو على كرسي متحرك",
+  lead: [
+    "من لم يعد قادرًا على المشي، أو على البقاء جالسًا طويلًا، لا ينتقل كغيره. السؤال الصحيح ليس «أي سيارة توجد؟» بل «كيف سينتقل الشخص؟». إليكم ما يساعد على قول ذلك بوضوح.",
+    "هذا الموقع لا يعلن أي نوع سيارة أو تجهيز: الشركة تقول هاتفيًا ما هو ممكن، رحلة برحلة.",
+  ],
+  blocks: [
+    { type: "h2", text: "السؤال الذي يحسم: مستلقيًا أم جالسًا" },
+    {
+      type: "p",
+      text: "كل شيء يبدأ بمعلومة واحدة: هل يمكن للشخص أن يبقى جالسًا خلال الطريق، نعم أم لا؟ إن كان نعم، فنقل جالس مناسب. وإن كان لا، فيجب أن يسمح المسار بالاستلقاء. هذا الجواب يأتي من الفريق المعالج أو من العائلة التي تعرف الشخص — لا من هذا الموقع.",
+    },
+    {
+      type: "p",
+      text: "ولا يستلزم ذلك كتابة أي تشخيص: عبارة «لا يستطيع البقاء جالسًا» تكفي، وتُقال هاتفيًا لا في استمارة.",
+    },
+
+    { type: "h2", text: "ما يغيّره الولوج" },
+    {
+      type: "ul",
+      items: [
+        "الطابق: مصعد، درج، درج ضيّق.",
+        "باب البيت والممر: العرض، العتبة، الدرجة.",
+        "المكان المتاح أمام العمارة للتوقف.",
+        "وجود شخص يساعد في الداخل.",
+      ],
+    },
+    {
+      type: "p",
+      text: "هذه العناصر لا تُخمَّن على الخريطة: تُقال. درج بلا مصعد لا يجعل الرحلة مستحيلة بالضرورة، لكنه يجعلها أطول، والشركة تحتاج أن تعرف ذلك قبل أن تجيب.",
+    },
+
+    { type: "h2", text: "تحضير الولوج إلى المنزل" },
+    {
+      type: "ul",
+      items: [
+        "إخلاء الطريق من الباب إلى السرير أو الكرسي.",
+        "تجهيز كرسي أو سرير عند الوصول.",
+        "الطلب من شخص ثانٍ الحضور لفتح باب أو حمل حقيبة.",
+        "إنارة الدرج إذا كانت الرحلة ليلًا.",
+      ],
+    },
+
+    { type: "h2", text: "طلب التأكيد" },
+    {
+      type: "p",
+      text: "الموقع لا يعلن نقالة ولا مقعدًا ولا سيارة بعينها: لا يمكنه أن يوعد بما لم تؤكّده الشركة. صفوا وضعية الشخص والولوج، ثم اتركوا للشركة الجواب: هي تقول ما تستطيع تأمينه لتلك الرحلة.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/transport-sanitaire", label: "النقل الصحي" },
+        { to: "/ar/services", label: "الخدمات" },
+        { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "هل تلزم نقالة لشخص طريح الفراش؟",
+      a: "القيد يُوصف — الشخص لا يستطيع البقاء جالسًا — والشركة تقول ما تستطيع تأمينه لتلك الرحلة. الموقع لا يفترض أي تجهيز.",
+    },
+    {
+      q: "هل يشكّل سكنٌ في طابق بلا مصعد عائقًا؟",
+      a: "هذه معلومة تُعطى، وليست سببًا للتراجع. هي جزء من الطلب والشركة تجيب عن بيّنة.",
+    },
+    {
+      q: "هل يسافر الكرسي المتحرك مع الشخص؟",
+      a: "يُسأل عنه من أول اتصال: الشركة تؤكّد إن كان ممكنًا لتلك الرحلة.",
+    },
+    {
+      q: "ما المعلومات التي تُعطى دون الحديث عن التشخيص؟",
+      a: "جالسًا أم مستلقيًا، الطابق والولوج، عرض الباب، الشخص الحاضر في الداخل. هذا كل ما يحتاجه التنظيم.",
+    },
+  ],
+};
+
+const accompagnerFr: BlogContent = {
+  title: "Accompagner un proche pendant un transport sanitaire : ce qu’il faut prévoir",
+  seoTitle: "Accompagner un proche pendant un transport sanitaire",
+  description:
+    "Qui monte à bord, ce que l’entreprise confirme, ce que la famille prépare à l’arrivée : le rôle de chacun, sans protocole de soins.",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  breadcrumb: "Accompagner un proche pendant un transport sanitaire",
+  lead: [
+    "Accompagner une personne transportée n’est pas la même chose que conduire ou soigner. C’est un rôle simple s’il est préparé : savoir qui peut monter, ce qu’on apporte, ce qu’on fait à l’arrivée.",
+    "Ce site ne décrit aucun soin : il décrit l’organisation. Les décisions qui touchent à la santé restent à l’équipe soignante.",
+  ],
+  blocks: [
+    { type: "h2", text: "Demander l’accompagnement dès le premier appel" },
+    {
+      type: "p",
+      text: "Deux choses se demandent au même moment : si un proche peut monter dans le véhicule pendant le trajet, et si l’accompagnement — la prestation annoncée sur le site, présence prévue pendant le transport, modalités confirmées par téléphone — s’applique à ce trajet. L’entreprise répond pour chaque demande ; le site ne promet ni place ni prestation.",
+    },
+
+    { type: "h2", text: "Ce que la famille prépare" },
+    {
+      type: "ul",
+      items: [
+        "Les documents remis par l’établissement — sans en photographier le contenu ni les envoyer par formulaire.",
+        "Les effets personnels de la personne.",
+        "Un point de contact joignable pendant le trajet.",
+        "L’accès au domicile : porte, ascenseur, place disponible.",
+        "L’heure d’arrivée estimée, pour que quelqu’un soit là.",
+      ],
+    },
+
+    { type: "h2", text: "Pendant le trajet" },
+    {
+      type: "p",
+      text: "L’accompagnant rassure, tient une main, parle — il ne soigne pas et ne monte pas à la place de quelqu’un d’autre. Le nombre de personnes autorisées à bord est une décision de l’entreprise, dite au téléphone : ne le supposez pas.",
+    },
+
+    { type: "h2", text: "À l’arrivée" },
+    {
+      type: "p",
+      text: "Prévoyez la dernière étape comme le reste du trajet : quelqu’un pour ouvrir, un lit ou un fauteuil prêt, un accès dégagé. C’est souvent là que l’accompagnement compte le plus, et c’est la partie que la famille maîtrise entièrement.",
+    },
+    {
+      type: "note",
+      text: "En cas de danger immédiat pour la vie, le 15 (Protection civile) ou le 141 (SAMU) restent les premiers numéros.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services/accompagnement-medical", label: "Accompagnement médical" },
+        { to: "/faq", label: "Questions fréquentes" },
+        { to: "/contact", label: "Contacter TAMUDA INJAD" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "Puis-je monter dans le véhicule avec la personne transportée ?",
+      a: "À demander dès le premier appel : l’entreprise dit si c’est possible pour ce trajet-là et combien de personnes peuvent monter à bord.",
+    },
+    {
+      q: "Un accompagnant est-il obligatoire ?",
+      a: "Selon les trajets, cela se décide avec l’établissement et l’entreprise. Le site ne l’impose ni ne l’exclut.",
+    },
+    {
+      q: "L’accompagnement médical, est-ce la même chose qu’un proche à bord ?",
+      a: "Non. L’accompagnement médical est une prestation distincte — une présence prévue pendant le transport, dont les modalités sont confirmées par téléphone. La présence d’un proche se demande séparément.",
+    },
+    {
+      q: "Que faut-il apporter le jour du trajet ?",
+      a: "Les documents remis par l’établissement, les effets personnels de la personne et un point de contact joignable. Ni diagnostic ni dossier médical ne se transmettent par le formulaire du site.",
+    },
+  ],
+};
+
+const accompagnerAr: BlogContent = {
+  title: "مرافقة قريب أثناء النقل الصحي: ما يجب تحضيره",
+  seoTitle: "مرافقة قريب أثناء النقل الصحي",
+  description:
+    "من يصعد إلى السيارة، وما تؤكّده الشركة، وما تحضّره العائلة عند الوصول: دور كل طرف، دون بروتوكول علاج.",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  breadcrumb: "مرافقة قريب أثناء النقل الصحي",
+  lead: [
+    "مرافقة شخص منقول ليست القيادة ولا العلاج. هي دور بسيط إذا حُضِّر: معرفة من يمكنه الصعود، وما يُحمل، وما يُفعل عند الوصول.",
+    "هذا الموقع لا يصف أي علاج: هو يصف التنظيم. والقرارات المرتبطة بالصحة تبقى للفريق المعالج.",
+  ],
+  blocks: [
+    { type: "h2", text: "طلب المرافقة من أول اتصال" },
+    {
+      type: "p",
+      text: "يُسأل أمران في الوقت نفسه: هل يمكن لقريب أن يصعد إلى السيارة خلال الطريق، وهل تنطبق على هذه الرحلة خدمة المرافقة — كما هي معلنة على الموقع، حضور منصوص عليه خلال النقل وشروطه تُؤكَّد هاتفيًا. الشركة تجيب لكل طلب؛ والموقع لا يوعد بمقعد ولا بخدمة.",
+    },
+
+    { type: "h2", text: "ما تحضّره العائلة" },
+    {
+      type: "ul",
+      items: [
+        "الوثائق التي سلّمتها المؤسسة — دون تصوير محتواها أو إرسالها عبر استمارة.",
+        "أغراض الشخص الخاصة.",
+        "جهة اتصال يمكن الوصول إليها خلال الطريق.",
+        "الولوج إلى المنزل: الباب، المصعد، المكان المتاح.",
+        "ساعة الوصول المتوقعة، ليكون أحدهم حاضرًا.",
+      ],
+    },
+
+    { type: "h2", text: "خلال الطريق" },
+    {
+      type: "p",
+      text: "المرافق يطمئن، يمسك يدًا، يتحدث — ولا يعالج ولا يصعد مكان أحد. عدد الأشخاص المسموح لهم بالصعود قرار الشركة، يُقال هاتفيًا: لا تفترضوه.",
+    },
+
+    { type: "h2", text: "عند الوصول" },
+    {
+      type: "p",
+      text: "حضّروا الخطوة الأخيرة كما تحضّرون بقية الرحلة: شخص يفتح، سرير أو كرسي جاهز، طريق خالٍ. هنا تكون المرافقة أهمّ ما تكون، وهذه هي الجزء الذي تتحكم فيه العائلة كاملًا.",
+    },
+    {
+      type: "note",
+      text: "في حالة خطر مباشر على الحياة، يبقى الرقمان 15 (الوقاية المدنية) أو 141 (المساعدة الطبية المستعجلة) أول ما يُتّصل به.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/accompagnement-medical", label: "المرافقة الطبية" },
+        { to: "/ar/faq", label: "الأسئلة الشائعة" },
+        { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "هل يمكنني الصعود إلى السيارة مع الشخص المنقول؟",
+      a: "يُسأل عن ذلك من أول اتصال: الشركة تقول إن كان ممكنًا لتلك الرحلة وكم شخصًا يمكنه الصعود.",
+    },
+    {
+      q: "هل المرافق إلزامي؟",
+      a: "حسب الرحلات، يُقرَّر ذلك مع المؤسسة والشركة. الموقع لا يفرضه ولا يستبعده.",
+    },
+    {
+      q: "هل المرافقة الطبية هي نفسها وجود قريب على المتن؟",
+      a: "لا. المرافقة الطبية خدمة مستقلة — حضور منصوص عليه خلال النقل وشروطه تُؤكَّد هاتفيًا. أما وجود قريب فيُطلب على حدة.",
+    },
+    {
+      q: "ماذا يُحمل يوم الرحلة؟",
+      a: "الوثائق التي سلّمتها المؤسسة، أغراض الشخص الخاصة، وجهة اتصال يمكن الوصول إليها. ولا تشخيص ولا ملف طبي يُرسل عبر استمارة الموقع.",
+    },
+  ],
+};
+
 export const blogArticles: BlogArticle[] = [
   {
     slug: "ambulance-privee-ou-samu",
@@ -566,6 +1068,21 @@ export const blogArticles: BlogArticle[] = [
     slug: "sortie-hopital-tetouan",
     fr: sortieHopitalFr,
     ar: sortieHopitalAr,
+  },
+  {
+    slug: "transport-dialyse-tetouan",
+    fr: dialyseFr,
+    ar: dialyseAr,
+  },
+  {
+    slug: "personne-alitee-fauteuil-roulant",
+    fr: personneAliteeFr,
+    ar: personneAliteeAr,
+  },
+  {
+    slug: "accompagner-proche-transport-sanitaire",
+    fr: accompagnerFr,
+    ar: accompagnerAr,
   },
 ];
 

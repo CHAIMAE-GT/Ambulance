@@ -61,6 +61,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog" />
   </url>
   <url>
+    <loc>https://ambulancetamuda.vercel.app/ar/blog/accompagner-proche-transport-sanitaire</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/accompagner-proche-transport-sanitaire" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/accompagner-proche-transport-sanitaire" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/accompagner-proche-transport-sanitaire" />
+  </url>
+  <url>
     <loc>https://ambulancetamuda.vercel.app/ar/blog/ambulance-privee-ou-samu</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -79,6 +88,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/organiser-transport-sanitaire-tetouan" />
   </url>
   <url>
+    <loc>https://ambulancetamuda.vercel.app/ar/blog/personne-alitee-fauteuil-roulant</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/personne-alitee-fauteuil-roulant" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/personne-alitee-fauteuil-roulant" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/personne-alitee-fauteuil-roulant" />
+  </url>
+  <url>
     <loc>https://ambulancetamuda.vercel.app/ar/blog/sortie-hopital-tetouan</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -86,6 +104,15 @@
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/sortie-hopital-tetouan" />
     <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/sortie-hopital-tetouan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/sortie-hopital-tetouan" />
+  </url>
+  <url>
+    <loc>https://ambulancetamuda.vercel.app/ar/blog/transport-dialyse-tetouan</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/transport-dialyse-tetouan" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/transport-dialyse-tetouan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/transport-dialyse-tetouan" />
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ar/contact</loc>
@@ -178,6 +205,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog" />
   </url>
   <url>
+    <loc>https://ambulancetamuda.vercel.app/blog/accompagner-proche-transport-sanitaire</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/accompagner-proche-transport-sanitaire" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/accompagner-proche-transport-sanitaire" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/accompagner-proche-transport-sanitaire" />
+  </url>
+  <url>
     <loc>https://ambulancetamuda.vercel.app/blog/ambulance-privee-ou-samu</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -196,6 +232,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/organiser-transport-sanitaire-tetouan" />
   </url>
   <url>
+    <loc>https://ambulancetamuda.vercel.app/blog/personne-alitee-fauteuil-roulant</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/personne-alitee-fauteuil-roulant" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/personne-alitee-fauteuil-roulant" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/personne-alitee-fauteuil-roulant" />
+  </url>
+  <url>
     <loc>https://ambulancetamuda.vercel.app/blog/sortie-hopital-tetouan</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -203,6 +248,15 @@
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/sortie-hopital-tetouan" />
     <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/sortie-hopital-tetouan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/sortie-hopital-tetouan" />
+  </url>
+  <url>
+    <loc>https://ambulancetamuda.vercel.app/blog/transport-dialyse-tetouan</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/transport-dialyse-tetouan" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/transport-dialyse-tetouan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/transport-dialyse-tetouan" />
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/contact</loc>
