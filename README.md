@@ -51,8 +51,9 @@ Aucune valeur secrète n'est stockée dans le dépôt. Voir `docs/mise-en-produc
 - `docs/performance.md` — mesures Core Web Vitals avant/après (LCP 4,8 s → 2,2 s).
 - `docs/avis-clients.md` — fonctionnement des avis et de la modération.
 - `docs/strategie-contenu.md` — mots-clés, calendrier éditorial, suivi mensuel.
-- `docs/benchmark.md` — concurrents réels et tableau comparatif.
+- `docs/benchmark.md` — concurrents réels et tableau comparatif (relevé du 17 décembre 2026).
 - `docs/mise-en-production.md` — procédure de déploiement Vercel et retour arrière.
+- `docs/rapport-executif-master-2026-12-17.md`, `docs/rapport-technique-master-2026-12-17.md`, `docs/plan-execution-master-2026-12-17.md` — mission master : réponses aux 10 questions, audit vérifié, plan P0–P3.
 
 ## Vidéos
 
