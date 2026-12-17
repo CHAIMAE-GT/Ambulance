@@ -1861,7 +1861,7 @@ const ambulanceNuitFr: BlogContent = {
     { type: "h2", text: "Ce qu’il faut avoir sous la main" },
     {
       type: "p",
-      text: "Un appel à 2 h du matin se prépare en trente secondes, souvent dans la panique. Pour éviter de rappeler trois fois, gardez à portée de main les éléments suivants, dans l’ordre où ils seront demandés :",
+      text: "Un appel à 2 h du matin se prépare vite, souvent dans la panique. Pour éviter de rappeler trois fois, gardez à portée de main les éléments suivants, dans l’ordre où ils seront demandés :",
     },
     {
       type: "ol",
@@ -1996,7 +1996,7 @@ const ambulanceNuitAr: BlogContent = {
     { type: "h2", text: "ما يجب أن يكون بين أيديكم" },
     {
       type: "p",
-      text: "مكالمة في الثانية صباحًا تُحضَّر في ثلاثين ثانية، وغالبًا في حالة ارتباك. لتجنّب إعادة الاتصال ثلاث مرات، أبقوا قريبًا منكم العناصر التالية، بالترتيب الذي ستُطلب به:",
+      text: "مكالمة في الثانية صباحًا تُحضَّر بسرعة، وغالبًا في حالة ارتباك. لتجنّب إعادة الاتصال ثلاث مرات، أبقوا قريبًا منكم العناصر التالية، بالترتيب الذي ستُطلب به:",
     },
     {
       type: "ol",
