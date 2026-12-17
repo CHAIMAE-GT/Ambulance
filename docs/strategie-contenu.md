@@ -33,6 +33,9 @@ Requêtes secondaires à intégrer naturellement dans les articles : « comment 
 | 4 | Transport pour dialyse à Tétouan : organiser les allers-retours | `/blog/transport-dialyse-tetouan` | `/ar/blog/transport-dialyse-tetouan` | 17 décembre 2026 |
 | 5 | Personne alitée ou en fauteuil : quel transport demander à Tétouan ? | `/blog/personne-alitee-fauteuil-roulant` | `/ar/blog/personne-alitee-fauteuil-roulant` | 17 décembre 2026 |
 | 6 | Accompagner un proche pendant un transport sanitaire | `/blog/accompagner-proche-transport-sanitaire` | `/ar/blog/accompagner-proche-transport-sanitaire` | 17 décembre 2026 |
+| 8 | Transport sanitaire entre Tétouan et Tanger, Rabat ou Casablanca | `/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca` | `/ar/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca` | 17 décembre 2026 |
+| 9 | Facture de transport sanitaire : ce qu'elle contient, ce qu'elle ne dit pas | `/blog/facture-transport-sanitaire` | `/ar/blog/facture-transport-sanitaire` | 17 décembre 2026 |
+| 10 | 15, 141, 19, 177 : qui fait quoi au Maroc | `/blog/numeros-urgence-maroc` | `/ar/blog/numeros-urgence-maroc` | 17 décembre 2026 |
 
 Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les articles 4 à 12 restent au calendrier ci-dessous.
 
@@ -112,7 +115,7 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/ambulance-martil`, `/ambulance-mdiq`, `/ambulance-fnideq`, `/zone-intervention`
 - **Arabe** : `سيارة إسعاف من مرتيل، المضيق أو الفنيدق`
 
-### Article 8 — Trajets entre villes : Tétouan vers Tanger, Rabat, Casablanca
+### Article 8 — Trajets entre villes : Tétouan vers Tanger, Rabat, Casablanca — **publié**
 
 - **Mot-clé principal** : transport sanitaire Tétouan Tanger
 - **Intention** : commerciale inter-villes
@@ -122,7 +125,7 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/zone-intervention`, `/services/transport-sanitaire`, `/contact`
 - **Arabe** : `النقل الصحي بين تطوان وطنجة والرباط والدار البيضاء`
 
-### Article 9 — Que contient la facture d'un transport sanitaire ?
+### Article 9 — Que contient la facture d'un transport sanitaire ? — **publié**
 
 - **Mot-clé principal** : facture transport sanitaire Maroc
 - **Intention** : informationnelle, confiance
@@ -133,7 +136,7 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/contact`, `/faq`, `/mentions-legales`
 - **Arabe** : `فاتورة النقل الصحي: ماذا تتضمن؟`
 
-### Article 10 — 15, 141, 19, 177 : qui fait quoi au Maroc
+### Article 10 — 15, 141, 19, 177 : qui fait quoi au Maroc — **publié**
 
 - **Mot-clé principal** : numéros urgence Maroc
 - **Intention** : informationnelle, très recherchée, forte valeur GEO

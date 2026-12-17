@@ -79,6 +79,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/ambulance-privee-ou-samu" />
   </url>
   <url>
+    <loc>https://ambulancetamuda.vercel.app/ar/blog/facture-transport-sanitaire</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/facture-transport-sanitaire" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/facture-transport-sanitaire" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/facture-transport-sanitaire" />
+  </url>
+  <url>
+    <loc>https://ambulancetamuda.vercel.app/ar/blog/numeros-urgence-maroc</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/numeros-urgence-maroc" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/numeros-urgence-maroc" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/numeros-urgence-maroc" />
+  </url>
+  <url>
     <loc>https://ambulancetamuda.vercel.app/ar/blog/organiser-transport-sanitaire-tetouan</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -113,6 +131,15 @@
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/transport-dialyse-tetouan" />
     <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/transport-dialyse-tetouan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/transport-dialyse-tetouan" />
+  </url>
+  <url>
+    <loc>https://ambulancetamuda.vercel.app/ar/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca" />
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ar/contact</loc>
@@ -223,6 +250,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/ambulance-privee-ou-samu" />
   </url>
   <url>
+    <loc>https://ambulancetamuda.vercel.app/blog/facture-transport-sanitaire</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/facture-transport-sanitaire" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/facture-transport-sanitaire" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/facture-transport-sanitaire" />
+  </url>
+  <url>
+    <loc>https://ambulancetamuda.vercel.app/blog/numeros-urgence-maroc</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/numeros-urgence-maroc" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/numeros-urgence-maroc" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/numeros-urgence-maroc" />
+  </url>
+  <url>
     <loc>https://ambulancetamuda.vercel.app/blog/organiser-transport-sanitaire-tetouan</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -257,6 +302,15 @@
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/transport-dialyse-tetouan" />
     <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/transport-dialyse-tetouan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/transport-dialyse-tetouan" />
+  </url>
+  <url>
+    <loc>https://ambulancetamuda.vercel.app/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca" />
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/contact</loc>

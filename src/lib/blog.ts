@@ -1040,6 +1040,515 @@ const accompagnerAr: BlogContent = {
   ],
 };
 
+const trajetsIntervillesFr: BlogContent = {
+  title: "Transport sanitaire entre Tétouan et Tanger, Rabat ou Casablanca",
+  seoTitle: "Transport sanitaire entre Tétouan et Tanger, Rabat ou Casablanca",
+  description:
+    "Ce qui change sur un long trajet : durée, attente, retour, confirmation. Aucun tarif ni délai n’est publié ici, et aucune ville n’est annoncée comme desservie sans vérification.",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  breadcrumb: "Trajets entre villes depuis Tétouan",
+  lead: [
+    "Un trajet entre Tétouan et une autre ville ne s’organise pas comme une course dans Tétouan : le temps de route, l’attente sur place, le retour éventuel et l’accès à l’arrivée pèsent davantage. Voici ce qui se prépare.",
+    "Ce site n’annonce aucune liste de destinations desservies. Chaque demande est confirmée ou refusée par l’entreprise, au téléphone, pour ce trajet-là.",
+  ],
+  blocks: [
+    { type: "h2", text: "Un long trajet se prépare différemment" },
+    {
+      type: "p",
+      text: "Plus la route est longue, plus la demande doit être précise : heure de départ souhaitée, marge avant un rendez-vous, accès à l’arrivée (entrée de l’établissement, étage, place disponible), et question du retour. Trois de ces éléments se règlent au premier appel ; les autres se confirment ensuite.",
+    },
+    {
+      type: "p",
+      text: "L’entreprise ne publie ni durée ni tarif : elle dit ce qu’elle peut faire pour la demande décrite, et à quelles conditions. Le site n’avance aucune estimation.",
+    },
+
+    { type: "h2", text: "Aller simple ou aller-retour" },
+    {
+      type: "p",
+      text: "Deux formules organisent le trajet : le véhicule attend sur place, ou il revient chercher la personne à l’heure convenue. Sur un trajet inter-villes, la durée d’attente change tout — demandez explicitement laquelle est possible avant de compter sur l’une ou l’autre.",
+    },
+    {
+      type: "p",
+      text: "Précisez aussi si la personne doit être ramenée le jour même, et ce qui est prévu si le rendez-vous se prolonge.",
+    },
+
+    { type: "h2", text: "Ce que l’entreprise confirme" },
+    {
+      type: "p",
+      text: "Aucune ville n’est annoncée comme desservie sur ce site. La règle est simple : vous décrivez le départ, la destination et le moment ; l’entreprise répond oui, non, ou « à confirmer ». Elle ne s’engage que par cette confirmation.",
+    },
+
+    { type: "h2", text: "Comment décrire la demande" },
+    {
+      type: "ol",
+      items: [
+        "Le point de départ exact (adresse, étage, accès).",
+        "La destination exacte (établissement, entrée, service).",
+        "Le moment et la marge disponible avant le rendez-vous.",
+        "La position de la personne pendant le trajet : assise ou allongée.",
+        "Un point de contact joignable pendant la route.",
+      ],
+    },
+    {
+      type: "note",
+      text: "En cas de danger immédiat pour la vie, le 15 (Protection civile) ou le 141 (SAMU) restent les premiers numéros. TAMUDA INJAD est une entreprise privée de transport sanitaire, pas un service public d’urgence.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/zone-intervention", label: "Zone d’intervention" },
+        { to: "/services/transport-sanitaire", label: "Transport sanitaire" },
+        { to: "/contact", label: "Contacter TAMUDA INJAD" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "TAMUDA INJAD intervient-elle à Tanger, Rabat ou Casablanca ?",
+      a: "Le site ne l’annonce pas. Demandez le trajet précis au téléphone : l’entreprise répond pour chaque demande, et ne confirme que ce qu’elle peut assurer.",
+    },
+    {
+      q: "Combien de temps dure un trajet vers Casablanca ?",
+      a: "Aucune durée n’est publiée sur ce site. L’entreprise la veut bien dire au téléphone pour la demande décrite.",
+    },
+    {
+      q: "Un aller-retour dans la journée est-il possible ?",
+      a: "Cela dépend de l’attente sur place et de la disponibilité. À demander : c’est l’entreprise qui confirme ou non ce point.",
+    },
+    {
+      q: "Un long trajet coûte-t-il plus cher ?",
+      a: "Le site ne publie aucun barème. Les conditions sont confirmées par téléphone avant le départ, pour chaque trajet.",
+    },
+  ],
+};
+
+const trajetsIntervillesAr: BlogContent = {
+  title: "النقل الصحي بين تطوان وطنجة والرباط والدار البيضاء",
+  seoTitle: "النقل الصحي بين تطوان وطنجة والرباط والدار البيضاء",
+  description:
+    "ما يتغيّر في الرحلة الطويلة: المدة، الانتظار، العودة، التأكيد. لا تعريفة ولا مدة منشورة هنا، ولا مدينة تُعلن كمخدومة دون تحقق.",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  breadcrumb: "التنقل بين المدن انطلاقًا من تطوان",
+  lead: [
+    "الرحلة بين تطوان ومدينة أخرى لا تُنظَّم مثل تنقّل داخل تطوان: مدت الطريق، والانتظار في المكان، والعودة المحتملة، والولوج عند الوصول، كلها تزد في الوزن. إليكم ما يُحضَّر.",
+    "هذا الموقع لا يعلن أي قائمة وجهات مخدومة. كل طلب تؤكّده الشركة أو ترفضه، هاتفيًا، لتلك الرحلة بالذات.",
+  ],
+  blocks: [
+    { type: "h2", text: "الرحلة الطويلة تُحضَّر بطريقة مختلفة" },
+    {
+      type: "p",
+      text: "كلما طال الطريق، وجب أن يكون الطلب أدقّ: ساعة الانطلاق المطلوبة، والهامش قبل موعد، والولوج عند الوصول (مدخل المؤسسة، الطابق، المكان المتاح)، ومسألة العودة. ثلاثة من هذه تُحسم عند أول اتصال، والبقية تُؤكَّد بعدها.",
+    },
+    {
+      type: "p",
+      text: "الشركة لا تنشر مدة ولا تعريفة: هي تقول ما تستطيع القيام به للطلب الموصوف، وبأي شروط. والموقع لا يقدّم أي تقدير.",
+    },
+
+    { type: "h2", text: "ذهاب فقط أم ذهاب وإياب" },
+    {
+      type: "p",
+      text: "تنظيمان للرحلة: أن تنتظر السيارة في المكان، أو أن تعود لاستقبال الشخص في الساعة المتفق عليها. في رحلة بين مدينتين، مدة الانتظار تغيّر كل شيء — اسألوا صراحة أيّهما ممكن قبل الاعتماد على الآخر.",
+    },
+    {
+      type: "p",
+      text: "وضّحوا أيضًا إن كان يجب إرجاع الشخص في اليوم نفسه، وما هو مقدَّر إن امتدّ الموعد.",
+    },
+
+    { type: "h2", text: "ما تؤكّده الشركة" },
+    {
+      type: "p",
+      text: "لا مدينة تُعلن كمخدومة على هذا الموقع. القاعدة بسيطة: تصفون الانطلاق والوجهة والوقت؛ والشركة تجيب بنعم أو لا أو «قيد التأكيد». وهي لا تلتزم إلا بذلك التأكيد.",
+    },
+
+    { type: "h2", text: "كيف تصفون الطلب" },
+    {
+      type: "ol",
+      items: [
+        "نقطة الانطلاق بدقة (العنوان، الطابق، الولوج).",
+        "الوجهة بدقة (المؤسسة، المدخل، المصلحة).",
+        "الوقت والهامش المتاح قبل الموعد.",
+        "وضعية الشخص خلال الطريق: جالسًا أم مستلقيًا.",
+        "جهة اتصال يمكن الوصول إليها خلال الطريق.",
+      ],
+    },
+    {
+      type: "note",
+      text: "في حالة خطر مباشر على الحياة، يبقى الرقمان 15 (الوقاية المدنية) أو 141 (المساعدة الطبية المستعجلة) أول ما يُتّصل به. TAMUDA INJAD شركة خاصة للنقل الصحي، وليست خدمة عمومية للطوارئ.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/transport-sanitaire", label: "النقل الصحي" },
+        { to: "/ar/services/intervention-24h", label: "التدخل 24 ساعة" },
+        { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "هل تعمل TAMUDA INJAD بطنجة أو الرباط أو الدار البيضاء؟",
+      a: "الموقع لا يعلن ذلك. اطلبوا الرحلة المحددة هاتفيًا: الشركة تجيب لكل طلب، ولا تؤكّد إلا ما تستطيع تأمينه.",
+    },
+    {
+      q: "كم تستغرق الرحلة نحو الدار البيضاء؟",
+      a: "لا مدة منشورة على هذا الموقع. الشركة تبيّنها هاتفيًا للطلب الموصوف.",
+    },
+    {
+      q: "هل يمكن الذهاب والعودة في اليوم نفسه؟",
+      a: "يتوقف ذلك على الانتظار في المكان وعلى التوفر. اسألوا: الشركة هي التي تؤكّد هذا أو لا.",
+    },
+    {
+      q: "هل الرحلة الطويلة أغلى؟",
+      a: "الموقع لا ينشر أي جدول أثمنة. الشروط تُؤكَّد هاتفيًا قبل الانطلاق، لكل رحلة.",
+    },
+  ],
+};
+
+const factureFr: BlogContent = {
+  title: "Facture de transport sanitaire : ce qu’elle contient, ce qu’elle ne dit pas",
+  seoTitle: "Facture de transport sanitaire : ce qu’elle contient",
+  description:
+    "Les éléments qu’une facture de transport détaille en principe, les questions à poser sur une prise en charge, et pourquoi le site ne publie aucun barème.",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  breadcrumb: "Facture de transport sanitaire",
+  lead: [
+    "Une facture de transport sanitaire est un document simple à lire si l’on sait ce qu’on y cherche. Voici ce qu’on y retrouve en principe, ce qu’elle ne peut pas trancher à votre place, et pourquoi ce site ne publie aucun prix.",
+    "Rien ici n’est un conseil juridique ou financier : pour une prise en charge, c’est votre organisme qu’il faut interroger.",
+  ],
+  blocks: [
+    { type: "h2", text: "Ce qu’on retrouve en principe sur une facture" },
+    {
+      type: "ul",
+      items: [
+        "La date du trajet.",
+        "Le départ et la destination.",
+        "La prestation à laquelle elle correspond : transport, transfert, accompagnement.",
+        "Le nom de la personne ou de l’entreprise qui a demandé le trajet.",
+        "Le montant et les conditions convenues lors de la confirmation téléphonique.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Le contenu exact dépend de l’entreprise : demandez-lui les précisions au moment où elle établit le document, plutôt que de les supposer après coup.",
+    },
+
+    { type: "h2", text: "Remboursement : à qui demander" },
+    {
+      type: "p",
+      text: "La réponse dépend de votre situation — organisme dont vous dépendez, mutuelle, employeur. L’entreprise peut établir une facture ; elle ne décide pas de ce qui est pris en charge. La question se pose à votre organisme, avant ou après le trajet, avec la facture.",
+    },
+
+    { type: "h2", text: "Ce que le site ne dit pas" },
+    {
+      type: "p",
+      text: "Aucun tarif, aucun barème, aucun montant, aucune règle de prise en charge n’est publié ici. Le site ne promet ni remboursement ni exonération. Les conditions d’un trajet sont confirmées par téléphone avant le départ.",
+    },
+
+    { type: "h2", text: "Questions à poser sur la facture" },
+    {
+      type: "ol",
+      items: [
+        "Qui émet la facture, et à quel nom ?",
+        "Quelles informations y figurent : date, trajet, prestation, montant ?",
+        "Une copie par e-mail suffit-elle pour votre organisme ?",
+        "À qui s’adresser pour une correction, si une ligne manque ?",
+      ],
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/contact", label: "Contacter TAMUDA INJAD" },
+        { to: "/faq", label: "Questions fréquentes" },
+        { to: "/mentions-legales", label: "Mentions légales" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "Le site publie-t-il un tarif ou un barème ?",
+      a: "Non. Aucun barème n’est publié ; les conditions sont confirmées par téléphone avant le départ, pour chaque trajet.",
+    },
+    {
+      q: "Une facture est-elle remise à chaque trajet ?",
+      a: "À demander à l’entreprise : le site ne le présume pas. Si vous avez besoin d’un document, signalez-le au moment de la demande.",
+    },
+    {
+      q: "Comment obtenir une facture ou la corriger ?",
+      a: "Par téléphone ou par e-mail, auprès de TAMUDA INJAD, avec la date et le trajet concernés.",
+    },
+    {
+      q: "Mon organisme rembourse-t-il ce trajet ?",
+      a: "C’est une question pour votre organisme, pas pour le site. Demandez-lui les pièces qu’il faut fournir, avec la facture du trajet.",
+    },
+  ],
+};
+
+const factureAr: BlogContent = {
+  title: "فاتورة النقل الصحي: ماذا تتضمن؟",
+  seoTitle: "فاتورة النقل الصحي: ماذا تتضمن؟",
+  description:
+    "العناصر التي تفصّلها فاتورة النقل عادةً، والأسئلة التي تُطرح حول التكفّل، ولماذا لا ينشر الموقع أي جدول أثمنة.",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  breadcrumb: "فاتورة النقل الصحي",
+  lead: [
+    "فاتورة النقل الصحي وثيقة بسيطة القراءة إذا عُرف ما يُبحث عنه فيها. إليكم ما يوجد فيها عادةً، وما لا تستطيع حسمه عنكم، ولماذا لا ينشر هذا الموقع أي ثمن.",
+    "لا شيء هنا نصيحة قانونية أو مالية: بخصوص التكفّل، الجهة التي تتبعونها هي التي تُسأل.",
+  ],
+  blocks: [
+    { type: "h2", text: "ما يوجد عادةً في الفاتورة" },
+    {
+      type: "ul",
+      items: [
+        "تاريخ الرحلة.",
+        "الانطلاق والوجهة.",
+        "الخدمة التي تقابلها: نقل، نقل استشفائي، مرافقة.",
+        "اسم الشخص أو الشركة التي طلبت الرحلة.",
+        "المبلغ والشروط المتفق عليها عند التأكيد الهاتفي.",
+      ],
+    },
+    {
+      type: "p",
+      text: "المحتوى الدقيق يتوقف على الشركة: اطلبوا منها التوضيحات عند إعداد الوثيقة، بدل افتراضها بعد ذلك.",
+    },
+
+    { type: "h2", text: "التعويض: من يُسأل؟" },
+    {
+      type: "p",
+      text: "الجواب يتوقف على وضعيتكم — الجهة التي تتبعونها، أو التأمين، أو المشغّل. الشركة تستطيع إعداد فاتورة؛ لكنها لا تقرر ما يُتكفَّل به. السؤال يُطرح على جهتكم، قبل الرحلة أو بعدها، مع الفاتورة.",
+    },
+
+    { type: "h2", text: "ما لا يقوله الموقع" },
+    {
+      type: "p",
+      text: "لا تعريفة، ولا جدول أثمنة، ولا مبلغ، ولا قاعدة تكفّل تُنشر هنا. الموقع لا يوعد بتعويض ولا بإعفاء. شروط الرحلة تُؤكَّد هاتفيًا قبل الانطلاق.",
+    },
+
+    { type: "h2", text: "أسئلة تُطرح حول الفاتورة" },
+    {
+      type: "ol",
+      items: [
+        "من يُصدر الفاتورة، وباسم من؟",
+        "ما المعلومات الواردة فيها: التاريخ، الرحلة، الخدمة، المبلغ؟",
+        "هل تكفي نسخة بالبريد الإلكتروني لجهتكم؟",
+        "إلى من يُتّجه لتصحيح خطأ، إن نقص سطر؟",
+      ],
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+        { to: "/ar/faq", label: "الأسئلة الشائعة" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "هل ينشر الموقع تعريفة أو جدول أثمنة؟",
+      a: "لا. لا يُنشر أي جدول؛ الشروط تُؤكَّد هاتفيًا قبل الانطلاق، لكل رحلة.",
+    },
+    {
+      q: "هل تُسلَّم فاتورة في كل رحلة؟",
+      a: "يُسأل عن ذلك الشركة: الموقع لا يفترضه. إذا كنتم بحاجة إلى وثيقة، أشاروا إلى ذلك عند الطلب.",
+    },
+    {
+      q: "كيف نحصل على فاتورة أو نصحّحها؟",
+      a: "هاتفيًا أو بالبريد الإلكتروني، لدى TAMUDA INJAD، مع تاريخ الرحلة والمعنيين بها.",
+    },
+    {
+      q: "هل تعوّض جهتكم هذه الرحلة؟",
+      a: "هذا سؤال لجهتكم، لا للموقع. اطلبوا منها الوثائق المطلوبة، مع فاتورة الرحلة.",
+    },
+  ],
+};
+
+const numerosUrgenceFr: BlogContent = {
+  title: "15, 141, 19, 177 : qui fait quoi au Maroc",
+  seoTitle: "15, 141, 19, 177 : quel numéro d’urgence appeler au Maroc ?",
+  description:
+    "Protection civile, SAMU, police secours, gendarmerie : à quoi correspond chaque numéro, et à quel moment une ambulance privée est le bon interlocuteur.",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  breadcrumb: "15, 141, 19, 177 : les numéros d’urgence",
+  lead: [
+    "Quatre numéros, quatre missions. Les confondre fait perdre du temps au moment où l’on n’en a pas. Voici ce que chacun couvre, en une page — et où s’arrête le rôle d’une ambulance privée.",
+    "En cas de danger immédiat pour la vie, appelez le 15 ou le 141 d’abord. Ce site ne constitue pas un service d’urgence.",
+  ],
+  blocks: [
+    { type: "h2", text: "Les quatre numéros, un par un" },
+    { type: "h3", text: "15 — Protection civile" },
+    {
+      type: "p",
+      text: "Accidents, incendies, secours : la Protection civile prend les appels d’urgence partout au Maroc, à toute heure. C’est le numéro à connaître quand on ne sait pas lequel composer.",
+    },
+    { type: "h3", text: "141 — SAMU (aide médicale urgente)" },
+    {
+      type: "p",
+      text: "Le SAMU prend en charge les urgences médicales. Il n’est pas joignable de la même façon dans toutes les régions : si le 141 ne décroche pas, rappelez le 15, qui prend les appels partout dans le pays.",
+    },
+    { type: "h3", text: "19 — Police secours" },
+    {
+      type: "p",
+      text: "Police secours répond en ville : troubles, accidents, interventions de police. En zone rurale, c’est la gendarmerie qui prend le relais.",
+    },
+    { type: "h3", text: "177 — Gendarmerie royale" },
+    {
+      type: "p",
+      text: "La Gendarmerie royale intervient hors agglomération, sur les routes et dans les zones rurales.",
+    },
+
+    { type: "h2", text: "Ce qu’il faut avoir sous la main" },
+    {
+      type: "ul",
+      items: [
+        "L’adresse exacte et un point de repère.",
+        "Le nombre de personnes concernées.",
+        "Ce que vous constatez, en vos mots — sans essayer de poser un diagnostic.",
+        "Un numéro sur lequel être rappelé.",
+      ],
+    },
+
+    { type: "h2", text: "Ambulance privée : quand, pourquoi" },
+    {
+      type: "p",
+      text: "Une ambulance privée comme TAMUDA INJAD organise les transports qui ne relèvent pas de l’urgence vitale : rendez-vous, sortie d’hôpital, transfert entre établissements, retour à domicile. Elle ne remplace aucun des quatre numéros ci-dessus ; elle prend le relais quand la situation n’est plus une urgence et que le trajet doit s’organiser.",
+    },
+
+    { type: "h2", text: "Récapitulatif" },
+    {
+      type: "table",
+      head: ["Numéro", "Service", "Pour quoi"],
+      rows: [
+        ["15", "Protection civile", "Accidents, incendies, secours — partout au Maroc"],
+        ["141", "SAMU", "Urgences médicales — joignabilité variable selon les régions"],
+        ["19", "Police secours", "Police en ville"],
+        ["177", "Gendarmerie royale", "Hors agglomération, routes, zones rurales"],
+      ],
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services/urgences-secours", label: "Urgences et secours : le cadre d’intervention" },
+        { to: "/blog/ambulance-privee-ou-samu", label: "Ambulance privée ou SAMU : qui appeler, quand ?" },
+        { to: "/contact", label: "Contacter TAMUDA INJAD" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "Le 141 ne répond pas, que faire ?",
+      a: "Rappelez le 15 : la Protection civile prend les appels d’urgence partout dans le pays. Le SAMU n’est pas joignable de la même façon dans toutes les régions.",
+    },
+    {
+      q: "Quel numéro appeler pour une ambulance privée ?",
+      a: "Les trois numéros de TAMUDA INJAD : +212 667 082 907, +212 539 962 323 et +212 539 965 656. Ce ne sont pas des numéros d’urgence publique.",
+    },
+    {
+      q: "Faut-il appeler le 15 pour un transport programmé ?",
+      a: "Non : le 15 et le 141 sont faits pour l’urgence vitale. Un rendez-vous ou une sortie d’hôpital s’organise avec une entreprise de transport sanitaire.",
+    },
+    {
+      q: "19 ou 177 ?",
+      a: "19 en ville (police secours), 177 hors agglomération (Gendarmerie royale).",
+    },
+  ],
+};
+
+const numerosUrgenceAr: BlogContent = {
+  title: "أرقام الطوارئ في المغرب: 15، 141، 19، 177",
+  seoTitle: "أرقام الطوارئ في المغرب: 15، 141، 19، 177",
+  description:
+    "الوقاية المدنية، المساعدة الطبية المستعجلة، الشرطة، الدرك: ما يقابل كل رقم، ومتى تكون سيارة الإسعاف الخاصة هي المخاطَب الصحيح.",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  breadcrumb: "أرقام الطوارئ: 15، 141، 19، 177",
+  lead: [
+    "أربعة أرقام، أربع مهام. الخلط بينها يضيّع وقتًا في لحظة لا يُحتمل فيها الضياع. إليكم ما يغطيه كل رقم، في صفحة واحدة — وأين ينتهي دور سيارة الإسعاف الخاصة.",
+    "في حالة خطر مباشر على الحياة، اتصلوا أولًا بـ15 أو 141. هذا الموقع ليس خدمة طوارئ.",
+  ],
+  blocks: [
+    { type: "h2", text: "الأرقام الأربعة، واحدًا واحدًا" },
+    { type: "h3", text: "15 — الوقاية المدنية" },
+    {
+      type: "p",
+      text: "الحوادث، الحرائق، الإنقاذ: الوقاية المدنية تتلقى نداءات الطوارئ في كل المغرب، في كل وقت. هو الرقم الذي يجب حفظه عندما لا تعرفون أيّ رقم تطلبون.",
+    },
+    { type: "h3", text: "141 — المساعدة الطبية المستعجلة (SAMU)" },
+    {
+      type: "p",
+      text: "تتكفّل المساعدة الطبية المستعجلة بالحالات الطبية المستعجلة. وهي ليست متاحة بالطريقة نفسها في كل الجهات: إن لم يجب 141، أعيدوا الاتصال بـ15 الذي يتلقى النداءات في كل البلاد.",
+    },
+    { type: "h3", text: "19 — الشرطة (النجدة)" },
+    {
+      type: "p",
+      text: "نجدة الشرطة تجيب في المدينة: الإخلال بالأمن، الحوادث، تدخلات الشرطة. وفي المجال القروي، يأخذ الدرك المهمة.",
+    },
+    { type: "h3", text: "177 — الدرك الملكي" },
+    {
+      type: "p",
+      text: "يتدخل الدرك الملكي خارج المدار الحضري، على الطرق وفي المجالات القروية.",
+    },
+
+    { type: "h2", text: "ما يجب أن يكون بين أيديكم" },
+    {
+      type: "ul",
+      items: [
+        "العنوان الدقيق وعلامة قريبة.",
+        "عدد الأشخاص المعنيين.",
+        "ما تلاحظونه بكلماتكم — دون محاولة وضع تشخيص.",
+        "رقم يمكن الاتصال بكم عليه.",
+      ],
+    },
+
+    { type: "h2", text: "سيارة الإسعاف الخاصة: متى ولماذا" },
+    {
+      type: "p",
+      text: "سيارة إسعاف خاصة مثل TAMUDA INJAD تنظّم النقل الذي لا يدخل في الاستعجال على الحياة: موعد، خروج من المستشفى، نقل بين مؤسستين، عودة إلى المنزل. وهي لا تحلّ محلّ أيّ من الأرقام الأربعة أعلاه؛ بل تتولّى الأمر عندما تخرج الحالة من الاستعجال وتحتاج الرحلة إلى تنظيم.",
+    },
+
+    { type: "h2", text: "خلاصة" },
+    {
+      type: "table",
+      head: ["الرقم", "الخدمة", "لماذا"],
+      rows: [
+        ["15", "الوقاية المدنية", "الحوادث، الحرائق، الإنقاذ — في كل المغرب"],
+        ["141", "المساعدة الطبية المستعجلة", "الحالات الطبية المستعجلة — التوفر يختلف حسب الجهات"],
+        ["19", "نجدة الشرطة", "الشرطة في المدينة"],
+        ["177", "الدرك الملكي", "خارج المدار الحضري، الطرق، المجالات القروية"],
+      ],
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/urgences-secours", label: "الطوارئ والإنقاذ: إطار التدخل" },
+        { to: "/ar/blog/ambulance-privee-ou-samu", label: "سيارة إسعاف خاصة أم SAMU: من تتصلون به؟" },
+        { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "لم يجب 141، ماذا نفعل؟",
+      a: "أعيدوا الاتصال بـ15: الوقاية المدنية تتلقى نداءات الطوارئ في كل البلاد. والمساعدة الطبية المستعجلة ليست متاحة بالطريقة نفسها في كل الجهات.",
+    },
+    {
+      q: "بأي رقم يُتصل بسيارة إسعاف خاصة؟",
+      a: "أرقام TAMUDA INJAD الثلاثة: ‎+212 667 082 907 و‎+212 539 962 323 و‎+212 539 965 656. وليست أرقام طوارئ عمومية.",
+    },
+    {
+      q: "هل يجب الاتصال بـ15 لنقل مبرمج؟",
+      a: "لا: 15 و141 مخصصان للاستعجال على الحياة. الموعد أو الخروج من المستشفى يُنظَّم مع شركة نقل صحي.",
+    },
+    {
+      q: "19 أم 177؟",
+      a: "19 في المدينة (نجدة الشرطة)، و177 خارج المدار الحضري (الدرك الملكي).",
+    },
+  ],
+};
+
 export const blogArticles: BlogArticle[] = [
   {
     slug: "ambulance-privee-ou-samu",
@@ -1083,6 +1592,21 @@ export const blogArticles: BlogArticle[] = [
     slug: "accompagner-proche-transport-sanitaire",
     fr: accompagnerFr,
     ar: accompagnerAr,
+  },
+  {
+    slug: "transport-sanitaire-tetouan-tanger-rabat-casablanca",
+    fr: trajetsIntervillesFr,
+    ar: trajetsIntervillesAr,
+  },
+  {
+    slug: "facture-transport-sanitaire",
+    fr: factureFr,
+    ar: factureAr,
+  },
+  {
+    slug: "numeros-urgence-maroc",
+    fr: numerosUrgenceFr,
+    ar: numerosUrgenceAr,
   },
 ];
 
