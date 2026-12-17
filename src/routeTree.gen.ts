@@ -32,6 +32,7 @@ import { Route as SiteArContactRouteImport } from './routes/_site/ar/contact'
 import { Route as SiteArFaqRouteImport } from './routes/_site/ar/faq'
 import { Route as SiteBlogIndexRouteImport } from './routes/_site/blog/index'
 import { Route as SiteBlogSplatRouteImport } from './routes/_site/blog/$'
+import { Route as SiteBlogSlugRouteImport } from './routes/_site/blog/$slug'
 import { Route as SiteBlogAmbulancePriveeOuSamuRouteImport } from './routes/_site/blog/ambulance-privee-ou-samu'
 import { Route as SiteServicesIndexRouteImport } from './routes/_site/services/index'
 import { Route as SiteServicesSlugRouteImport } from './routes/_site/services/$slug'
@@ -41,6 +42,8 @@ import { Route as SiteServicesDialyseChimiotherapieRouteImport } from './routes/
 import { Route as SiteServicesPatientAliteFauteuilRoulantRouteImport } from './routes/_site/services/patient-alite-fauteuil-roulant'
 import { Route as SiteServicesRapatriementSanitaireRouteImport } from './routes/_site/services/rapatriement-sanitaire'
 import { Route as SiteServicesTransportMedicaliseRouteImport } from './routes/_site/services/transport-medicalise'
+import { Route as SiteArBlogIndexRouteImport } from './routes/_site/ar/blog/index'
+import { Route as SiteArBlogSlugRouteImport } from './routes/_site/ar/blog/$slug'
 import { Route as SiteArServicesIndexRouteImport } from './routes/_site/ar/services.index'
 import { Route as SiteArServicesSlugRouteImport } from './routes/_site/ar/services.$slug'
 
@@ -159,6 +162,11 @@ const SiteBlogSplatRoute = SiteBlogSplatRouteImport.update({
   path: '/$',
   getParentRoute: () => SiteBlogRoute,
 } as any)
+const SiteBlogSlugRoute = SiteBlogSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => SiteBlogRoute,
+} as any)
 const SiteBlogAmbulancePriveeOuSamuRoute =
   SiteBlogAmbulancePriveeOuSamuRouteImport.update({
     id: '/ambulance-privee-ou-samu',
@@ -211,6 +219,16 @@ const SiteServicesTransportMedicaliseRoute =
     path: '/services/transport-medicalise',
     getParentRoute: () => SiteRoute,
   } as any)
+const SiteArBlogIndexRoute = SiteArBlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
+  getParentRoute: () => SiteArRoute,
+} as any)
+const SiteArBlogSlugRoute = SiteArBlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
+  getParentRoute: () => SiteArRoute,
+} as any)
 const SiteArServicesIndexRoute = SiteArServicesIndexRouteImport.update({
   id: '/services/',
   path: '/services/',
@@ -243,6 +261,7 @@ export interface FileRoutesByFullPath {
   '/ar/contact': typeof SiteArContactRoute
   '/ar/faq': typeof SiteArFaqRoute
   '/blog/$': typeof SiteBlogSplatRoute
+  '/blog/$slug': typeof SiteBlogSlugRoute
   '/blog/ambulance-privee-ou-samu': typeof SiteBlogAmbulancePriveeOuSamuRoute
   '/services/$slug': typeof SiteServicesSlugRoute
   '/services/ambulance-24h-24': typeof SiteServicesAmbulance24h24Route
@@ -254,7 +273,9 @@ export interface FileRoutesByFullPath {
   '/ar/': typeof SiteArIndexRoute
   '/blog/': typeof SiteBlogIndexRoute
   '/services/': typeof SiteServicesIndexRoute
+  '/ar/blog/$slug': typeof SiteArBlogSlugRoute
   '/ar/services/$slug': typeof SiteArServicesSlugRoute
+  '/ar/blog/': typeof SiteArBlogIndexRoute
   '/ar/services/': typeof SiteArServicesIndexRoute
 }
 export interface FileRoutesByTo {
@@ -276,6 +297,7 @@ export interface FileRoutesByTo {
   '/ar/contact': typeof SiteArContactRoute
   '/ar/faq': typeof SiteArFaqRoute
   '/blog/$': typeof SiteBlogSplatRoute
+  '/blog/$slug': typeof SiteBlogSlugRoute
   '/blog/ambulance-privee-ou-samu': typeof SiteBlogAmbulancePriveeOuSamuRoute
   '/services/$slug': typeof SiteServicesSlugRoute
   '/services/ambulance-24h-24': typeof SiteServicesAmbulance24h24Route
@@ -287,7 +309,9 @@ export interface FileRoutesByTo {
   '/ar': typeof SiteArIndexRoute
   '/blog': typeof SiteBlogIndexRoute
   '/services': typeof SiteServicesIndexRoute
+  '/ar/blog/$slug': typeof SiteArBlogSlugRoute
   '/ar/services/$slug': typeof SiteArServicesSlugRoute
+  '/ar/blog': typeof SiteArBlogIndexRoute
   '/ar/services': typeof SiteArServicesIndexRoute
 }
 export interface FileRoutesById {
@@ -313,6 +337,7 @@ export interface FileRoutesById {
   '/_site/ar/contact': typeof SiteArContactRoute
   '/_site/ar/faq': typeof SiteArFaqRoute
   '/_site/blog/$': typeof SiteBlogSplatRoute
+  '/_site/blog/$slug': typeof SiteBlogSlugRoute
   '/_site/blog/ambulance-privee-ou-samu': typeof SiteBlogAmbulancePriveeOuSamuRoute
   '/_site/services/$slug': typeof SiteServicesSlugRoute
   '/_site/services/ambulance-24h-24': typeof SiteServicesAmbulance24h24Route
@@ -324,7 +349,9 @@ export interface FileRoutesById {
   '/_site/ar/': typeof SiteArIndexRoute
   '/_site/blog/': typeof SiteBlogIndexRoute
   '/_site/services/': typeof SiteServicesIndexRoute
+  '/_site/ar/blog/$slug': typeof SiteArBlogSlugRoute
   '/_site/ar/services/$slug': typeof SiteArServicesSlugRoute
+  '/_site/ar/blog/': typeof SiteArBlogIndexRoute
   '/_site/ar/services/': typeof SiteArServicesIndexRoute
 }
 export interface FileRouteTypes {
@@ -350,6 +377,7 @@ export interface FileRouteTypes {
     | '/ar/contact'
     | '/ar/faq'
     | '/blog/$'
+    | '/blog/$slug'
     | '/blog/ambulance-privee-ou-samu'
     | '/services/$slug'
     | '/services/ambulance-24h-24'
@@ -361,7 +389,9 @@ export interface FileRouteTypes {
     | '/ar/'
     | '/blog/'
     | '/services/'
+    | '/ar/blog/$slug'
     | '/ar/services/$slug'
+    | '/ar/blog/'
     | '/ar/services/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -383,6 +413,7 @@ export interface FileRouteTypes {
     | '/ar/contact'
     | '/ar/faq'
     | '/blog/$'
+    | '/blog/$slug'
     | '/blog/ambulance-privee-ou-samu'
     | '/services/$slug'
     | '/services/ambulance-24h-24'
@@ -394,7 +425,9 @@ export interface FileRouteTypes {
     | '/ar'
     | '/blog'
     | '/services'
+    | '/ar/blog/$slug'
     | '/ar/services/$slug'
+    | '/ar/blog'
     | '/ar/services'
   id:
     | '__root__'
@@ -419,6 +452,7 @@ export interface FileRouteTypes {
     | '/_site/ar/contact'
     | '/_site/ar/faq'
     | '/_site/blog/$'
+    | '/_site/blog/$slug'
     | '/_site/blog/ambulance-privee-ou-samu'
     | '/_site/services/$slug'
     | '/_site/services/ambulance-24h-24'
@@ -430,7 +464,9 @@ export interface FileRouteTypes {
     | '/_site/ar/'
     | '/_site/blog/'
     | '/_site/services/'
+    | '/_site/ar/blog/$slug'
     | '/_site/ar/services/$slug'
+    | '/_site/ar/blog/'
     | '/_site/ar/services/'
   fileRoutesById: FileRoutesById
 }
@@ -602,6 +638,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteBlogSplatRouteImport
       parentRoute: typeof SiteBlogRoute
     }
+    '/_site/blog/$slug': {
+      id: '/_site/blog/$slug'
+      path: '/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof SiteBlogSlugRouteImport
+      parentRoute: typeof SiteBlogRoute
+    }
     '/_site/blog/ambulance-privee-ou-samu': {
       id: '/_site/blog/ambulance-privee-ou-samu'
       path: '/ambulance-privee-ou-samu'
@@ -665,6 +708,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteServicesTransportMedicaliseRouteImport
       parentRoute: typeof SiteRoute
     }
+    '/_site/ar/blog/': {
+      id: '/_site/ar/blog/'
+      path: '/blog'
+      fullPath: '/ar/blog/'
+      preLoaderRoute: typeof SiteArBlogIndexRouteImport
+      parentRoute: typeof SiteArRoute
+    }
+    '/_site/ar/blog/$slug': {
+      id: '/_site/ar/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/ar/blog/$slug'
+      preLoaderRoute: typeof SiteArBlogSlugRouteImport
+      parentRoute: typeof SiteArRoute
+    }
     '/_site/ar/services/': {
       id: '/_site/ar/services/'
       path: '/services'
@@ -687,7 +744,9 @@ interface SiteArRouteChildren {
   SiteArContactRoute: typeof SiteArContactRoute
   SiteArFaqRoute: typeof SiteArFaqRoute
   SiteArIndexRoute: typeof SiteArIndexRoute
+  SiteArBlogSlugRoute: typeof SiteArBlogSlugRoute
   SiteArServicesSlugRoute: typeof SiteArServicesSlugRoute
+  SiteArBlogIndexRoute: typeof SiteArBlogIndexRoute
   SiteArServicesIndexRoute: typeof SiteArServicesIndexRoute
 }
 
@@ -696,7 +755,9 @@ const SiteArRouteChildren: SiteArRouteChildren = {
   SiteArContactRoute: SiteArContactRoute,
   SiteArFaqRoute: SiteArFaqRoute,
   SiteArIndexRoute: SiteArIndexRoute,
+  SiteArBlogSlugRoute: SiteArBlogSlugRoute,
   SiteArServicesSlugRoute: SiteArServicesSlugRoute,
+  SiteArBlogIndexRoute: SiteArBlogIndexRoute,
   SiteArServicesIndexRoute: SiteArServicesIndexRoute,
 }
 
@@ -705,12 +766,14 @@ const SiteArRouteWithChildren =
 
 interface SiteBlogRouteChildren {
   SiteBlogSplatRoute: typeof SiteBlogSplatRoute
+  SiteBlogSlugRoute: typeof SiteBlogSlugRoute
   SiteBlogAmbulancePriveeOuSamuRoute: typeof SiteBlogAmbulancePriveeOuSamuRoute
   SiteBlogIndexRoute: typeof SiteBlogIndexRoute
 }
 
 const SiteBlogRouteChildren: SiteBlogRouteChildren = {
   SiteBlogSplatRoute: SiteBlogSplatRoute,
+  SiteBlogSlugRoute: SiteBlogSlugRoute,
   SiteBlogAmbulancePriveeOuSamuRoute: SiteBlogAmbulancePriveeOuSamuRoute,
   SiteBlogIndexRoute: SiteBlogIndexRoute,
 }

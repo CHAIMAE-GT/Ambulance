@@ -46,7 +46,9 @@ for (let i = 0; i < runs; i += 1) {
         bytes += length;
         if (type === "media") media.push({ url: response.url().split("/").pop(), length });
       }
-    } catch {}
+    } catch {
+      // Réponse sans en-tête lisible : on ignore cette ligne.
+    }
   });
 
   await page.addInitScript(() => {

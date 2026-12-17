@@ -2097,7 +2097,7 @@ export function articleJsonLd() {
       "Urgence vitale : 15 ou 141. Transport organisé : une ambulance privée. Le guide pour choisir le bon numéro à Tétouan, avec un tableau comparatif et les erreurs à éviter.",
     inLanguage: "fr",
     datePublished: "2026-11-28",
-    dateModified: "2026-11-28",
+    dateModified: "2026-12-17",
     author: { "@id": `${siteUrl}/#business` },
     publisher: { "@id": `${siteUrl}/#business` },
     mainEntityOfPage: `${siteUrl}/blog/ambulance-privee-ou-samu`,

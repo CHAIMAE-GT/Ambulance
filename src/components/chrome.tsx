@@ -10,6 +10,7 @@ const links = [
   { to: "/a-propos", label: "À propos" },
   { to: "/zone-intervention", label: "Zone d'intervention" },
   { to: "/avis", label: "Avis" },
+  { to: "/blog", label: "Blog" },
   { to: "/faq", label: "FAQ" },
   { to: "/contact", label: "Contact" },
 ] as const;
@@ -126,6 +127,9 @@ export function SiteHeader() {
               <Link to="/ar/avis" className={navLinkClass(isActive(path, "/ar/avis"))}>
                 {arLabels.reviews}
               </Link>
+              <Link to="/ar/blog" className={navLinkClass(isActive(path, "/ar/blog"))}>
+                {arLabels.blog}
+              </Link>
               <Link to="/ar/faq" className={navLinkClass(isActive(path, "/ar/faq"))}>
                 {arLabels.faq}
               </Link>
@@ -212,6 +216,9 @@ export function SiteHeader() {
                 <Link to="/ar/avis" className="min-h-11 py-2 font-semibold text-navy">
                   {arLabels.reviews}
                 </Link>
+                <Link to="/ar/blog" className="min-h-11 py-2 font-semibold text-navy">
+                  {arLabels.blog}
+                </Link>
                 <Link to="/ar/faq" className="min-h-11 py-2 font-semibold text-navy">
                   {arLabels.faq}
                 </Link>
@@ -226,6 +233,9 @@ export function SiteHeader() {
               <>
                 <Link to="/avis" className="min-h-11 py-2 font-semibold text-navy">
                   Avis
+                </Link>
+                <Link to="/blog" className="min-h-11 py-2 font-semibold text-navy">
+                  Blog
                 </Link>
                 <Link to="/zone-intervention" className="min-h-11 py-2 font-semibold text-navy">
                   Zone d'intervention
@@ -303,6 +313,11 @@ export function SiteFooter() {
                   </Link>
                 </li>
                 <li>
+                  <Link to="/ar/blog" className="hover:text-white/70">
+                    {arLabels.blog}
+                  </Link>
+                </li>
+                <li>
                   <Link to="/ar/faq" className="hover:text-white/70">
                     {arLabels.faq}
                   </Link>
@@ -328,6 +343,11 @@ export function SiteFooter() {
                 <li>
                   <Link to="/avis" className="hover:text-white/70">
                     Avis clients
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/blog" className="hover:text-white/70">
+                    Blog
                   </Link>
                 </li>
                 <li>

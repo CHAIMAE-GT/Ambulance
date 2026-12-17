@@ -1,16 +1,62 @@
 {
   "_comment": "Source unique des pages indexables et de leurs paires de traduction FR/AR. Utilisée par scripts/sync-seo-files.mjs (sitemap.xml) et par src/lib/site.ts (hreflang, sélecteur de langue). Toute page ajoutée ici doit exister réellement et répondre 200.",
   "pairs": [
-    { "fr": "/", "ar": "/ar" },
-    { "fr": "/services", "ar": "/ar/services" },
-    { "fr": "/services/transport-sanitaire", "ar": "/ar/services/transport-sanitaire" },
-    { "fr": "/services/intervention-24h", "ar": "/ar/services/intervention-24h" },
-    { "fr": "/services/accompagnement-medical", "ar": "/ar/services/accompagnement-medical" },
-    { "fr": "/services/transfert-hospitalier", "ar": "/ar/services/transfert-hospitalier" },
-    { "fr": "/services/urgences-secours", "ar": "/ar/services/urgences-secours" },
-    { "fr": "/contact", "ar": "/ar/contact" },
-    { "fr": "/faq", "ar": "/ar/faq" },
-    { "fr": "/avis", "ar": "/ar/avis" }
+    {
+      "fr": "/",
+      "ar": "/ar"
+    },
+    {
+      "fr": "/services",
+      "ar": "/ar/services"
+    },
+    {
+      "fr": "/services/transport-sanitaire",
+      "ar": "/ar/services/transport-sanitaire"
+    },
+    {
+      "fr": "/services/intervention-24h",
+      "ar": "/ar/services/intervention-24h"
+    },
+    {
+      "fr": "/services/accompagnement-medical",
+      "ar": "/ar/services/accompagnement-medical"
+    },
+    {
+      "fr": "/services/transfert-hospitalier",
+      "ar": "/ar/services/transfert-hospitalier"
+    },
+    {
+      "fr": "/services/urgences-secours",
+      "ar": "/ar/services/urgences-secours"
+    },
+    {
+      "fr": "/contact",
+      "ar": "/ar/contact"
+    },
+    {
+      "fr": "/faq",
+      "ar": "/ar/faq"
+    },
+    {
+      "fr": "/avis",
+      "ar": "/ar/avis"
+    },
+    {
+      "fr": "/blog",
+      "ar": "/ar/blog"
+    },
+    {
+      "fr": "/blog/ambulance-privee-ou-samu",
+      "ar": "/ar/blog/ambulance-privee-ou-samu"
+    },
+    {
+      "fr": "/blog/organiser-transport-sanitaire-tetouan",
+      "ar": "/ar/blog/organiser-transport-sanitaire-tetouan"
+    },
+    {
+      "fr": "/blog/sortie-hopital-tetouan",
+      "ar": "/ar/blog/sortie-hopital-tetouan"
+    }
   ],
   "frOnly": [
     "/a-propos",
@@ -18,8 +64,6 @@
     "/ambulance-martil",
     "/ambulance-mdiq",
     "/ambulance-fnideq",
-    "/blog",
-    "/blog/ambulance-privee-ou-samu",
     "/mentions-legales",
     "/politique-confidentialite"
   ],
@@ -39,6 +83,7 @@
     "/services/transport-sanitaire": "0.9",
     "/services/intervention-24h": "0.9",
     "/contact": "0.8",
-    "/avis": "0.6"
+    "/avis": "0.6",
+    "/blog": "0.7"
   }
 }

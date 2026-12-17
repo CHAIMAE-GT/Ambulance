@@ -23,15 +23,21 @@ Requêtes visées, telles qu'un habitant de Tétouan les tape. Trois familles : 
 
 Requêtes secondaires à intégrer naturellement dans les articles : « comment organiser un transport vers l'hôpital », « brancard », « personne alitée », « sortie d'hospitalisation », « ambulance pour personne âgée », « transport médicalisé » (uniquement si le service est confirmé).
 
-## 2. Article déjà publié
+## 2. Articles publiés
 
-`/blog/ambulance-privee-ou-samu` — « Ambulance privée ou SAMU : qui appeler, quand ? ». Sert de page pilier pour la famille « urgence perçue » ; les nouveaux articles la citent.
+| # | Article | FR | AR | Date |
+| --- | --- | --- | --- | --- |
+| 2 | Ambulance privée ou SAMU : qui appeler, quand ? (page pilier « urgence perçue ») | `/blog/ambulance-privee-ou-samu` | `/ar/blog/ambulance-privee-ou-samu` | 28 novembre 2026, complété le 17 décembre 2026 |
+| 1 | Organiser un transport sanitaire à Tétouan : les six informations à préparer | `/blog/organiser-transport-sanitaire-tetouan` | `/ar/blog/organiser-transport-sanitaire-tetouan` | 17 décembre 2026 |
+| 3 | Sortie d'hôpital à Tétouan : préparer le transport du retour | `/blog/sortie-hopital-tetouan` | `/ar/blog/sortie-hopital-tetouan` | 17 décembre 2026 |
+
+Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les articles 4 à 12 restent au calendrier ci-dessous.
 
 ## 3. Calendrier éditorial — 12 articles
 
 Cadence proposée : un article toutes les deux semaines, version arabe publiée en même temps que la française. Chaque article fait 900 à 1 400 mots, avec au moins deux liens internes vers les pages service et un vers `/contact`.
 
-### Article 1 — Organiser un transport sanitaire à Tétouan : les six informations à préparer
+### Article 1 — Organiser un transport sanitaire à Tétouan : les six informations à préparer — **publié**
 
 - **Mot-clé principal** : organiser transport sanitaire Tétouan
 - **Intention** : transactionnelle, visiteur qui doit déplacer un proche
@@ -41,7 +47,7 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/services/transport-sanitaire`, `/contact`, `/faq`
 - **Arabe** : `تنظيم نقل صحي بتطوان: ست معلومات يجب تحضيرها`
 
-### Article 2 — Ambulance privée ou SAMU : qui appeler, quand ? (mise à jour)
+### Article 2 — Ambulance privée ou SAMU : qui appeler, quand ? (mise à jour) — **publié**
 
 - **Mot-clé principal** : ambulance privée Maroc
 - **Intention** : informationnelle, forte anxiété
@@ -51,7 +57,7 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/services/urgences-secours`, `/services/intervention-24h`, `/faq`
 - **Arabe** : version AR complète de l'article existant
 
-### Article 3 — Préparer une sortie d'hôpital à Tétouan
+### Article 3 — Préparer une sortie d'hôpital à Tétouan — **publié**
 
 - **Mot-clé principal** : sortie hôpital transport Tétouan
 - **Intention** : transactionnelle, planification

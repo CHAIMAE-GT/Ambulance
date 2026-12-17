@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ambulancetamuda.vercel.app/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/" />
@@ -11,31 +11,31 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/a-propos</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ambulance-fnideq</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ambulance-martil</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ambulance-mdiq</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ar</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/" />
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ar/avis</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/avis" />
@@ -52,8 +52,44 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/avis" />
   </url>
   <url>
+    <loc>https://ambulancetamuda.vercel.app/ar/blog</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog" />
+  </url>
+  <url>
+    <loc>https://ambulancetamuda.vercel.app/ar/blog/ambulance-privee-ou-samu</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/ambulance-privee-ou-samu" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/ambulance-privee-ou-samu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/ambulance-privee-ou-samu" />
+  </url>
+  <url>
+    <loc>https://ambulancetamuda.vercel.app/ar/blog/organiser-transport-sanitaire-tetouan</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/organiser-transport-sanitaire-tetouan" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/organiser-transport-sanitaire-tetouan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/organiser-transport-sanitaire-tetouan" />
+  </url>
+  <url>
+    <loc>https://ambulancetamuda.vercel.app/ar/blog/sortie-hopital-tetouan</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/sortie-hopital-tetouan" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/sortie-hopital-tetouan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/sortie-hopital-tetouan" />
+  </url>
+  <url>
     <loc>https://ambulancetamuda.vercel.app/ar/contact</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/contact" />
@@ -62,7 +98,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ar/faq</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/faq" />
@@ -71,7 +107,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ar/services</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/services" />
@@ -80,7 +116,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ar/services/accompagnement-medical</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/services/accompagnement-medical" />
@@ -89,7 +125,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ar/services/intervention-24h</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/services/intervention-24h" />
@@ -98,7 +134,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ar/services/transfert-hospitalier</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/services/transfert-hospitalier" />
@@ -107,7 +143,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ar/services/transport-sanitaire</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/services/transport-sanitaire" />
@@ -116,7 +152,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/ar/services/urgences-secours</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/services/urgences-secours" />
@@ -125,7 +161,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/avis</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/avis" />
@@ -134,19 +170,43 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/blog</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog" />
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/blog/ambulance-privee-ou-samu</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/ambulance-privee-ou-samu" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/ambulance-privee-ou-samu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/ambulance-privee-ou-samu" />
+  </url>
+  <url>
+    <loc>https://ambulancetamuda.vercel.app/blog/organiser-transport-sanitaire-tetouan</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/organiser-transport-sanitaire-tetouan" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/organiser-transport-sanitaire-tetouan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/organiser-transport-sanitaire-tetouan" />
+  </url>
+  <url>
+    <loc>https://ambulancetamuda.vercel.app/blog/sortie-hopital-tetouan</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/blog/sortie-hopital-tetouan" />
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://ambulancetamuda.vercel.app/ar/blog/sortie-hopital-tetouan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ambulancetamuda.vercel.app/blog/sortie-hopital-tetouan" />
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/contact</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/contact" />
@@ -155,7 +215,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/faq</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/faq" />
@@ -164,19 +224,19 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/mentions-legales</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/politique-confidentialite</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/services</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/services" />
@@ -185,7 +245,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/services/accompagnement-medical</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/services/accompagnement-medical" />
@@ -194,7 +254,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/services/intervention-24h</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/services/intervention-24h" />
@@ -203,7 +263,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/services/transfert-hospitalier</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/services/transfert-hospitalier" />
@@ -212,7 +272,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/services/transport-sanitaire</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/services/transport-sanitaire" />
@@ -221,7 +281,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/services/urgences-secours</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://ambulancetamuda.vercel.app/services/urgences-secours" />
@@ -230,7 +290,7 @@
   </url>
   <url>
     <loc>https://ambulancetamuda.vercel.app/zone-intervention</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

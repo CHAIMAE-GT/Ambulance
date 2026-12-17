@@ -131,6 +131,22 @@ function Article() {
           matériel, accompagnement — l’échange direct avec l’entreprise reste la seule source fiable.
         </p>
 
+        <h2 className="display mt-12 text-4xl text-navy">Trois erreurs fréquentes</h2>
+        <ol className="mt-4 list-decimal space-y-2 pl-5 text-ink">
+          <li>
+            Appeler une ambulance privée pour une urgence vitale au lieu du 15 ou du 141. Dans le doute, ce sont les
+            secours publics qui tranchent.
+          </li>
+          <li>
+            Appeler le 15 ou le 141 pour un transport déjà programmé — un rendez-vous, une sortie d’hôpital — et
+            mobiliser un service conçu pour l’urgence.
+          </li>
+          <li>
+            Laisser tomber après un 141 sans réponse au lieu de rappeler le 15, qui prend les appels partout dans le
+            pays.
+          </li>
+        </ol>
+
         <section className="mt-12" aria-labelledby="faq-article">
           <h2 id="faq-article" className="display text-4xl text-navy">
             Questions fréquentes
