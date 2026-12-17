@@ -15,7 +15,7 @@ type Lang = "fr" | "ar";
 
 export const reviewCopy = {
   fr: {
-    title: "Ils nous font confiance — Avis de nos clients",
+    title: "Avis de nos clients",
     intro:
       "Chaque avis est lu avant publication. Le site n’affiche que les avis vérifiés par TAMUDA INJAD : aucun avis n’est rédigé par l’entreprise.",
     emptyTitle: "Aucun avis publié pour l’instant.",
