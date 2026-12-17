@@ -1,6 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { CtaBand, FaqList, JsonLd, MapBlock, Phones, SmartImg } from "@/components/blocks";
+import { PhotoCarousel } from "@/components/gallery";
+import { homeGalleryFr, localizedPhotos } from "@/lib/gallery";
 import { businessJsonLd, company, faqs, pageMeta, reasons, services, steps, webPageJsonLd, websiteJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/")({
@@ -13,6 +15,7 @@ export const Route = createFileRoute("/_site/")({
       // freinait le LCP. L'affiche (poster) est servie tout de suite, la vidéo
       // démarre ensuite, en 480p sous 768 px.
       [],
+      "/photos/agence-vue-aerienne.jpg",
     ),
   component: Home,
 });
@@ -184,6 +187,22 @@ function Home() {
             ))}
           </ol>
         </div>
+      </section>
+
+      <section className="wrap py-20" aria-labelledby="galerie">
+        <p className="eyebrow">En images</p>
+        <h2 id="galerie" className="display mt-3 max-w-2xl text-5xl text-navy">
+          L’entreprise et la ville en images.
+        </h2>
+        <p className="mt-4 max-w-2xl text-muted">
+          Photos de l’entreprise, de ses ambulances et de la ville. Les légendes décrivent ce qui est visible, sans
+          plus.
+        </p>
+        <PhotoCarousel
+          items={localizedPhotos(homeGalleryFr, "fr")}
+          lang="fr"
+          label="Galerie de photos TAMUDA INJAD à Tétouan"
+        />
       </section>
 
       <section className="wrap py-20" aria-labelledby="lieu">

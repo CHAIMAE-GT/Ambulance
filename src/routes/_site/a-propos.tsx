@@ -1,5 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { CtaBand, JsonLd, Phones, SmartImg } from "@/components/blocks";
+import { PhotoCarousel } from "@/components/gallery";
+import { aboutGalleryFr, localizedPhotos } from "@/lib/gallery";
 import { businessJsonLd, company, pageMeta, services, breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/a-propos")({
@@ -8,6 +10,8 @@ export const Route = createFileRoute("/_site/a-propos")({
       "À propos de TAMUDA INJAD | Ambulance à Tétouan",
       "TAMUDA INJAD est une entreprise de transport sanitaire établie avenue Hassan II, Riad Ouchak, à Tétouan. Cinq prestations annoncées, trois téléphones, un e-mail.",
       "/a-propos",
+      [],
+      "/photos/agence-vue-aerienne.jpg",
     ),
   component: About,
 });
@@ -84,6 +88,17 @@ function About() {
             {company.email}
           </a>
         </aside>
+      </section>
+      <section className="wrap py-16" aria-labelledby="galerie-apropos">
+        <p className="eyebrow">En images</p>
+        <h2 id="galerie-apropos" className="display mt-3 max-w-2xl text-4xl text-navy">
+          L’équipe et les véhicules en images.
+        </h2>
+        <PhotoCarousel
+          items={localizedPhotos(aboutGalleryFr, "fr")}
+          lang="fr"
+          label="Photos de l’équipe et des véhicules TAMUDA INJAD"
+        />
       </section>
       <section className="bg-white py-14">
         <div className="wrap">

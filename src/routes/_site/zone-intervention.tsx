@@ -1,5 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { CtaBand, JsonLd, MapBlock, SmartImg } from "@/components/blocks";
+import { PhotoCarousel } from "@/components/gallery";
+import { localizedPhotos, zoneGalleryFr } from "@/lib/gallery";
 import { businessJsonLd, pageMeta, breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/zone-intervention")({
@@ -8,6 +10,8 @@ export const Route = createFileRoute("/_site/zone-intervention")({
       "Ambulance à Tétouan : localisation et zone | TAMUDA INJAD",
       "TAMUDA INJAD est établie avenue Hassan II, immeuble Mtalssi, n° 2, Riad Ouchak, à Tétouan. La carte et l’itinéraire. Les destinations hors ville sont confirmées à chaque demande.",
       "/zone-intervention",
+      [],
+      "/photos/tetouan-giratoire.jpg",
     ),
   component: Zone,
 });
@@ -60,8 +64,8 @@ function Zone() {
               sanitaire, transfert, accompagnement, intervention de nuit.
             </p>
             <p className="mt-3 text-muted">
-              Les photographies de la médina, du palais et des remparts montrent la ville. Elles ne montrent pas le
-              siège, dont l’immeuble n’a pas été photographié pour ce site.
+              Les photographies de la médina, du palais et des remparts montrent la ville. Les vues aériennes plus bas
+              montrent aussi le quartier et les locaux de l’entreprise, avec ses ambulances.
             </p>
           </div>
           <div>
@@ -142,6 +146,17 @@ function Zone() {
           <figcaption className="mt-2 text-xs text-muted">Tétouan la nuit. Photo illustrative.</figcaption>
         </figure>
       </div>
+      <section className="wrap pb-16" aria-labelledby="galerie-zone">
+        <p className="eyebrow">Vues aériennes</p>
+        <h2 id="galerie-zone" className="display mt-3 max-w-2xl text-4xl text-navy">
+          La ville et les locaux vus du ciel.
+        </h2>
+        <PhotoCarousel
+          items={localizedPhotos(zoneGalleryFr, "fr")}
+          lang="fr"
+          label="Vues aériennes de la ville et des locaux TAMUDA INJAD"
+        />
+      </section>
       <CtaBand />
     </main>
   );

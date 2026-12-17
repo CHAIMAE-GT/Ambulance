@@ -2,6 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { ArCtaBand, ArMapBlock } from "@/components/ar";
 import { FaqList, JsonLd, SmartImg } from "@/components/blocks";
+import { PhotoCarousel } from "@/components/gallery";
+import { galleryPhotos, homeGalleryAr, localizedPhotos } from "@/lib/gallery";
 import { businessJsonLdAr, faqsAr, homeAr, reasonsAr, servicesAr, stepsAr, websiteJsonLdAr } from "@/lib/content-ar";
 import { company, pageMeta, webPageJsonLd } from "@/lib/site";
 
@@ -11,7 +13,8 @@ export const Route = createFileRoute("/_site/ar/")({
       "سيارة إسعاف بتطوان | النقل الصحي | TAMUDA INJAD",
       "TAMUDA INJAD، سيارة إسعاف ونقل صحي بتطوان. تدخل على مدار 24 ساعة، مرافقة طبية، نقل بين المؤسسات الاستشفائية، حالات طارئة وإنقاذ. شارع الحسن الثاني، حي رياض وشناك.",
       "/ar",
-      [{ rel: "preload", as: "image", href: "/photos/ville.webp" }],
+      [{ rel: "preload", as: "image", href: "/photos/ambulance-marquage-arabe.webp" }],
+      "/photos/ambulance-marquage-arabe.jpg",
     ),
   component: Home,
 });
@@ -24,10 +27,10 @@ function Home() {
       <JsonLd data={websiteJsonLdAr()} />
       <section className="relative isolate min-h-[88vh] overflow-hidden bg-navy text-white">
         <SmartImg
-          src="/photos/ville.jpg"
-          alt="تطوان وجبال الريف، منظر من المدينة."
-          width={1280}
-          height={960}
+          src={galleryPhotos.marquageArabe.src}
+          alt={galleryPhotos.marquageArabe.ar.alt}
+          width={galleryPhotos.marquageArabe.width}
+          height={galleryPhotos.marquageArabe.height}
           data-parallax
           className="hero-photo absolute inset-0 h-full w-full object-cover"
           fetchPriority="high"
@@ -152,6 +155,21 @@ function Home() {
             ))}
           </ol>
         </div>
+      </section>
+
+      <section className="wrap py-20" aria-labelledby="galerie-ar">
+        <p className="eyebrow">بالصور</p>
+        <h2 id="galerie-ar" className="display mt-3 max-w-2xl text-5xl text-navy">
+          TAMUDA INJAD وتطوان بالصور.
+        </h2>
+        <p className="mt-4 max-w-2xl text-muted">
+          صور للشركة وسيارات الإسعاف والمدينة. التعليقات تصف ما يظهر في الصورة فقط.
+        </p>
+        <PhotoCarousel
+          items={localizedPhotos(homeGalleryAr, "ar")}
+          lang="ar"
+          label="معرض صور TAMUDA INJAD بتطوان"
+        />
       </section>
 
       <section className="wrap py-20" aria-labelledby="lieu-ar">

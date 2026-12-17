@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArContactForm } from "@/components/ar";
-import { JsonLd, Phones } from "@/components/blocks";
+import { JsonLd, Phones, SmartImg } from "@/components/blocks";
 import { businessJsonLdAr, contactAr } from "@/lib/content-ar";
+import { galleryPhotos } from "@/lib/gallery";
 import { breadcrumbJsonLd, company, pageMeta, siteUrl, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/ar/contact")({
@@ -10,6 +11,8 @@ export const Route = createFileRoute("/_site/ar/contact")({
       "الاتصال بسيارة إسعاف بتطوان | TAMUDA INJAD",
       "اتصل بـ TAMUDA INJAD على ‎+212 667 082 907 أو ‎+212 539 962 323 أو ‎+212 539 965 656، أو اكتب إلى tamuda.injad@gmail.com. شارع الحسن الثاني، حي رياض وشناك، تطوان.",
       "/ar/contact",
+      [],
+      "/photos/ambulance-marquage-arabe.jpg",
     ),
   component: ContactPageAr,
 });
@@ -32,6 +35,20 @@ function ContactPageAr() {
       </header>
       <div className="wrap grid gap-10 pb-16 lg:grid-cols-12">
         <div className="lg:col-span-5">
+          <figure className="mb-6 overflow-hidden rounded-2xl border border-line bg-white">
+            <SmartImg
+              src={galleryPhotos.marquageArabe.src}
+              alt={galleryPhotos.marquageArabe.ar.alt}
+              width={galleryPhotos.marquageArabe.width}
+              height={galleryPhotos.marquageArabe.height}
+              loading="lazy"
+              decoding="async"
+              className="aspect-video w-full object-cover"
+            />
+            <figcaption className="p-4 text-xs leading-relaxed text-muted">
+              {galleryPhotos.marquageArabe.ar.caption}
+            </figcaption>
+          </figure>
           <div className="card p-6">
             <h2 className="text-lg font-semibold text-navy">{contactAr.phones}</h2>
             <div className="mt-3">

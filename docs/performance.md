@@ -46,3 +46,12 @@ node scripts/measure-cwv.mjs http://127.0.0.1:8081/ 3
 ```
 
 Une fois le site déployé en Preview, la même commande sur l'URL Vercel donne la mesure de référence à comparer avec PageSpeed Insights.
+
+## Photos ajoutées le 17 décembre 2026
+
+Dix photos fournies par l'entreprise (vues aériennes de la ville et du siège, ambulances, équipe, brancard, conducteur) ont été ajoutées au site :
+
+- format 1600 × 900, WebP (qualité 72) servi en priorité via `SmartImg`, JPEG (qualité 78) en repli ; 10 fichiers WebP = 1,2 Mo au total (52 à 180 Ko, moyenne 123 Ko), JPEG = 2,2 Mo en repli ;
+- plaques minéralogiques lisibles floutées avant publication ; légendes et textes alternatifs FR/AR dans `src/lib/gallery.ts` (test : `src/lib/gallery.test.ts`) ;
+- carrousels en chargement paresseux (`loading="lazy"`, `decoding="async"`), conteneur `aspect-video` et dimensions 1600 × 900 fixées : aucun décalage de mise en page ;
+- mesure locale de l'accueil après ajout : LCP 2 252 ms, CLS 0,017, transfert 3,29 Mo, 25 requêtes (inchangé par rapport à la mesure précédente, les photos du carrousel restant hors du premier écran et chargées à la demande).

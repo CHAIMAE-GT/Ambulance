@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ContactForm, JsonLd, Phones, WhatsAppLink } from "@/components/blocks";
+import { ContactForm, JsonLd, Phones, SmartImg, WhatsAppLink } from "@/components/blocks";
 import { businessJsonLd, company, pageMeta, breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/contact")({
@@ -8,6 +8,8 @@ export const Route = createFileRoute("/_site/contact")({
       "Contact ambulance Tétouan | TAMUDA INJAD",
       "Appelez TAMUDA INJAD au +212 667 082 907, +212 539 962 323 ou +212 539 965 656, ou écrivez à tamuda.injad@gmail.com. Avenue Hassan II, Riad Ouchak, Tétouan.",
       "/contact",
+      [],
+      "/photos/ambulance-devant-agence.jpg",
     ),
   component: ContactPage,
 });
@@ -33,6 +35,20 @@ function ContactPage() {
       </header>
       <div className="wrap grid gap-10 pb-16 lg:grid-cols-12">
         <div className="lg:col-span-5">
+          <figure className="mb-6 overflow-hidden rounded-2xl border border-line bg-white">
+            <SmartImg
+              src="/photos/ambulance-devant-agence.jpg"
+              alt="Ambulance TAMUDA INJAD stationnée devant les locaux de l’entreprise, à Tétouan."
+              width={1600}
+              height={900}
+              loading="lazy"
+              decoding="async"
+              className="aspect-video w-full object-cover"
+            />
+            <figcaption className="p-4 text-xs leading-relaxed text-muted">
+              Ambulance TAMUDA INJAD devant les locaux de l’entreprise, à Tétouan.
+            </figcaption>
+          </figure>
           <div className="card p-6">
             <h2 className="text-lg font-semibold text-navy">Téléphones</h2>
             <div className="mt-3">
