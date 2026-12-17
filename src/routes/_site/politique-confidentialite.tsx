@@ -45,6 +45,14 @@ function Privacy() {
           dépose pas de cookie publicitaire propre. La plateforme qui affiche le site peut utiliser des mécanismes
           techniques de fonctionnement : ils ne servent pas ici à profiler une demande de transport.
         </p>
+        <h2 className="pt-2 text-2xl font-semibold text-navy">Mesure d’audience</h2>
+        <p>
+          Google Analytics 4 n’est chargé que si vous cliquez « Accepter » sur la bannière qui s’affiche à votre
+          première visite. Avant ce clic, aucun script de mesure n’est chargé et aucune donnée n’est envoyée à Google.
+          Votre choix est gardé dans le stockage local de votre navigateur ; vous pouvez le modifier à tout moment par
+          le lien « Gérer les cookies » en bas de page. Google Analytics 4 n’enregistre pas l’adresse IP complète des
+          visiteurs ; l’outil sert à connaître les pages consultées, pas à identifier une personne.
+        </p>
         <h2 className="pt-2 text-2xl font-semibold text-navy">Ressources externes</h2>
         <p>
           Le site charge des polices depuis Google Fonts et affiche une carte Google Maps. Le navigateur contacte ces

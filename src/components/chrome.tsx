@@ -4,6 +4,7 @@ import { Menu, X, ChevronDown, Phone } from "lucide-react";
 import { company, hasArVersion, services } from "@/lib/site";
 import { arLabels, servicesAr } from "@/lib/content-ar";
 import { WhatsAppLink, SmartImg } from "@/components/blocks";
+import { AnalyticsConsent, CookiePrefsButton } from "@/components/analytics-consent";
 
 const links = [
   { to: "/", label: "Accueil" },
@@ -429,6 +430,7 @@ export function SiteFooter() {
               ? arLabels.photosCredit
               : "Photos de Tétouan et habitacles : Wikimedia Commons, licences libres. Crédits dans les mentions."}
           </p>
+          <CookiePrefsButton lang={ar ? "ar" : "fr"} />
         </div>
       </div>
     </footer>
@@ -592,6 +594,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
       <div className="page-enter pb-24 lg:pb-0">{children}</div>
       <SiteFooter />
       <CallBar />
+      <AnalyticsConsent lang={ar ? "ar" : "fr"} />
     </>
   );
 }

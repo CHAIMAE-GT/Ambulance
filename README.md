@@ -41,6 +41,7 @@ Node 22 est requis (le projet utilise `--experimental-strip-types` dans les test
 | `DATABASE_URL` | Postgres (Neon ou équivalent). Sans elle, `/avis` affiche « la réception des avis n'est pas encore activée ». |
 | `REVIEWS_ADMIN_TOKEN` | Jeton d'accès à `/admin/avis` (24 caractères minimum). |
 | `REVIEWS_SALT` | Sel des empreintes anti-spam (facultatif). |
+| `VITE_GA_MEASUREMENT_ID` | Identifiant de mesure Google Analytics 4 (`G-XXXXXXXXXX`). Sans lui, aucune bannière de consentement et aucun script de mesure ne s'affichent. |
 
 Aucune valeur secrète n'est stockée dans le dépôt. Voir `docs/mise-en-production.md`.
 
