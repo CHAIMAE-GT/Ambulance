@@ -40,9 +40,9 @@ function About() {
           </div>
           <SmartImg
             src="/photos/agence-tamuda.jpg"
-            alt="Vue aérienne des locaux de TAMUDA INJAD et de plusieurs ambulances à Tétouan."
-            width={1600}
-            height={969}
+            alt="Devanture des locaux de TAMUDA INJAD à Tétouan, avec l’enseigne de l’entreprise et des membres de l’équipe."
+            width={1365}
+            height={768}
             className="aspect-video w-full rounded-2xl object-cover"
             loading="eager"
             decoding="async"

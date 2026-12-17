@@ -1,7 +1,7 @@
 # TAMUDA INJAD
 Site: https://ambulancetamuda.vercel.app
 
-> Service d'ambulance et de transport sanitaire privé à Tétouan, Maroc. Intervention 24h/24 et 7j/7 : transport sanitaire, accompagnement médical, transfert hospitalier, urgences et secours. Tétouan et sa région (M'diq, Martil, Fnideq).
+> Service d'ambulance et de transport sanitaire privé à Tétouan, Maroc. Intervention 24h/24 et 7j/7 : transport sanitaire, accompagnement médical, transfert hospitalier, urgences et secours. Entreprise établie à Tétouan ; les demandes au départ ou à destination de Martil, M'diq ou Fnideq sont étudiées au cas par cas, sans zone garantie.
 
 ## Coordonnées vérifiées
 
@@ -28,13 +28,13 @@ TAMUDA INJAD est une entreprise privée, pas le SAMU. En urgence vitale au Maroc
 
 - [Avis de nos clients](https://ambulancetamuda.vercel.app/avis) : seuls les avis vérifiés par l'entreprise sont publiés ; aucun avis n'est rédigé par le site. Page arabe : /ar/avis.
 
-## Zones desservies
+## Zone d'intervention
 
-- [Tétouan et zone d'intervention](https://ambulancetamuda.vercel.app/zone-intervention) : siège avenue Hassan II, Riad Ouchak ; déplacements dans la région du Rif occidental.
+- [Tétouan et zone d'intervention](https://ambulancetamuda.vercel.app/zone-intervention) : siège avenue Hassan II, Riad Ouchak ; les trajets hors de Tétouan sont étudiés au cas par cas, sans liste de communes garantie.
 
 ## Informations pratiques (contenu citable)
 
-- Comment demander une ambulance : appelez l'un des trois numéros, décrivez l'état du patient, le départ et l'arrivée ; la disponibilité et le tarif sont confirmés par téléphone avant le départ.
-- Ambulance privée vs SAMU : le SAMU (15) gère les urgences vitales publiques ; une ambulance privée comme TAMUDA INJAD organise les transports programmés, les sorties d'hôpital, les transferts entre établissements.
+- Comment demander une ambulance : appelez l'un des trois numéros, décrivez le trajet, la mobilité de la personne, le départ et l'arrivée ; la disponibilité et le tarif sont confirmés par téléphone avant le départ.
+- Ambulance privée vs secours publics : en urgence vitale au Maroc, appelez le 15 (Protection civile) ou le 141 (SAMU) ; une ambulance privée comme TAMUDA INJAD organise les transports programmés, les sorties d'hôpital et les transferts entre établissements.
 
 Version arabe du site : /ar/ — mêmes informations en arabe (sens de lecture droite à gauche).

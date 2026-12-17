@@ -49,8 +49,11 @@ function Mentions() {
         </p>
         <h2 className="pt-4 text-2xl font-semibold text-navy">Photographies</h2>
         <p>
-          Le logo est celui de TAMUDA INJAD. Les autres images sont des photographies libres, utilisées comme
-          illustrations. Elles ne représentent pas les véhicules, le personnel ni les locaux de l’entreprise.
+          Le logo est celui de TAMUDA INJAD. Les photographies de l’entreprise — locaux, véhicules, équipe et matériel
+          — ont été fournies par TAMUDA INJAD ; les plaques d’immatriculation lisibles y ont été floutées avant
+          publication. Les autres images, qui montrent la ville et des habitacles d’ambulance types, sont des
+          photographies libres de Wikimedia Commons utilisées comme illustrations : elles ne représentent pas les
+          véhicules, le personnel ni les locaux de l’entreprise.
         </p>
         <ul className="list-disc space-y-2 pl-5 text-sm text-muted">
           <li>Tétouan, vue depuis la médina — Wikimedia Commons, fichier « Tetouan city from the Old Medina ».</li>

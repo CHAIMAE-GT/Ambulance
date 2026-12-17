@@ -274,7 +274,7 @@ export function SiteFooter() {
           <p className="mt-4 max-w-sm text-sm text-white/80">
             {ar
               ? arLabels.footerBlurb
-              : "Transport sanitaire à Tétouan. Les photographies du site illustrent la ville ou un habitacle sanitaire type. Elles ne montrent pas les véhicules, le personnel ni les locaux de l’entreprise."}
+              : "Transport sanitaire à Tétouan. Photographies de l’entreprise (locaux, véhicules, équipe, matériel) et illustrations de la ville et d’habitacles types issues de Wikimedia Commons."}
           </p>
         </div>
         <div className="md:col-span-3">
@@ -428,7 +428,7 @@ export function SiteFooter() {
           <p>
             {ar
               ? arLabels.photosCredit
-              : "Photos de Tétouan et habitacles : Wikimedia Commons, licences libres. Crédits dans les mentions."}
+              : "Photographies de l’entreprise et illustrations de Tétouan : crédits dans les mentions légales."}
           </p>
           <CookiePrefsButton lang={ar ? "ar" : "fr"} />
         </div>
