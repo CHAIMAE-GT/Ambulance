@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CtaBand, JsonLd } from "@/components/blocks";
+import { CtaBand, JsonLd, SmartImg } from "@/components/blocks";
 import { articleFaqs, articleJsonLd, breadcrumbJsonLd, faqJsonLd, pageMeta, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/blog/ambulance-privee-ou-samu")({
@@ -56,6 +56,23 @@ function Article() {
           entreprise privée pour une urgence vitale retarde les secours publics. Inversement, saturer le 15 pour un
           transport programmé mobilise un service conçu pour l’urgence.
         </p>
+
+        <figure className="mt-10" data-reveal>
+          <div className="aspect-video overflow-hidden rounded-2xl border border-line bg-navy/10">
+            <SmartImg
+              src="/photos/cortege-ambulances-aerien.jpg"
+              alt="Vue aérienne d’une file d’ambulances TAMUDA INJAD dans une rue de la ville."
+              width={1600}
+              height={900}
+              loading="lazy"
+              decoding="async"
+              className="h-full w-full object-cover"
+            />
+          </div>
+          <figcaption className="mt-2 text-xs leading-relaxed text-muted">
+            Vue aérienne d’une file d’ambulances TAMUDA INJAD dans une rue de la ville.
+          </figcaption>
+        </figure>
 
         <h2 className="display mt-12 text-4xl text-navy">Le tableau qui tranche</h2>
         <div className="mt-6 overflow-x-auto">

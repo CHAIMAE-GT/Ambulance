@@ -1,3 +1,4 @@
+import { galleryPhotos, type GalleryPhoto } from "@/lib/gallery";
 import type { Faq } from "@/lib/site";
 
 /**
@@ -5,7 +6,8 @@ import type { Faq } from "@/lib/site";
  *
  * Règles de rédaction (voir docs/strategie-contenu.md) : aucun tarif, aucun
  * délai, aucune statistique, aucun conseil médical, aucune zone desservie non
- * confirmée. Les articles parlent d'organisation, pas de soins.
+ * confirmée. Les articles parlent d'organisation, pas de soins. Les photos
+ * insérées décrivent uniquement ce qui est visible (voir src/lib/gallery.ts).
  */
 export type BlogBlock =
   | { type: "h2"; text: string }
@@ -15,7 +17,21 @@ export type BlogBlock =
   | { type: "ol"; items: string[] }
   | { type: "table"; head: string[]; rows: string[][] }
   | { type: "note"; text: string }
+  | { type: "image"; src: string; alt: string; caption: string; width: number; height: number }
   | { type: "related"; items: { to: string; label: string }[] };
+
+/** Bloc image d'article, à partir d'une photo de la galerie. */
+function img(photo: GalleryPhoto, lang: "fr" | "ar"): BlogBlock {
+  const text = photo[lang];
+  return {
+    type: "image",
+    src: photo.src,
+    alt: text.alt,
+    caption: text.caption,
+    width: photo.width,
+    height: photo.height,
+  };
+}
 
 export type BlogContent = {
   title: string;
@@ -81,6 +97,7 @@ const transportSanitaireFr: BlogContent = {
       text: "Une personne — un proche, un accompagnant — qui peut être jointe pendant le trajet, pour confirmer un accès, ouvrir une porte ou signaler un changement. C’est souvent elle qui fait la différence à l’arrivée.",
     },
 
+    img(galleryPhotos.equipe, "fr"),
     { type: "h2", text: "Ce qu’il ne faut pas écrire dans un formulaire" },
     {
       type: "p",
@@ -190,6 +207,7 @@ const transportSanitaireAr: BlogContent = {
       text: "شخص — قريب أو مرافق — يمكن الاتصال به خلال الطريق، لتأكيد مدخل أو فتح باب أو الإشارة إلى تغيير.",
     },
 
+    img(galleryPhotos.equipe, "ar"),
     { type: "h2", text: "ما لا يجب كتابته في الاستمارة" },
     {
       type: "p",
@@ -297,6 +315,7 @@ const sortieHopitalFr: BlogContent = {
       text: "Un transfert ne se termine pas devant l’immeuble : il se termine à l’intérieur. Préparez ce qui conditionne la dernière étape — la place de stationnement devant la porte, la largeur du passage, l’ascenseur s’il en existe un, un lit ou un fauteuil prêt à l’arrivée, et si possible une deuxième personne pour tenir une porte ou porter un sac.",
     },
 
+    img(galleryPhotos.ambulanceAgence, "fr"),
     { type: "h2", text: "Transfert hospitalier ou accompagnement : deux prestations distinctes" },
     {
       type: "p",
@@ -385,6 +404,7 @@ const sortieHopitalAr: BlogContent = {
       text: "النقل لا ينتهي أمام العمارة، بل داخلها. حضّروا ما يحدد الخطوة الأخيرة: مكان إيقاف السيارة أمام الباب، عرض الممر، المصعد إن وُجد، سرير أو كرسي جاهز عند الوصول، وشخصًا ثانيًا إن أمكن لفتح باب أو حمل حقيبة.",
     },
 
+    img(galleryPhotos.ambulanceAgence, "ar"),
     { type: "h2", text: "النقل الاستشفائي أو المرافقة: خدمتان مختلفتان" },
     {
       type: "p",
@@ -457,6 +477,7 @@ const ambulancePriveeAr: BlogContent = {
       text: "الالتباس بين المسارين شائع، وهو يكلّف وقتًا في الاتجاهين: الاتصال بشركة خاصة في حالة خطر يؤخّر الطوارئ، وإشغال 15 بنقل مبرمج يُشغل خدمة صُمّمت للاستعجال.",
     },
 
+    img(galleryPhotos.cortege, "ar"),
     { type: "h2", text: "الجدول الذي يحسم" },
     {
       type: "table",
@@ -576,6 +597,7 @@ const dialyseFr: BlogContent = {
       text: "Chacun de ces changements se signale par téléphone dès qu’il est connu. La règle reste celle de tous les trajets : rien n’est engagé sans confirmation expresse de l’entreprise.",
     },
 
+    img(galleryPhotos.conducteur, "fr"),
     { type: "h2", text: "Attente sur place ou retour" },
     {
       type: "p",
@@ -669,6 +691,7 @@ const dialyseAr: BlogContent = {
       text: "كل تغيير من هذه يُبلَّغ بهاتف فور معرفته. والقاعدة هي قاعدة كل الرحلات: لا شيء يُلتزم دون تأكيد صريح من الشركة.",
     },
 
+    img(galleryPhotos.conducteur, "ar"),
     { type: "h2", text: "الانتظار في المكان أم العودة" },
     {
       type: "p",
@@ -762,6 +785,7 @@ const personneAliteeFr: BlogContent = {
       text: "Ces éléments ne se devinent pas sur une carte : ils se disent. Un escalier sans ascenseur ne rend pas forcément un trajet impossible ; il le rend plus long, et l’entreprise a besoin de le savoir avant de répondre.",
     },
 
+    img(galleryPhotos.brancard, "fr"),
     { type: "h2", text: "Préparer le passage au domicile" },
     {
       type: "ul",
@@ -845,6 +869,7 @@ const personneAliteeAr: BlogContent = {
       text: "هذه العناصر لا تُخمَّن على الخريطة: تُقال. درج بلا مصعد لا يجعل الرحلة مستحيلة بالضرورة، لكنه يجعلها أطول، والشركة تحتاج أن تعرف ذلك قبل أن تجيب.",
     },
 
+    img(galleryPhotos.brancard, "ar"),
     { type: "h2", text: "تحضير الولوج إلى المنزل" },
     {
       type: "ul",
@@ -921,6 +946,7 @@ const accompagnerFr: BlogContent = {
       ],
     },
 
+    img(galleryPhotos.marquageArabe, "fr"),
     { type: "h2", text: "Pendant le trajet" },
     {
       type: "p",
@@ -996,6 +1022,7 @@ const accompagnerAr: BlogContent = {
       ],
     },
 
+    img(galleryPhotos.marquageArabe, "ar"),
     { type: "h2", text: "خلال الطريق" },
     {
       type: "p",
@@ -1073,6 +1100,7 @@ const trajetsIntervillesFr: BlogContent = {
       text: "Précisez aussi si la personne doit être ramenée le jour même, et ce qui est prévu si le rendez-vous se prolonge.",
     },
 
+    img(galleryPhotos.avenue, "fr"),
     { type: "h2", text: "Ce que l’entreprise confirme" },
     {
       type: "p",
@@ -1156,6 +1184,7 @@ const trajetsIntervillesAr: BlogContent = {
       text: "وضّحوا أيضًا إن كان يجب إرجاع الشخص في اليوم نفسه، وما هو مقدَّر إن امتدّ الموعد.",
     },
 
+    img(galleryPhotos.avenue, "ar"),
     { type: "h2", text: "ما تؤكّده الشركة" },
     {
       type: "p",

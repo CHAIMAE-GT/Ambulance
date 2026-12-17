@@ -2101,7 +2101,7 @@ export function articleJsonLd() {
     author: { "@id": `${siteUrl}/#business` },
     publisher: { "@id": `${siteUrl}/#business` },
     mainEntityOfPage: `${siteUrl}/blog/ambulance-privee-ou-samu`,
-    image: [`${siteUrl}/photos/ville.jpg`],
+    image: [`${siteUrl}/photos/cortege-ambulances-aerien.jpg`],
   };
 }
 

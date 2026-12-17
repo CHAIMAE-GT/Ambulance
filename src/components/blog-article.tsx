@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { ArCtaBand } from "@/components/ar";
-import { CtaBand, JsonLd } from "@/components/blocks";
+import { CtaBand, JsonLd, SmartImg } from "@/components/blocks";
 import type { BlogBlock, BlogContent } from "@/lib/blog";
 import { faqJsonLd, siteUrl, webPageJsonLd, type Faq } from "@/lib/site";
 
@@ -69,6 +69,23 @@ function Block({ block, lang }: { block: BlogBlock; lang: "fr" | "ar" }) {
           </table>
         </div>
       );
+    case "image":
+      return (
+        <figure className="mt-10" data-reveal>
+          <div className="aspect-video overflow-hidden rounded-2xl border border-line bg-navy/10">
+            <SmartImg
+              src={block.src}
+              alt={block.alt}
+              width={block.width}
+              height={block.height}
+              loading="lazy"
+              decoding="async"
+              className="h-full w-full object-cover"
+            />
+          </div>
+          <figcaption className="mt-2 text-xs leading-relaxed text-muted">{block.caption}</figcaption>
+        </figure>
+      );
     case "related":
       return (
         <div className="mt-10">
@@ -103,6 +120,9 @@ export function BlogArticleView({
   lang: "fr" | "ar";
   slug: string;
 }) {
+  const firstImage = content.blocks.find(
+    (block): block is Extract<BlogBlock, { type: "image" }> => block.type === "image",
+  );
   const base = lang === "ar" ? "/ar/blog" : "/blog";
   const home = lang === "ar" ? "/ar" : "/";
   const homeLabel = lang === "ar" ? "الرئيسية" : "Accueil";
@@ -135,7 +155,7 @@ export function BlogArticleView({
           author: { "@id": `${siteUrl}/#business` },
           publisher: { "@id": `${siteUrl}/#business` },
           mainEntityOfPage: `${siteUrl}${base}/${slug}`,
-          image: [`${siteUrl}/photos/ville.jpg`],
+          image: [`${siteUrl}${firstImage ? firstImage.src : "/photos/ville.jpg"}`],
         }}
       />
       <header className="wrap py-16">
