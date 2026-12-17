@@ -2,7 +2,7 @@
 
 État au 17 décembre 2026, branche `seo-international-404-301`.
 
-**Mise à jour du 17 décembre 2026 (soir)** : la production est en ligne sur `main` = `80a5d1a` (check-live 38/38 ; sitemap 47 URL). Ce document reste la procédure de référence pour les mises en production suivantes ; les variables de l'étape 2 restent à définir (avis inactifs). Les corrections de la mission master sont sur la branche `seo-master-audit-20261217`, non déployée en production.
+**Mise à jour du 17 décembre 2026 (23 h UTC)** : la production est en ligne sur `main` = `e91fc1f` (check-live 38/38 ; sitemap 47 URL) ; les corrections de la mission master (`seo-master-audit-20261217`) ont été déployées après validation de hamza. Ce document reste la procédure de référence pour les mises en production suivantes ; les variables de l'étape 2 restent à définir (avis inactifs).
 
 ## 1. Ce qui sera publié
 

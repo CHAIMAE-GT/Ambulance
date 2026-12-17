@@ -2,6 +2,8 @@
 
 Date : 17 décembre 2026 (UTC). Ce plan découle de l'audit vérifié du 17/12 (`docs/rapport-technique-master-2026-12-17.md`) et du benchmark remis à jour (`docs/benchmark.md`). Chaque action porte une priorité **P0–P3** et l'un des cinq statuts imposés : **Terminé et vérifié**, **Réalisé mais non déployé**, **En attente d'accès**, **En attente de validation métier**, **Recommandé mais non commencé**. Aucune action n'est présentée comme réalisée si elle ne l'est pas.
 
+**Mise à jour — 17 décembre 2026, 23 h UTC** : sur validation de hamza (« Déployer les corrections »), la branche `seo-master-audit-20261217` a été avancée en fast-forward dans `main` (`e91fc1f`) et déployée en production ; `check-live` 38/38. Les actions A04 à A08 passent donc de « Réalisé mais non déployé » à **Terminé et vérifié**. Les autres statuts restent inchangés.
+
 ## 1. Principes de travail
 
 - Rien d'inventé : ni tarif, ni délai garanti, ni certification, ni équipement, ni prestation, ni zone non confirmée ; aucun faux avis ni chiffre.

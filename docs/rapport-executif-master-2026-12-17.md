@@ -2,6 +2,8 @@
 
 Date : 17 décembre 2026 (UTC). Auteur : Spark. Périmètre : dépôt `CHAIMAE-GT/Ambulance`, branche `seo-international-404-301` (= `main` = `80a5d1a`), site en production https://ambulancetamuda.vercel.app, branche de correction `seo-master-audit-20261217`. Toutes les affirmations de ce rapport ont été vérifiées dans le dépôt ou sur le site en ligne le 17 décembre 2026 ; rien n'est repris d'un audit précédent sans contrôle.
 
+**Mise à jour — 17 décembre 2026, 23 h UTC** : sur le choix « Déployer les corrections » de hamza, la branche `seo-master-audit-20261217` a été avancée en fast-forward dans `main` (commit `e91fc1f`), poussée, et déployée en production par Vercel. Vérifié en ligne après déploiement : `check-live` 38/38 ; crédits photo FR/AR et mentions légales, `alt`/dimensions de `/a-propos`, H1 `/avis`, `llms.txt` et image JSON-LD corrigés. Les mentions « Réalisé mais non déployé » ci-dessous décrivent l'état juste avant ce déploiement ; ces six corrections sont désormais terminées et vérifiées en production.
+
 ## 1. Objectif
 
 Répondre aux 10 questions de la mission master sur l'état réel de TAMUDA INJAD, livrer un rapport technique et un plan d'exécution, corriger seulement ce qui est faisable avec les accès disponibles, sans déploiement en production ni modification DNS, puis mettre à jour le benchmark des cinq concurrents.

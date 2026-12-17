@@ -1,6 +1,8 @@
 # Rapport technique — Mission master TAMUDA INJAD
 
-Date : 17 décembre 2026 (UTC). Branche de correction : `seo-master-audit-20261217` (depuis `80a5d1a`). Outils : lecture du dépôt, `git`, requêtes HTTP, analyse HTML/JSON-LD par script, Chromium/Playwright (mobile 390×844 et desktop 1280×900), `scripts/check-live.mjs`, `scripts/measure-cwv.mjs`, whois/DNS. Aucune modification de la production, du DNS ni de la base de données.
+Date : 17 décembre 2026 (UTC). Branche de correction : `seo-master-audit-20261217` (depuis `80a5d1a`). Outils : lecture du dépôt, `git`, requêtes HTTP, analyse HTML/JSON-LD par script, Chromium/Playwright (mobile 390×844 et desktop 1280×900), `scripts/check-live.mjs`, `scripts/measure-cwv.mjs`, whois/DNS. Aucune modification de la production, du DNS ni de la base de données au moment de l'audit.
+
+**Mise à jour — 17 décembre 2026, 23 h UTC** : après validation de hamza (« Déployer les corrections »), la branche `seo-master-audit-20261217` a été fusionnée en fast-forward dans `main` (commit `e91fc1f`) et déployée en production par Vercel. Contrôles en ligne après déploiement : `check-live` 38/38 ; les six corrections (crédits photo, `alt`/dimensions, légendes, `llms.txt`, H1 `/avis`, image JSON-LD) sont présentes ; 47 URL du sitemap en 200. La production est donc désormais sur `main` = `e91fc1f` (plus le présent commit de documentation).
 
 ## 1. Objectif
 
