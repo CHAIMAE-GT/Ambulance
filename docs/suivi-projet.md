@@ -1,6 +1,6 @@
 # Suivi du projet TAMUDA INJAD — document central
 
-Dernière mise à jour : 18 décembre 2026 (14 h 05 UTC / 15 h 05 heure de Paris), PHASE 1 — LOTS A et B exécutés ; LOT C : textes appliqués, essai vidéo et variable Vercel en attente.
+Dernière mise à jour : 18 décembre 2026 (14 h 10 UTC / 15 h 10 heure de Paris), PHASE 1 — LOTS A, B et C exécutés ; bilan de phase présenté, validation hamza attendue avant la PHASE 2.
 
 Ce document centralise l'état du projet, la feuille de route en 6 phases et les décisions validées. Il ne remplace pas les documents techniques détaillés (index en fin de fichier) mais donne la vue d'ensemble et les points de validation.
 
@@ -19,7 +19,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 | Phase | Contenu | Statut |
 | --- | --- | --- |
-| PHASE 1 | Finalisation technique et qualité du site | En cours — LOTS A, B et textes du LOT C exécutés ; essai vidéo à valider, variable Vercel non modifiée |
+| PHASE 1 | Finalisation technique et qualité du site | Terminée sous réserve de validation — LOTS A, B, C exécutés et vérifiés ; variable Vercel `VITE_GROK_EXTENSIONS=0` non posée (accord et accès attendus) ; photos non touchées par choix |
 | PHASE 2 | Validation métier et SEO local | À venir après validation de la phase 1 |
 | PHASE 3 | Référencement, indexation et analytics | À venir |
 | PHASE 4 | Fonctionnalités, conversion et stratégie éditoriale | À venir |
@@ -56,7 +56,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 | P1-2 — **fait (LOT A)** | **P1** | 1 avertissement ESLint : `react-refresh/only-export-components` sur `src/components/reviews.tsx`. | **Appliqué** : `reviewCopy` sorti dans `src/components/reviews-copy.ts` ; imports mis à jour dans `reviews.tsx`, `_site/avis.tsx`, `_site/ar/avis.tsx`. Aucun changement de texte ni de rendu. | `src/components/reviews.tsx`, `src/components/reviews-copy.ts` (nouveau), `src/routes/_site/avis.tsx`, `src/routes/_site/ar/avis.tsx` | Très faible | ✅ `npm run lint` : 0 erreur, 0 avertissement |
 | P2-1 — **en attente** | **P2** | Erreur console sur les 51 pages : script plateforme `https://grok.com/grok-app-builder/extensions.js` bloqué par la CSP (aucun impact visiteur). | Poser `VITE_GROK_EXTENSIONS=0` dans les variables de build Vercel (Production + Preview) puis redéployer ; le code gère déjà ce cas (test existant). **Non modifié** : validation explicite requise et accès Vercel absent. | Variable Vercel `VITE_GROK_EXTENSIONS` | Nul à faible (vérifier pages après) | Console propre sur les 51 pages |
 | P2-2 — **fait (LOT C textes)** | **P2** | 14 meta descriptions dépassaient 165 caractères et 1 title dépassait 65. | **Appliqué** (textes soumis et validés) : 14 descriptions ramenées entre 147 et 158 caractères, title `/blog/organiser-transport-sanitaire-tetouan` à 61 caractères. Sens, mots-clés et garde-fous conservés. | `src/lib/site.ts`, `src/lib/local-cities.ts`, `src/routes/_site/index.tsx`, `src/routes/_site/zone-intervention.tsx`, `src/lib/blog.ts` | Faible | ✅ Audit production : 0 title > 65, 0 description > 165 sur les 51 URL ; `check-live` 38/38 ; commit `a6ee879` |
-| P2-3 — **essai prêt, à valider** | **P2** | Accueil : la vidéo représente l'essentiel du poids mobile (480p 3,3 Mo ; 720p 6,8 Mo). LCP mesuré 2,2 s sur profil 4G lente simulée. | Essai hors site réalisé (boucle 12 s, passage 0-12 s du même montage, sans recadrage, aucun fichier du site modifié) : 480p 678 Ko (−80 %), 720p 1,4 Mo (−80 %). Mesure locale : transfert mobile 3,29 → 0,71 Mo ; LCP 2 240 → 2 252 ms (inchangé, la vidéo n'est pas l'élément LCP) ; FCP 700 → 612 ms. Essais et planche joints à la conversation. | `public/videos/*`, `src/routes/_site/index.tsx`, `media-source/README.md`, `docs/performance.md` (après accord uniquement) | Moyen (validation du rendu par l'entreprise) | En attente d'accord pour remplacer les deux fichiers vidéo par la boucle 12 s |
+| P2-3 — **fait (LOT C vidéo)** | **P2** | Accueil : la vidéo représentait l'essentiel du poids mobile (480p 3,3 Mo ; 720p 6,8 Mo). | **Appliqué** après validation de la boucle de 12 s : `public/videos/tamuda-injad-480.mp4` = 678 Ko et `-720.mp4` = 1,4 Mo (passage 0–12 s du même montage, sans recadrage, audio retiré) ; `media-source/README.md` et `docs/performance.md` mis à jour. Mesure locale après build : transfert mobile 0,71 Mo, LCP 2 212 ms, FCP 680 ms, CLS 0,017 ; vidéo lue en boucle 12 s en 854×480. | `public/videos/tamuda-injad-480.mp4`, `public/videos/tamuda-injad-720.mp4`, `media-source/README.md`, `docs/performance.md` | Moyen (rendu validé par l'entreprise avant remplacement) | ✅ Production : fichiers servis à 694 009 et 1 401 274 octets, vidéo 12 s lue en 854×480, `check-live` 38/38 ; commit `40d40e8` |
 | P2-4 — **fait (LOT B)** | **P2** | Chaînes de redirection sur variantes de casse/barre finale (`/AR/` → `/AR` → `/ar`, etc.). | **Appliqué** : règles 301 directes dans `vercel.json` pour `/AR/`, `/Ar/`, `/aR/` → `/ar`, `/temoignages/` → `/avis`, `/tarifs-devis/` → `/contact`. | `vercel.json` | Faible | ✅ Vérifié en production (avec cache-buster) : un seul saut 301 ; la normalisation `//` en 308 reste faite par Vercel en amont (aucun lien interne concerné) |
 | P2-5 — **fait (LOT B)** | **P2** | `/favicon.ico` répondait 404 (le site sert `/favicon.svg`, 200). | **Appliqué** : 301 `/favicon.ico` → `/favicon.svg` dans `vercel.json` (aucun nouveau fichier image). | `vercel.json` | Faible | ✅ `/favicon.ico` → 301 vers `/favicon.svg` (200) |
 | P3-1 — **fait (LOT B)** | P3 | `lastmod` prenait la date du build sur toutes les URL. | **Appliqué** : table `lastmod` dans `seo-pages.json` (51 chemins, date `2026-12-17` de dernière mise à jour de contenu), lue par `renderSitemap` ; repli sur la date du jour pour une page non déclarée ; test ajouté. | `seo-pages.json`, `scripts/sync-seo-files.mjs`, `scripts/sync-seo-files.test.mjs` | Faible | ✅ Sitemap en ligne : 51 `<lastmod>2026-12-17</lastmod>` stables entre les builds |
@@ -78,11 +78,18 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 - Production après déploiement : `check-live` 38/38 ; `/AR/`, `/Ar/`, `/aR/` → 301 direct `/ar` ; `/temoignages/` → 301 `/avis` ; `/tarifs-devis/` → 301 `/contact` ; `/favicon.ico` → 301 `/favicon.svg` (200) ; `/services/` et `/blog/.../` un seul saut ; sitemap 51 URL, 132 alternates, 51 `lastmod` à `2026-12-17` ; `/admin/avis` en 200.
 - Aucun design, aucune photo, aucun carrousel, aucun texte visible modifiés ; domaine toujours non touché.
 
-### LOT C — textes appliqués le 18 décembre 2026 ; vidéo et variable en attente
+### LOT C — textes et vidéo appliqués le 18 décembre 2026 ; variable en attente
 
 - P2-2 appliqué (14 descriptions + 1 title), commit `a6ee879`, production revérifiée : audit des 51 URL sans title > 65 ni description > 165, `check-live` 38/38. Vérifications : `npm test` 0 (208 scripts : 200 réussis, 8 ignorés ; 68/68 lib), lint 0/0, typecheck 0, build OK.
-- P2-3 : essai vidéo hors site montré (boucle 12 s, 480p 678 Ko / 720p 1,4 Mo), aucun fichier du site touché ; attente d'accord.
+- P2-3 : essai montré puis validé par hamza (« Appliquer la boucle vidéo 12 s ») ; boucle remplacée dans `public/videos` (678 Ko / 1,4 Mo), docs mises à jour, vérifié en production (12 s, 854×480, `check-live` 38/38), commit `40d40e8`.
 - P2-1 : variable Vercel `VITE_GROK_EXTENSIONS=0` non posée ; attente de validation et d'accès Vercel.
+
+### Bilan PHASE 1 (à valider par hamza avant la PHASE 2)
+
+- **Terminé et vérifié** : LOT A (tests du gabarit conditionnels, lint 0/0), LOT B (redirections directes, favicon, `lastmod` par page, frein admin, renvoi doc), LOT C textes (14 meta descriptions + 1 title) et vidéo (boucle 12 s, 1,4 Mo / 678 Ko).
+- **Vérifié à chaque étape** : typecheck 0 erreur, lint 0 erreur / 0 avertissement, `npm test` sort en 0 (208 tests scripts : 200 réussis, 8 ignorés gabarit ; 68/68 lib), build OK. Production : `check-live` 38/38, 51 URL, 132 alternates, 0 title > 65, 0 description > 165, vidéo 12 s 854×480.
+- **Restant hors exécution** : P2-1 (variable Vercel `VITE_GROK_EXTENSIONS=0`, accord et accès attendus) ; P3-3 (photos, volontairement non touchées).
+- **Prêt pour la PHASE 2** : validation métier et SEO local (villes, libellés, GPS, réseaux, WhatsApp, Google Business Profile).
 
 ### Déjà traités les jours précédents (pour mémoire, ne pas refaire)
 
@@ -103,6 +110,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 - 17-18 décembre 2026 — Articles 11 et 12 du blog rédigés en FR et AR, publiés en production (`main` `592de8c` → `dcd7ba1`), 51 URL, `check-live` 38/38.
 - 18 décembre 2026 — Réordonnancement du projet : le domaine `tamudainjad.com` devient la PHASE 6, après validation des phases 1 à 5. Le site reste sur `ambulancetamuda.vercel.app`.
 - 18 décembre 2026 — PHASE 1 : audit technique livré (ce document) ; aucune correction exécutée avant validation.
+- 18 décembre 2026 — LOT C (vidéo) validé et exécuté : boucle 12 s appliquée, documentation mise à jour, production revérifiée (`40d40e8`).
 - 18 décembre 2026 — LOT C (textes) validé et exécuté : 14 meta descriptions et 1 title raccourcis ; déployé sur `main` (`a6ee879`). Essai vidéo 12 s présenté ; variable Vercel non modifiée.
 - 18 décembre 2026 — LOT B validé et exécuté : redirections directes, favicon, `lastmod` par page, frein de connexion admin, renvoi documentaire ; déployé sur `main` (`84e9d2b`), production revérifiée.
 - 18 décembre 2026 — LOT A validé et exécuté : P1-1 (tests du gabarit conditionnels) et P1-2 (`reviewCopy` isolé) ; tests, lint, typecheck et build verts ; déployé sur `main` (`917cb40`, suivi `c643ab0`), production revérifiée : `check-live` 38/38, `/avis`, `/ar/avis`, `/admin/avis` en 200 avec le message d'inactivité attendu, aucune erreur console applicative.
