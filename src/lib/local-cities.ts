@@ -350,8 +350,8 @@ export const localCities: LocalCity[] = [
       {
         q: "Combien coûte un trajet depuis Fnideq ?",
         a: "Aucun barème n'est publié. Le prix se construit à partir de la distance, du type de trajet, du moment, du véhicule nécessaire et de la durée totale, puis se confirme par téléphone avant le départ.",
-        to: "/tarifs-devis",
-        toLabel: "Page tarifs et devis",
+        to: "/contact",
+        toLabel: "Contacter l'entreprise",
       },
       {
         q: "Urgence à Fnideq : quel numéro appeler ?",

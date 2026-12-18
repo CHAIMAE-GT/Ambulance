@@ -4,7 +4,8 @@ import { JsonLd } from "@/components/blocks";
 import { ReviewCard, ReviewForm } from "@/components/reviews";
 import { reviewCopy } from "@/components/reviews-copy";
 import { getApprovedReviews } from "@/lib/reviews-fns";
-import { businessJsonLd, pageMeta, webPageJsonLd } from "@/lib/site";
+import { businessJsonLdAr } from "@/lib/content-ar";
+import { pageMeta, webPageJsonLd } from "@/lib/site";
 
 export const Route = createFileRoute("/_site/ar/avis")({
   loader: () => getApprovedReviews({ data: "ar" }),
@@ -23,7 +24,7 @@ function AvisPageAr() {
 
   return (
     <main id="contenu">
-      <JsonLd data={businessJsonLd()} />
+      <JsonLd data={businessJsonLdAr()} />
       <JsonLd
         data={webPageJsonLd({
           path: "/ar/avis",
