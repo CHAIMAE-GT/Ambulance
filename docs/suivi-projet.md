@@ -1,6 +1,6 @@
 # Suivi du projet TAMUDA INJAD — document central
 
-Dernière mise à jour : 18 décembre 2026 (16 h 35 heure de Paris), PHASE 2 — lot 2.1 : informations de localisation reçues (adresse confirmée par la propriétaire ; code postal 93030 selon le document de la propriétaire ; GPS 35.567056, -5.370667 proposé), documentées sur la branche `doc-lot-2.1-localisation` (code non modifié). Article 7 FR/AR et lot 2.0 en production (`main` `516d015`, sitemap 53 URL).
+Dernière mise à jour : 18 décembre 2026 (16 h 45 heure de Paris), PHASE 2 — lot 2.1 documenté et fusionné dans `main` (`36a9644`) : adresse confirmée ; code postal 93030 proposé (document de la propriétaire, source officielle à confirmer) ; GPS 35.567056, -5.370667 proposé (entrée exacte à confirmer) ; code du site inchangé (`postalCode` 93000, `geo` 35.5685, -5.3684 en production).
 
 Ce document centralise l'état du projet, la feuille de route en 6 phases et les décisions validées. Il ne remplace pas les documents techniques détaillés (index en fin de fichier) mais donne la vue d'ensemble et les points de validation.
 
@@ -28,7 +28,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 ## État de référence vérifié — 18 décembre 2026
 
-- **Dépôt** : `main` = `516d015` (poussé), arbre propre. Toutes les branches (`seo-international-404-301`, `seo-master-audit-20261217`, `contenu-articles-11-12`, `contenu-article-7`, `doc-validation-phase2`) sont contenues dans `main` (fusion en fast-forward), aucun commit d'avance, aucun conflit. Branche de travail en cours : `doc-lot-2.1-localisation` (documentation du lot 2.1, en attente de fusion).
+- **Dépôt** : `main` = `36a9644` (poussé), arbre propre. Toutes les branches (`seo-international-404-301`, `seo-master-audit-20261217`, `contenu-articles-11-12`, `contenu-article-7`, `doc-validation-phase2`, `doc-lot-2.1-localisation`) sont contenues dans `main` (fusion en fast-forward), aucun commit d'avance, aucun conflit. Aucune branche de travail en cours.
 - **Production** : `https://ambulancetamuda.vercel.app`, déployée depuis `main` (`1858db2`, article 7 inclus). `scripts/check-live.mjs` : **38/38**.
 - **URL** : sitemap 53 URL (30 FR + 23 AR), 138 balises `xhtml:link`, 53/53 en 200 ; 4 URL avec `lastmod` au 2026-12-18 (article 7 FR/AR, `/blog`, `/ar/blog`).
 - **Blog** : 12 articles FR + 12 AR en production — le calendrier des 12 articles est complet ; article 7 (`/blog/ambulance-martil-mdiq-fnideq`, `/ar/blog/ambulance-martil-mdiq-fnideq`) déployé le 18/12.
@@ -133,6 +133,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 ## Journal des décisions
 
+- 18 décembre 2026 — Lot 2.1 : documentation fusionnée dans `main` après validation de hamza (`516d015` → `36a9644`, fast-forward) ; code du site inchangé. Restent à confirmer : source officielle du code postal 93030, point d'entrée exact du GPS, puis autorisation de modifier `postalCode` et `geo`.
 - 18 décembre 2026 — Lot 2.1 (documentaire) : hamza transmet l'adresse confirmée par la propriétaire, le code postal proposé 93030 (document de correspondance des codes postaux de la propriétaire : `TETOUAN | IMMEUBLE MTALSSI | 93030` ; entrée distincte `RESIDENCE MTALSI | 93020`) et le GPS proposé 35.567056, -5.370667 (`35°34'01.4"N 5°22'14.4"W`). Vérification géographique partielle (point sur le bord sud de la voie « Boulevard Hassan II » selon OSM, à ~131 m du jardin Riyad Al Ochak et ~260 m du point provisoire ; aucune source publique ne confirme l'entrée de l'Immeuble Mtalssi). `docs/validation-metier-phase2.md` et ce document mis à jour sur la branche `doc-lot-2.1-localisation` ; `postalCode` et `geo` du code inchangés (accord requis).
 - 18 décembre 2026 — Lot 2.0 (documentation seule) : `docs/validation-metier-phase2.md` créé sur la branche `doc-validation-phase2` (tableau des 30 informations commerciales, sources S1–S8, réponses connues, lots 2.0 à 2.6) ; lien ajouté dans ce document. Fusionné dans `main` le 18/12 après autorisation de hamza (`383aa71` → `cd9d686`). Aucune modification de `src/`, `public/` ni `site.config.json`.
 - 18 décembre 2026 — Article 7 déployé en production après validation de hamza (« Déployer en production ») : `main` `9b5c3de` → `1858db2` (fast-forward), Vercel production à jour, `check-live` 38/38, sitemap 53 URL, article FR/AR et 3 pages villes vérifiés en ligne (desktop et mobile), blog complet (12 articles FR + 12 AR).
