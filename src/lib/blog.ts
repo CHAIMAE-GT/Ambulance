@@ -2729,6 +2729,385 @@ const ambulancePriveeTetouanAr: BlogContent = {
   ],
 };
 
+const transportRendezVousMedicalFr: BlogContent = {
+  title: "Transport sanitaire pour un rendez-vous médical à Tétouan : comment organiser le déplacement ?",
+  seoTitle: "Transport sanitaire pour un rendez-vous médical à Tétouan",
+  description:
+    "Transport sanitaire pour un rendez-vous médical à Tétouan : préparer le trajet, les informations à donner à l’appel et la gestion des imprévus.",
+  publishedAt: "2026-12-18",
+  updatedAt: "2026-12-18",
+  breadcrumb: "Transport sanitaire et rendez-vous médical à Tétouan",
+  lead: [
+    "Un rendez-vous médical à Tétouan — consultation, examen, contrôle ou séance régulière — se prépare aussi côté déplacement. Quand la personne ne peut plus prendre un taxi ou voyager assise dans une voiture ordinaire, il faut organiser le trajet à l’avance et donner à l’entreprise les informations qui comptent.",
+    "Voici comment préparer la demande, ce qu’il faut dire au téléphone et comment gérer les imprévus d’un rendez-vous.",
+  ],
+  blocks: [
+    { type: "h2", text: "Dans quels cas organiser un transport sanitaire pour un rendez-vous médical ?" },
+    {
+      type: "p",
+      text: "Un transport sanitaire pour un rendez-vous s’organise quand le trajet ne peut pas se faire comme d’habitude : la personne se déplace difficilement, ne tient plus assise longtemps, utilise un fauteuil roulant, ou vit seule sans quelqu’un pour la conduire. Le trajet peut être un aller simple, un aller-retour, ou seulement le retour.",
+    },
+    {
+      type: "p",
+      text: "Les cas les plus fréquents : une consultation spécialisée, un examen programmé (radio, scanner, échographie, prises de sang), un contrôle de suivi, ou une séance régulière comme la dialyse. Il peut aussi s’agir du rendez-vous d’un proche âgé que vous ne pouvez pas accompagner.",
+    },
+    {
+      type: "p",
+      text: "TAMUDA INJAD annonce cinq prestations — transport sanitaire, intervention 24h/24 – 7j/7, accompagnement médical, transfert hospitalier, urgences et secours. Pour un rendez-vous, c’est le transport sanitaire qui correspond au besoin ; le reste dépend de la situation et se confirme à l’appel.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services/transport-sanitaire", label: "Transport sanitaire à Tétouan : la prestation" },
+        { to: "/blog/ambulance-privee-tetouan", label: "Ambulance privée à Tétouan : comment demander un transport sanitaire" },
+      ],
+    },
+
+    { type: "h2", text: "Avant tout : urgence ou rendez-vous ?" },
+    {
+      type: "p",
+      text: "Un rendez-vous se planifie ; une urgence ne s’organise pas. En cas de danger immédiat pour la vie — malaise grave, difficulté à respirer, accident, douleur intense —, composez d’abord le 15 (Protection civile) ou le 141 (SAMU). TAMUDA INJAD est une entreprise privée de transport sanitaire, pas un service public d’urgence.",
+    },
+    {
+      type: "p",
+      text: "Si l’état de la personne change avant le rendez-vous et que vous hésitez, appelez le 15 ou le 141 ; l’article « Ambulance privée ou SAMU : qui appeler, quand ? » détaille les deux circuits.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services/urgences-secours", label: "Urgences et secours : le cadre d’intervention" },
+        { to: "/blog/ambulance-privee-ou-samu", label: "Ambulance privée ou SAMU : qui appeler, quand ?" },
+      ],
+    },
+
+    img(galleryPhotos.conducteur, "fr"),
+    { type: "h2", text: "Comment préparer un déplacement vers un établissement de santé ?" },
+    {
+      type: "p",
+      text: "Préparez d’abord le cadre du rendez-vous : le nom exact de l’établissement, son adresse, le service ou le bâtiment, le jour et l’heure. Beaucoup d’établissements ont plusieurs accès : demandez au secrétariat quelle entrée utiliser.",
+    },
+    {
+      type: "p",
+      text: "Préparez ensuite le trajet : adresse complète, étage, ascenseur ou escalier, place devant l’immeuble ; combien de temps la personne peut rester assise ; et si elle utilise une aide (canne, déambulateur, fauteuil roulant).",
+    },
+    {
+      type: "p",
+      text: "Enfin, pensez au retour : un rendez-vous finit rarement à l’heure prévue. S’il n’est pas réservé, gardez le numéro de l’entreprise pour rappeler dès la fin de la consultation.",
+    },
+    {
+      type: "p",
+      text: "Aucun diagnostic n’est demandé pour organiser le trajet : seule compte la contrainte pratique du transport.",
+    },
+
+    img(galleryPhotos.agenceAerienneMatin, "fr"),
+    { type: "h2", text: "Quelles informations communiquer lors de la demande ?" },
+    {
+      type: "p",
+      text: "Le téléphone est le canal prévu pour une demande qui ne peut pas attendre. Le formulaire de contact prépare un e-mail vers l’entreprise : il n’enregistre rien sur le site et ne réserve aucun trajet.",
+    },
+    {
+      type: "ol",
+      items: [
+        "Appelez l’un des trois numéros (+212 667 082 907, +212 539 962 323, +212 539 965 656). Si une ligne ne répond pas, essayez la suivante.",
+        "Dites qu’il s’agit d’un transport pour un rendez-vous médical, avec le jour et l’heure.",
+        "Donnez l’adresse de départ exacte et l’adresse de destination : établissement, entrée, service.",
+        "Précisez si vous demandez l’aller, le retour, ou les deux.",
+        "Décrivez l’accès et la position de la personne : étage, ascenseur ou escalier, assise, allongée, fauteuil roulant.",
+        "Donnez le nom et le numéro de la personne qui accompagnera ou accueillera le véhicule.",
+        "Demandez ce qui est confirmé pour ce trajet : heure de prise en charge, lieu, conditions.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Ne transmettez ni diagnostic, ni résultat d’examen, ni traitement : ces informations ne sont pas utiles au transport et n’ont pas à être confiées par téléphone ou par formulaire.",
+    },
+
+    { type: "h2", text: "Comment anticiper les contraintes liées au rendez-vous ?" },
+    {
+      type: "p",
+      text: "Un rendez-vous comporte toujours une part d’incertitude : attente, examen qui se prolonge, sortie plus tardive que prévu. La question à poser à l’appel est simple : que se passe-t-il si l’horaire change ?",
+    },
+    {
+      type: "ul",
+      items: [
+        "Un changement d’heure ou d’adresse se signale par téléphone dès qu’il est connu.",
+        "Une heure non confirmée par l’entreprise ne réserve rien : la confirmation vaut pour le trajet et le créneau indiqués.",
+        "Si le rendez-vous doit être déplacé, prévenez l’entreprise le plus tôt possible ; une annulation non signalée mobilise un véhicule qui pourrait manquer ailleurs.",
+        "Pour un aller-retour, demandez comment le retour est organisé : pris au même appel, ou à rappeler le jour même en fin de consultation.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Le jour du rendez-vous, gardez le téléphone à portée de main : c’est par ce numéro que le véhicule ou la personne sur place se joignent.",
+    },
+
+    { type: "h2", text: "Transport sanitaire et accompagnement médical : comprendre la différence selon les prestations réellement proposées" },
+    {
+      type: "p",
+      text: "Le site de TAMUDA INJAD présente « accompagnement médical » et « transport sanitaire » comme deux prestations distinctes, aux côtés de l’intervention 24h/24 – 7j/7, du transfert hospitalier et des urgences et secours. Le transport sanitaire concerne le déplacement d’une personne vers un établissement ou entre deux lieux ; le contenu exact de l’accompagnement médical n’est pas détaillé sur le site public.",
+    },
+    {
+      type: "p",
+      text: "Il est donc préférable de ne rien supposer : le site ne publie ni liste d’équipements, ni qualification du personnel, ni présence d’un soignant, ni convention avec les établissements. Tous les transports ne sont pas médicalisés, et la présence d’un accompagnateur n’est pas systématique : posez la question à l’appel.",
+    },
+    {
+      type: "p",
+      text: "Aucun tarif n’est publié : le prix ou les conditions sont indiqués au téléphone avant le départ. Les demandes au départ ou à destination de Martil, M’diq ou Fnideq sont étudiées au cas par cas, sans zone garantie.",
+    },
+
+    { type: "h2", text: "Comment contacter TAMUDA INJAD à Tétouan ?" },
+    {
+      type: "p",
+      text: "TAMUDA INJAD est une entreprise privée de transport sanitaire à Tétouan. Trois numéros : +212 667 082 907, +212 539 962 323 et +212 539 965 656. Adresse : Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030 ; e-mail : tamuda.injad@gmail.com.",
+    },
+    {
+      type: "p",
+      text: "L’entreprise annonce une présence téléphonique 24h/24 et 7j/7, week-ends et jours fériés compris : en dehors des horaires d’un secrétariat, le téléphone reste le canal prévu.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services/transport-sanitaire", label: "Transport sanitaire à Tétouan : la prestation" },
+        { to: "/services/accompagnement-medical", label: "Accompagnement médical : ce qui est proposé" },
+        { to: "/contact", label: "Contacter TAMUDA INJAD" },
+      ],
+    },
+
+    { type: "h2", text: "En résumé : un rendez-vous se prépare aussi côté trajet" },
+    {
+      type: "p",
+      text: "Un rendez-vous médical à Tétouan se prépare avec quelques informations : l’adresse exacte de l’établissement et son entrée, la date et l’heure, la position de la personne pendant le trajet et un numéro joignable. Appelez l’un des trois numéros ou écrivez à tamuda.injad@gmail.com.",
+    },
+  ],
+  faqs: [
+    {
+      q: "Peut-on demander un transport sanitaire pour une simple consultation ?",
+      a: "Oui, quand le déplacement est difficile : demandez un transport sanitaire pour l’aller et, si besoin, le retour. La disponibilité et les conditions sont confirmées à l’appel, pour le trajet précis.",
+    },
+    {
+      q: "Combien coûte le trajet vers un rendez-vous médical ?",
+      a: "Aucun tarif n’est publié. Le prix ou les conditions sont confirmés par téléphone avant le départ, pour le trajet demandé.",
+    },
+    {
+      q: "Faut-il transmettre un diagnostic ou une ordonnance ?",
+      a: "Non. Décrivez seulement la contrainte de transport (assise, allongée, fauteuil, accès). Ne transmettez ni diagnostic, ni résultat, ni traitement.",
+    },
+    {
+      q: "Le retour après le rendez-vous est-il compris ?",
+      a: "Demandez-le à l’appel : un aller simple et un aller-retour ne se préparent pas de la même façon. Si le retour est pris le jour même, gardez le numéro de l’entreprise à portée de main.",
+    },
+    {
+      q: "Quelle différence entre transport sanitaire et accompagnement médical ?",
+      a: "Ce sont deux prestations distinctes annoncées par l’entreprise. Le contenu exact de l’accompagnement médical n’est pas détaillé sur le site : demandez-le à l’appel.",
+    },
+    {
+      q: "L’entreprise prend-elle en charge un rendez-vous à Martil, M’diq ou Fnideq ?",
+      a: "Ces demandes sont étudiées au cas par cas, sans zone garantie. Posez la question à l’appel.",
+    },
+    {
+      q: "Et en cas d’urgence vitale ?",
+      a: "Appelez d’abord le 15 (Protection civile) ou le 141 (SAMU). TAMUDA INJAD est une entreprise privée de transport sanitaire, pas un service public d’urgence.",
+    },
+  ],
+};
+
+const transportRendezVousMedicalAr: BlogContent = {
+  title: "النقل الصحي لحضور موعد طبي في تطوان: كيف تنظمون التنقل؟",
+  seoTitle: "النقل الصحي لحضور موعد طبي في تطوان: كيف تنظمون التنقل؟",
+  description:
+    "النقل الصحي لحضور موعد طبي في تطوان: كيف تحضّرون الرحلة، وما المعلومات التي تعطونها في المكالمة، وكيف تتعاملون مع تغيّر الموعد.",
+  publishedAt: "2026-12-18",
+  updatedAt: "2026-12-18",
+  breadcrumb: "النقل الصحي لحضور موعد طبي في تطوان",
+  lead: [
+    "الموعد الطبي في تطوان لا يحتاج فقط إلى تحضير الملف: الرحلة نفسها قد تحتاج تنظيمًا مسبقًا، خاصة حين لا يعود الشخص قادرًا على أخذ سيارة أجرة أو الجلوس في سيارة عادية. من المفيد إذن تحضير المعلومات التي تجعل الطلب واضحًا من أول مكالمة.",
+    "TAMUDA INJAD شركة خاصة للنقل الصحي بتطوان. وهذا الدليل يشرح متى يُطلب النقل الصحي لموعد طبي، وما يُقال في الهاتف، وكيف يُتعامل مع تأخّر الموعد أو تغيّر ساعته.",
+  ],
+  blocks: [
+    { type: "h2", text: "متى تنظّمون نقلًا صحيًا لحضور موعد طبي؟" },
+    {
+      type: "p",
+      text: "يلزم النقل الصحي حين يصبح التنقل إلى المؤسسة الصحية صعبًا: شخص يتعب في المشي، أو لا يتحمّل الجلوس طويلًا، أو يستعمل كرسيًا متحركًا، أو يقيم وحده دون من يستطيع إيصاله. وقد يكون الطلب ذهابًا فقط، أو ذهابًا وإيابًا، أو إيابًا فقط.",
+    },
+    {
+      type: "p",
+      text: "من الحالات الشائعة: استشارة عند مختص، أو فحص مبرمج (أشعة، تصوير بالصدى، تحليلات)، أو موعد تتبّع، أو حصة منتظمة مثل غسيل الكلى. وكذلك موعد لقريب مسنّ لا تستطيعون مرافقته ذلك اليوم.",
+    },
+    {
+      type: "p",
+      text: "تعلن TAMUDA INJAD خمس خدمات: النقل الصحي، والتدخل 24 ساعة على 24 و7 أيام في الأسبوع، والمرافقة الطبية، والنقل بين المؤسسات الاستشفائية، والحالات الطارئة والإنقاذ. والموعد الطبي يخصّ أساسًا خدمة النقل الصحي؛ وما عدا ذلك يُؤكَّد في المكالمة حسب الحالة.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/transport-sanitaire", label: "النقل الصحي بتطوان: الخدمة" },
+        { to: "/ar/blog/ambulance-privee-tetouan", label: "سيارة إسعاف خاصة بتطوان: كيف تطلبون النقل الصحي؟" },
+      ],
+    },
+
+    { type: "h2", text: "قبل كل شيء: موعد أم حالة مستعجلة؟" },
+    {
+      type: "p",
+      text: "الموعد الطبي يُبرمَج، أما الحالة المستعجلة فلا تُنظَّم. في حالة الخطر المباشر على الحياة — إغماء خطير، صعوبة في التنفس، حادثة، ألم شديد — الرقمان الأولان هما 15 (الوقاية المدنية) و141 (المساعدة الطبية المستعجلة). TAMUDA INJAD شركة خاصة للنقل الصحي، وليست خدمة عمومية للطوارئ.",
+    },
+    {
+      type: "p",
+      text: "وإذا تغيّرت حالة الشخص قبل الموعد وتردّدتم، اتصلوا أولًا بـ15 أو 141؛ ومقال «سيارة إسعاف خاصة أم SAMU: من تتصلون به؟» يوضح الفرق بين المسارين.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/urgences-secours", label: "الطوارئ والإنقاذ: إطار التدخل" },
+        { to: "/ar/blog/ambulance-privee-ou-samu", label: "سيارة إسعاف خاصة أم SAMU: من تتصلون به؟" },
+      ],
+    },
+
+    img(galleryPhotos.conducteur, "ar"),
+    { type: "h2", text: "كيف تحضّرون الرحلة إلى مؤسسة صحية؟" },
+    {
+      type: "p",
+      text: "ابدأوا بإطار الموعد: الاسم الدقيق للمؤسسة وعنوانها والمدخل الذي يُستعمل، والمصلحة أو الطابق، واليوم والساعة. لكثير من المؤسسات أكثر من مدخل؛ اسألوا مكتب الاستقبال من أي مدخل تُستقبل حالات المصلحة المعنية.",
+    },
+    {
+      type: "p",
+      text: "ثم حضّروا الرحلة: من أين ينطلق الشخص (العنوان الكامل، الطابق، مصعد أم درج، مكان أمام العمارة)، وكم يستطيع الجلوس، وهل يستعمل عكّازًا أو مشّاية أو كرسيًا متحركًا.",
+    },
+    {
+      type: "p",
+      text: "ولا تنسوا الإياب: قليلًا ما ينتهي الموعد في الساعة المحددة. إن لم يكن الإياب محجوزًا مسبقًا، احفظوا رقم الشركة لتتصلوا بمجرد انتهاء الاستشارة.",
+    },
+    {
+      type: "ul",
+      items: [
+        "اسم المؤسسة وعنوانها والمدخل والمصلحة؛",
+        "يوم الموعد وساعته، والمدة التقريبية التي أُعلنت لكم؛",
+        "عنوان الانطلاق وكيفية الولوج إلى المنزل؛",
+        "وضعية الشخص خلال الطريق (جالسًا، مستلقيًا، على كرسي متحرك)؛",
+        "رقم هاتف يمكن الاتصال به يوم الموعد؛",
+        "الوثائق التي يطلبها الاستقبال، تُحضَّر من الليلة السابقة.",
+      ],
+    },
+    {
+      type: "p",
+      text: "لا يُطلب أي تشخيص لتنظيم الرحلة: المهم هو القيد العملي للنقل، لا مضمون الموعد الطبي.",
+    },
+
+    img(galleryPhotos.agenceAerienneMatin, "ar"),
+    { type: "h2", text: "ما المعلومات التي تعطونها عند تقديم الطلب؟" },
+    {
+      type: "p",
+      text: "الهاتف هو القناة المخصصة للطلب الذي لا يحتمل الانتظار. استمارة الاتصال في الموقع تُعدّ بريدًا إلكترونيًا نحو الشركة: لا تسجّل شيئًا في الموقع، ولا تُقرأ في الوقت الحقيقي، ولا تحجز أي رحلة.",
+    },
+    {
+      type: "ol",
+      items: [
+        "اتصلوا بأحد الأرقام الثلاثة (‎+212 667 082 907، ‎+212 539 962 323، ‎+212 539 965 656). وإذا لم يجب أحد على خط، جرّبوا التالي.",
+        "قولوا إن الأمر يتعلق بنقل إلى موعد طبي، مع اليوم والساعة.",
+        "أعطوا عنوان الانطلاق بدقة وعنوان الوصول: المؤسسة، المدخل، المصلحة.",
+        "حدّدوا هل تطلبون الذهاب فقط، أو الإياب فقط، أو الاثنين.",
+        "صفوا الولوج ووضعية الشخص: الطابق، مصعد أم درج، جالس أم مستلقٍ أم على كرسي متحرك.",
+        "أعطوا اسم الشخص الذي سيرافق أو سيستقبل السيارة ورقم هاتفه.",
+        "اسألوا عمّا تأكّد لهذه الرحلة: ساعة الاستقبال، المكان، الشروط.",
+      ],
+    },
+    {
+      type: "p",
+      text: "لا ترسلوا تشخيصًا ولا نتيجة فحص ولا دواء: هذه المعلومات لا تفيد في تنظيم النقل، ولا حاجة إلى ذكرها في الهاتف أو الاستمارة.",
+    },
+
+    { type: "h2", text: "كيف تتعاملون مع التغيّرات المرتبطة بالموعد؟" },
+    {
+      type: "p",
+      text: "في كل موعد جزء من عدم اليقين: انتظار، فحص قد يطول، خروج متأخر عن المتوقع. والسؤال البسيط الذي يُطرح في المكالمة هو: ماذا يحدث إذا تغيّر الوقت؟",
+    },
+    {
+      type: "ul",
+      items: [
+        "أي تغيير في الساعة أو العنوان يُبلَّغ هاتفيًا بمجرد معرفته.",
+        "الساعة التي لم تؤكّدها الشركة لا تحجز شيئًا: التأكيد يخصّ الرحلة والفترة المذكورتين.",
+        "إذا تقرّر تأجيل الموعد، أبلغوا الشركة في أقرب وقت؛ فالإلغاء غير المُبلَّغ يشغل سيارة قد تنقص في مكان آخر.",
+        "في حالة الذهاب والإياب، اسألوا كيف يُنظَّم الإياب: في نفس المكالمة، أم بمكالمة يوم الموعد عند نهاية الاستشارة.",
+      ],
+    },
+    {
+      type: "p",
+      text: "يوم الموعد، أبقوا الهاتف قريبًا منكم طوال مدة الاستشارة: فهو الرقم الذي ستتصل به السيارة أو الشخص الموجود في المكان.",
+    },
+
+    { type: "h2", text: "النقل الصحي والمرافقة الطبية: ما الفرق بحسب الخدمات المعلنة؟" },
+    {
+      type: "p",
+      text: "يعرض موقع TAMUDA INJAD «المرافقة الطبية» و«النقل الصحي» كخدمتين مختلفتين، إلى جانب التدخل 24 ساعة على 24 و7 أيام في الأسبوع، والنقل بين المؤسسات الاستشفائية، والحالات الطارئة والإنقاذ. النقل الصحي يعني نقل شخص إلى مؤسسة أو من مكان إلى آخر؛ أما المرافقة الطبية فخدمة أخرى لا يفصّل الموقع مضمونها الدقيق.",
+    },
+    {
+      type: "p",
+      text: "لذلك لا يُفترض شيء: الموقع لا ينشر قائمة تجهيزات، ولا مؤهلات الفريق، ولا وجود طاقم تمريضي، ولا اتفاقيات مع المؤسسات. ليست كل الرحلات مجهّزة تجهيزًا طبيًا، ولا يُعتبر المرافق متوفرًا دائمًا: اطرحوا السؤال في المكالمة، لحالة الشخص بالتحديد.",
+    },
+    {
+      type: "p",
+      text: "وبالمثل لا تُنشر أي تعريفة: يُعطى الثمن أو الشروط هاتفيًا قبل الانطلاق، للرحلة المطلوبة. أما الطلبات من مرتيل أو المضيق أو الفنيدق أو إليها فتُدرس حالة بحالة، دون منطقة مضمونة.",
+    },
+
+    { type: "h2", text: "كيف تتصلون بـ TAMUDA INJAD في تطوان؟" },
+    {
+      type: "p",
+      text: "TAMUDA INJAD شركة خاصة للنقل الصحي مقرّها بتطوان. تنشر ثلاثة أرقام: ‎+212 667 082 907، ‎+212 539 962 323، ‎+212 539 965 656. والعنوان: شارع الحسن الثاني، عمارة متلسي، رقم 2، رياض أوشاك، تطوان 93030، والبريد الإلكتروني: tamuda.injad@gmail.com.",
+    },
+    {
+      type: "p",
+      text: "وتعلن الشركة استقبالًا هاتفيًا 24 ساعة على 24 و7 أيام في الأسبوع، بما في ذلك نهاية الأسبوع وأيام العطل. وخارج أوقات عمل كتابة الإدارة، يبقى الهاتف هو القناة المخصصة.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/transport-sanitaire", label: "النقل الصحي بتطوان: الخدمة" },
+        { to: "/ar/services/accompagnement-medical", label: "المرافقة الطبية: ما هو مقترح" },
+        { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+      ],
+    },
+
+    { type: "h2", text: "خلاصة: الموعد الناجح يُحضَّر أيضًا من جهة الطريق" },
+    {
+      type: "p",
+      text: "موعد طبي في تطوان يحتاج تحضيرًا مسبقًا بسيطًا: العنوان الدقيق للمؤسسة ومدخلها، والتاريخ والساعة، ووضعية الشخص خلال الطريق، ورقم هاتف يمكن الاتصال به يوم الموعد. لأي استفسار عن تنقّل، اتصلوا بأحد الأرقام الثلاثة أو اكتبوا إلى tamuda.injad@gmail.com.",
+    },
+  ],
+  faqs: [
+    {
+      q: "هل يمكن طلب نقل صحي لموعد استشارة عادي؟",
+      a: "نعم، إذا كان التنقل صعبًا يمكن طلب النقل الصحي للذهاب إلى الموعد، وللإياب إن لزم. التوفر والشروط يُؤكَّدان في المكالمة للرحلة المحددة.",
+    },
+    {
+      q: "هل يجب الحجز مسبقًا بوقت طويل؟",
+      a: "لا ينشر الموقع أي مدة للحجز. اتصلوا بمجرد معرفة تاريخ الموعد: التوفر يُقال في الهاتف.",
+    },
+    {
+      q: "كم يكلف النقل إلى موعد طبي؟",
+      a: "لا تُنشر أي تعريفة. الثمن أو الشروط يُؤكَّدان هاتفيًا قبل الانطلاق، للرحلة المطلوبة.",
+    },
+    {
+      q: "هل يجب إرسال التشخيص أو الوصفة؟",
+      a: "لا. صفوا فقط قيد النقل (جالس، مستلقٍ، كرسي متحرك، الولوج). لا ترسلوا تشخيصًا ولا نتيجة ولا دواء.",
+    },
+    {
+      q: "هل الإياب بعد الموعد مشمول؟",
+      a: "اسألوا في المكالمة: الذهاب وحده لا يُحضَّر مثل الذهاب والإياب. وإذا تُرك الإياب ليوم الموعد، احفظوا رقم الشركة في الهاتف.",
+    },
+    {
+      q: "ما الفرق بين النقل الصحي والمرافقة الطبية؟",
+      a: "خدمتان مختلفتان تعلنهما الشركة. مضمون المرافقة الطبية غير مفصّل في الموقع: اسألوا عنه في المكالمة.",
+    },
+    {
+      q: "هل تتحرك الشركة إلى مرتيل أو المضيق أو الفنيدق؟",
+      a: "هذه الطلبات تُدرس حالة بحالة، دون منطقة مضمونة. اطرحوا السؤال في المكالمة مع العنوان الدقيق.",
+    },
+    {
+      q: "ماذا لو كانت الحالة مستعجلة؟",
+      a: "في حالة الخطر المباشر على الحياة اتصلوا أولًا بـ15 أو 141. TAMUDA INJAD شركة خاصة للنقل الصحي وليست خدمة طوارئ عمومية.",
+    },
+  ],
+};
+
 export const blogArticles: BlogArticle[] = [
   {
     slug: "ambulance-privee-ou-samu",
@@ -2807,6 +3186,11 @@ export const blogArticles: BlogArticle[] = [
     slug: "ambulance-privee-tetouan",
     fr: ambulancePriveeTetouanFr,
     ar: ambulancePriveeTetouanAr,
+  },
+  {
+    slug: "transport-rendez-vous-medical-tetouan",
+    fr: transportRendezVousMedicalFr,
+    ar: transportRendezVousMedicalAr,
   },
 ];
 

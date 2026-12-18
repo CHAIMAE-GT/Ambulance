@@ -40,8 +40,9 @@ Requêtes secondaires à intégrer naturellement dans les articles : « comment 
 | 12 | Ambulance de nuit à Tétouan : comment joindre l'entreprise | `/blog/ambulance-nuit-tetouan` | `/ar/blog/ambulance-nuit-tetouan` | 17 décembre 2026 |
 | 7 | Ambulance depuis Martil, M'diq ou Fnideq : comment demander | `/blog/ambulance-martil-mdiq-fnideq` | `/ar/blog/ambulance-martil-mdiq-fnideq` | 18 décembre 2026 |
 | 13 | Ambulance privée à Tétouan : comment demander un transport sanitaire | `/blog/ambulance-privee-tetouan` | `/ar/blog/ambulance-privee-tetouan` | 18 décembre 2026 |
+| 14 | Transport sanitaire pour un rendez-vous médical à Tétouan : comment organiser le déplacement ? | `/blog/transport-rendez-vous-medical-tetouan` | `/ar/blog/transport-rendez-vous-medical-tetouan` | 18 décembre 2026 |
 
-Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les 12 articles du calendrier sont publiés : l'article 7 est sorti le 18 décembre 2026 après la confirmation que les demandes pour Martil, M'diq et Fnideq sont étudiées au cas par cas, sans zone garantie. L'article 13 (hors calendrier initial, plan de suivi 30 jours) est publié le 18 décembre 2026.
+Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les 12 articles du calendrier sont publiés : l'article 7 est sorti le 18 décembre 2026 après la confirmation que les demandes pour Martil, M'diq et Fnideq sont étudiées au cas par cas, sans zone garantie. L'article 13 (hors calendrier initial, plan de suivi 30 jours) est publié le 18 décembre 2026 ; l'article 14, du même plan, est rédigé le 18 décembre 2026 sur la branche `contenu-article-14`, en attente de validation.
 
 ## 3. Calendrier éditorial — 12 articles
 
@@ -179,6 +180,17 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Structure** : H2 « « Ambulance privée » à Tétouan : de quoi parle-t-on ? » ; H2 « Avant tout : ambulance privée, SAMU ou Protection civile ? » ; H2 « Dans quels cas demander une ambulance privée à Tétouan ? » ; H2 « Ce que TAMUDA INJAD publie — et ce qu'elle ne publie pas » ; H2 « Comment faire la demande, étape par étape » ; H2 « Que demander avant de réserver ? » ; H2 « Si quelque chose change, prévenez l'entreprise ».
 - **Liens internes** : `/services/transport-sanitaire`, `/services/accompagnement-medical`, `/services/urgences-secours`, `/blog/ambulance-privee-ou-samu`, `/contact`
 - **Arabe** : `سيارة إسعاف خاصة بتطوان: كيف تطلبون النقل الصحي؟`
+
+### Article 14 — Transport sanitaire pour un rendez-vous médical à Tétouan : comment organiser le déplacement ? — **rédigé**
+
+- **Mot-clé principal** : transport sanitaire rendez-vous médical Tétouan
+- **Intention** : organisationnelle (préparer un déplacement vers un rendez-vous)
+- **Title SEO** : Transport sanitaire pour un rendez-vous médical à Tétouan
+- **Meta** : Transport sanitaire pour un rendez-vous médical à Tétouan : préparer le trajet, les informations à donner à l'appel et la gestion des imprévus.
+- **Structure** : H2 « Dans quels cas organiser un transport sanitaire pour un rendez-vous médical ? » ; H2 « Avant tout : urgence ou rendez-vous ? » ; H2 « Comment préparer un déplacement vers un établissement de santé ? » ; H2 « Quelles informations communiquer lors de la demande ? » ; H2 « Comment anticiper les contraintes liées au rendez-vous ? » ; H2 « Transport sanitaire et accompagnement médical : comprendre la différence selon les prestations réellement proposées » ; H2 « Comment contacter TAMUDA INJAD à Tétouan ? » ; H2 « En résumé : un rendez-vous se prépare aussi côté trajet ».
+- **Liens internes** : `/services/transport-sanitaire`, `/services/accompagnement-medical`, `/services/urgences-secours`, `/blog/ambulance-privee-tetouan`, `/blog/ambulance-privee-ou-samu`, `/contact`
+- **Arabe** : `النقل الصحي لحضور موعد طبي في تطوان: كيف تنظمون التنقل؟`
+- **Statut** : branche `contenu-article-14`, Preview en attente de validation avant fusion.
 
 ## 4. Règles de rédaction (non négociables)
 

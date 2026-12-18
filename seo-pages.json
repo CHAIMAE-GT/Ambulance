@@ -96,6 +96,10 @@
     {
       "fr": "/blog/ambulance-privee-tetouan",
       "ar": "/ar/blog/ambulance-privee-tetouan"
+    },
+    {
+      "fr": "/blog/transport-rendez-vous-medical-tetouan",
+      "ar": "/ar/blog/transport-rendez-vous-medical-tetouan"
     }
   ],
   "frOnly": [
@@ -122,6 +126,7 @@
     "/ar/blog/ambulance-nuit-tetouan": "2026-12-17",
     "/ar/blog/ambulance-privee-ou-samu": "2026-12-17",
     "/ar/blog/ambulance-privee-tetouan": "2026-12-18",
+    "/ar/blog/transport-rendez-vous-medical-tetouan": "2026-12-18",
     "/ar/blog/facture-transport-sanitaire": "2026-12-17",
     "/ar/blog/numeros-urgence-maroc": "2026-12-17",
     "/ar/blog/organiser-transport-sanitaire-tetouan": "2026-12-17",
@@ -145,6 +150,7 @@
     "/blog/ambulance-nuit-tetouan": "2026-12-17",
     "/blog/ambulance-privee-ou-samu": "2026-12-17",
     "/blog/ambulance-privee-tetouan": "2026-12-18",
+    "/blog/transport-rendez-vous-medical-tetouan": "2026-12-18",
     "/blog/facture-transport-sanitaire": "2026-12-17",
     "/blog/numeros-urgence-maroc": "2026-12-17",
     "/blog/organiser-transport-sanitaire-tetouan": "2026-12-17",
