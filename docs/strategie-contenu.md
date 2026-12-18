@@ -42,7 +42,7 @@ Requêtes secondaires à intégrer naturellement dans les articles : « comment 
 | 13 | Ambulance privée à Tétouan : comment demander un transport sanitaire | `/blog/ambulance-privee-tetouan` | `/ar/blog/ambulance-privee-tetouan` | 18 décembre 2026 |
 | 14 | Transport sanitaire pour un rendez-vous médical à Tétouan : comment organiser le déplacement ? | `/blog/transport-rendez-vous-medical-tetouan` | `/ar/blog/transport-rendez-vous-medical-tetouan` | 18 décembre 2026 |
 
-Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les 12 articles du calendrier sont publiés : l'article 7 est sorti le 18 décembre 2026 après la confirmation que les demandes pour Martil, M'diq et Fnideq sont étudiées au cas par cas, sans zone garantie. L'article 13 (hors calendrier initial, plan de suivi 30 jours) est publié le 18 décembre 2026 ; l'article 14, du même plan, est rédigé le 18 décembre 2026 sur la branche `contenu-article-14`, en attente de validation.
+Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les 12 articles du calendrier sont publiés : l'article 7 est sorti le 18 décembre 2026 après la confirmation que les demandes pour Martil, M'diq et Fnideq sont étudiées au cas par cas, sans zone garantie. Les articles 13 et 14 (hors calendrier initial, plan de suivi 30 jours) sont publiés le 18 décembre 2026.
 
 ## 3. Calendrier éditorial — 12 articles
 
@@ -181,7 +181,7 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/services/transport-sanitaire`, `/services/accompagnement-medical`, `/services/urgences-secours`, `/blog/ambulance-privee-ou-samu`, `/contact`
 - **Arabe** : `سيارة إسعاف خاصة بتطوان: كيف تطلبون النقل الصحي؟`
 
-### Article 14 — Transport sanitaire pour un rendez-vous médical à Tétouan : comment organiser le déplacement ? — **rédigé**
+### Article 14 — Transport sanitaire pour un rendez-vous médical à Tétouan : comment organiser le déplacement ? — **publié**
 
 - **Mot-clé principal** : transport sanitaire rendez-vous médical Tétouan
 - **Intention** : organisationnelle (préparer un déplacement vers un rendez-vous)
@@ -190,7 +190,6 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Structure** : H2 « Dans quels cas organiser un transport sanitaire pour un rendez-vous médical ? » ; H2 « Avant tout : urgence ou rendez-vous ? » ; H2 « Comment préparer un déplacement vers un établissement de santé ? » ; H2 « Quelles informations communiquer lors de la demande ? » ; H2 « Comment anticiper les contraintes liées au rendez-vous ? » ; H2 « Transport sanitaire et accompagnement médical : comprendre la différence selon les prestations réellement proposées » ; H2 « Comment contacter TAMUDA INJAD à Tétouan ? » ; H2 « En résumé : un rendez-vous se prépare aussi côté trajet ».
 - **Liens internes** : `/services/transport-sanitaire`, `/services/accompagnement-medical`, `/services/urgences-secours`, `/blog/ambulance-privee-tetouan`, `/blog/ambulance-privee-ou-samu`, `/contact`
 - **Arabe** : `النقل الصحي لحضور موعد طبي في تطوان: كيف تنظمون التنقل؟`
-- **Statut** : branche `contenu-article-14`, Preview en attente de validation avant fusion.
 
 ## 4. Règles de rédaction (non négociables)
 
