@@ -1,6 +1,6 @@
 # Validation métier — PHASE 2 : tableau des informations commerciales
 
-Dernière mise à jour : 18 décembre 2026 (16 h 50 heure de Paris).
+Dernière mise à jour : 18 décembre 2026 (17 h 00 heure de Paris).
 
 Document de travail de la PHASE 2. Il recense chaque information commerciale publiée sur le site, sa source, son niveau de fiabilité et ce qui reste à confirmer. **Aucune information non confirmée n'est publiée ou modifiée** ; chaque réponse de l'entreprise est consignée avec sa date et sa source.
 
@@ -91,8 +91,8 @@ Document de travail de la PHASE 2. Il recense chaque information commerciale pub
 | --- | --- | --- |
 | 2.0 | Document de validation métier (ce document) | Fusionné dans `main` le 18/12/2026 (`cd9d686`) |
 | 2.1 | Code postal et GPS exacts (`src/lib/site.ts`, `src/lib/content-ar.ts`) | Appliqué en production le 18/12/2026 (`39c4978`) : `postalCode` 93030 et `geo` 35.567056, -5.370667 dans les JSON-LD FR/AR ; restent à confirmer la provenance officielle du code postal et le point d'entrée |
-| 2.2 | Prestations et horaires | En attente des réponses de l'entreprise |
-| 2.3 | Canaux officiels : WhatsApp, réseaux sociaux, `sameAs` | En attente des réponses de l'entreprise |
+| 2.2 | Prestations et horaires | Audit préalable réalisé le 18/12/2026 (section ci-dessous) ; en attente des réponses de l'entreprise |
+| 2.3 | Canaux officiels : WhatsApp, réseaux sociaux, `sameAs` | Audit préalable réalisé le 18/12/2026 (section ci-dessous) ; en attente des réponses de l'entreprise |
 | 2.4 | Google Business Profile | Nécessite l'accord et le compte Google de l'entreprise |
 | 2.5 | `telecontact.ma` et annuaires | Nécessite l'accord de l'entreprise |
 | 2.6 | Contrôle final NAP / SEO local (lecture seule) | À lancer après les lots 2.1 à 2.5 |
@@ -144,6 +144,58 @@ Méthodes : concordance DMS ↔ décimal ; géocodage inverse OpenStreetMap (Nom
 2. Vérifier après déploiement que le JSON-LD des pages concernées (FR/AR) porte les nouvelles valeurs et reste valide ; `check-live` 38/38.
 3. Quand la fiche Google Business Profile existera (lot 2.4), reprendre exactement le même code postal et le même point (ou le point ajusté sur l'entrée) pour la cohérence NAP.
 4. Ne pas ajouter de coordonnées dans le texte visible des pages (la carte et les itinéraires restent basés sur l'adresse).
+
+## Lot 2.2 — audit préalable (lecture seule) du 18 décembre 2026
+
+Constat : `main` = `19b2f8e`, 53 URL en production, site inchangé. Aucun code modifié. L'audit recense ce que le site affirme aujourd'hui sur les prestations, les horaires, les équipements et les conventions, pour que l'entreprise confirme ou corrige.
+
+### Les cinq prestations affichées
+
+| # | Libellé FR (menu, JSON-LD, `llms.txt`) | Version AR | URL FR / AR | Ligne du tableau |
+| --- | --- | --- | --- | --- |
+| 1 | Transport sanitaire | النقل الصحي | `/services/transport-sanitaire` · `/ar/services/transport-sanitaire` | 9 |
+| 2 | Intervention 24h/24 – 7j/7 | التدخل 24 ساعة/24 – 7 أيام/7 | `/services/intervention-24h` · `/ar/services/intervention-24h` | 10 |
+| 3 | Accompagnement médical | المرافقة الطبية | `/services/accompagnement-medical` · `/ar/services/accompagnement-medical` | 11 |
+| 4 | Transfert hospitalier | النقل بين المؤسسات الاستشفائية | `/services/transfert-hospitalier` · `/ar/services/transfert-hospitalier` | 12 |
+| 5 | Urgences et secours | الحالات الطارئة والإنقاذ | `/services/urgences-secours` · `/ar/services/urgences-secours` | 13 |
+
+Ces cinq noms figurent aussi dans `hasOfferCatalog` du JSON-LD (`src/lib/site.ts` lignes 894-907, `src/lib/content-ar.ts` lignes 812-826), dans la FAQ (« Cinq prestations… »), dans `public/llms.txt` (lignes 21-25) et dans le menu. Aucune autre prestation n'est présentée.
+
+Anciennes URL redirigées (aucun doublon de page) : `/services/transport-medicalise` → `/services/accompagnement-medical` ; `/services/ambulance-24h-24` → `/services/intervention-24h` (`src/routes/_site/services/ambulance-24h-24.tsx`, `bounceService`).
+
+### Horaires affichés
+
+- **JSON-LD** : `openingHoursSpecification` dans `businessJsonLd` (`src/lib/site.ts` ligne 877) et `businessJsonLdAr` (`src/lib/content-ar.ts` ligne 791) — sept jours `Monday` à `Sunday`, `opens "00:00"`, `closes "23:59"`.
+- **Pages et contenus** : page `/services/intervention-24h` (FR et AR, titre, meta, texte, FAQ), FAQ générale (« TAMUDA INJAD annonce une intervention 24h/24 et 7j/7 »), page d'accueil, `src/routes/__root.tsx`, article 12 du blog (`ambulance-nuit-tetouan` FR et AR, titre H2 « Ce qui est annoncé : 24h/24, 7j/7 »), libellés de liens internes vers la page intervention, `public/llms.txt` (ligne 12 : « Horaires : 24h/24, 7j/7 »).
+- **Occurrences mesurées dans `src/` et `public/`** : « 24h/24 » 28 (dont 1 commentaire de code dans `src/lib/reviews.ts`) ; « 7j/7 » 16 ; « 24h » 77 au total (dont sitemap et arborescence générée).
+- **Précision publiée** : les pages ne promettent aucun délai d'arrivée ; elles disent que la disponibilité du trajet est confirmée à l'appel, et qu'il n'existe pas de numéro de nuit distinct.
+
+### Équipements, qualifications, conventions, identifiants
+
+- **Aucun texte ne nomme d'équipement, de qualification ou de certification.** La page `/services/accompagnement-medical` indique elle-même qu'aucun équipement n'est listé et qu'aucune qualification n'est affichée (`src/lib/site.ts` ligne 337).
+- Les photos réelles portent des `alt` descriptifs du matériel visible (pousse-seringue, moniteur, OxyMag, sac de secours, colliers cervicaux, tensiomètre) — ils décrivent la photo, pas une dotation contractuelle.
+- **Conventions, remboursements, assurances** : le site n'affirme rien ; la FAQ le dit explicitement (`src/lib/site.ts` ligne 692).
+- **Identifiants légaux** : absents ; les mentions légales indiquent qu'ils n'ont pas été communiqués.
+
+### Où une correction s'appliquerait si un libellé ou un horaire change
+
+`src/lib/site.ts` (services, FAQ, `businessJsonLd`), `src/lib/content-ar.ts`, `src/lib/blog.ts` (article 12 FR/AR), `public/llms.txt`, `src/routes/__root.tsx`, `src/routes/_site/index.tsx`, `src/routes/_site/services/index.tsx`, page `accompagnement-medical`, plus les meta des pages services concernées. Une branche dédiée + tests + Preview serait nécessaire, sans fusion sans accord.
+
+### Ce que l'entreprise doit confirmer (lignes 9 à 16, 27, 28)
+
+1. Les cinq libellés ci-dessus sont-ils exacts ?
+2. « Accompagnement médical » est-il le terme juste, ou un autre (« transport médicalisé », « ambulance médicalisée »…) ? Que recouvre la prestation ?
+3. Une autre prestation réelle manque-t-elle ?
+4. Les horaires officiels sont-ils bien **24h/24 et 7j/7** (appels reçus à toute heure, week-ends et jours fériés compris) ? Les horaires de l'agence sont-ils différents de la disponibilité téléphonique ?
+5. Y a-t-il des équipements, qualifications ou agréments à afficher ? (sinon, ne rien écrire)
+6. Une convention, un remboursement ou des identifiants légaux à mentionner ? (document écrit exigé avant toute mention)
+
+## Lot 2.3 — audit préalable (lecture seule) du 18 décembre 2026
+
+- **WhatsApp** : `site.config.json` → `whatsappPhone` vide, `whatsappMessage` prérempli en français (« Bonjour, je souhaite demander des informations sur un trajet de transport sanitaire. »). `WhatsAppLink` (`src/components/blocks.tsx` ligne 49) retourne `null` tant que le numéro est vide : aucun bouton WhatsApp n'est rendu — en-tête et barre mobile (`src/components/chrome.tsx` lignes 161 et 450), page contact (`src/routes/_site/contact.tsx` ligne 61). Aucune modification nécessaire pour le masquage ; il suffirait de renseigner un numéro international pour que les boutons apparaissent (en-tête FR seulement ; barre mobile et contact FR/AR).
+- **Réseaux sociaux / `sameAs`** : aucun champ `sameAs` dans le JSON-LD FR (commentaire ligne 852 de `src/lib/site.ts` : « à ajouter uniquement avec des profils réels ») ni dans le JSON-LD AR. Aucune URL de réseau social dans le code.
+- **Numéros trouvés sur Facebook** (`06 70 13 28 38`, `06 67 38 60 98`) : absents du code, non officiels (ligne 19 du tableau) — ne pas intégrer sans confirmation.
+- **Ce que l'entreprise doit confirmer** : numéro WhatsApp officiel (ou « aucun »), liens des profils officiels (ou « aucun »), statut des deux numéros Facebook.
 
 ## Références
 
