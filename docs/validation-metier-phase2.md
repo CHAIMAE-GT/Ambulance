@@ -1,6 +1,6 @@
 # Validation métier — PHASE 2 : tableau des informations commerciales
 
-Dernière mise à jour : 18 décembre 2026 (15 h 45 heure de Paris).
+Dernière mise à jour : 18 décembre 2026 (16 h 35 heure de Paris).
 
 Document de travail de la PHASE 2. Il recense chaque information commerciale publiée sur le site, sa source, son niveau de fiabilité et ce qui reste à confirmer. **Aucune information non confirmée n'est publiée ou modifiée** ; chaque réponse de l'entreprise est consignée avec sa date et sa source.
 
@@ -27,6 +27,7 @@ Document de travail de la PHASE 2. Il recense chaque information commerciale pub
 | S6 | Audit PHASE 2 du 18/12/2026 (document joint à la conversation de la tâche) | Constats NAP, JSON-LD, présence en ligne, brouillons GBP FR/AR | Aucune modification de contenu |
 | S7 | Photos réelles fournies par l'entreprise (17/12) | Matériel visible (pousse-seringue, moniteur, OxyMag, sac de secours, colliers cervicaux, tensiomètre) | Ne constitue pas une liste d'équipements contractuelle |
 | S8 | Comptes Google / Vercel / Search Console / GA4 | — | Non accessibles : aucune vérification possible depuis le poste de travail |
+| S9 | Message de hamza du 18/12/2026 (message 21783457) | Adresse confirmée par la propriétaire ; document de correspondance des codes postaux de la propriétaire (ligne `TETOUAN \| IMMEUBLE MTALSSI \| 93030` ; entrée distincte `RESIDENCE MTALSI \| 93020`) ; coordonnées GPS proposées 35.567056, -5.370667 (DMS `35°34'01.4"N 5°22'14.4"W`) | Document interne fourni par la propriétaire : la provenance officielle (Barid Al-Maghrib) reste à confirmer ; coordonnées proposées, entrée à confirmer |
 
 ## Tableau de validation
 
@@ -34,9 +35,9 @@ Document de travail de la PHASE 2. Il recense chaque information commerciale pub
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Nom de l'entreprise | **TAMUDA INJAD** (pied de page, mentions, JSON-LD, `llms.txt`) | S1, S3 | Confirmée | Non (sauf changement) | Élevé (entité, NAP) | Aucune modification |
 | 2 | Activité / catégorie | « Transport sanitaire privé », JSON-LD `LocalBusiness` + `EmergencyService` ; catégorie GBP proposée : « Service d'ambulance » | S1, S3, S6 | Confirmée pour l'activité ; catégorie GBP = recommandation | Oui pour le choix de la catégorie GBP | Élevé | Confirmer la catégorie au moment de la fiche Google |
-| 3 | Adresse | **Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan, Maroc** (pied de page, contact FR/AR, mentions, JSON-LD, `llms.txt`) | S1, S3 | Confirmée | Non (sauf changement) | Élevé (NAP) | Aucune modification |
-| 4 | Code postal | **93000** (JSON-LD FR et AR uniquement) | Aucune source écrite ; S4 (valeur par défaut) | **Non sourcée** | **OUI** | Moyen (NAP, cohérence GBP) | Demander le code postal exact → lot 2.1 |
-| 5 | Coordonnées GPS | **35.5685, -5.3684** (JSON-LD FR et AR) | S4 : commentaire « centre de Tétouan, à remplacer par le GPS exact de l'immeuble Mtalssi » | **Approximative** | **OUI** | Moyen (Maps, itinéraires) | Demander un lien Google Maps sur l'entrée ou les coordonnées relevées → lot 2.1 |
+| 3 | Adresse | **Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan, Maroc** (pied de page, contact FR/AR, mentions, JSON-LD, `llms.txt`) | S1, S3, S9 | **Confirmée par la propriétaire** (18/12/2026) | Non (sauf changement) | Élevé (NAP) | Aucune modification |
+| 4 | Code postal | **93000** en production (JSON-LD FR/AR) ; **93030 proposé** (à appliquer après autorisation) | S9 : document de correspondance des codes postaux fourni par la propriétaire, ligne `TETOUAN \| IMMEUBLE MTALSSI \| 93030` (entrée distincte `RESIDENCE MTALSI \| 93020` à ne pas confondre) | **Correspondance exacte dans le document fourni ; source officielle (Barid Al-Maghrib) à confirmer** | **OUI** : confirmer la provenance officielle (`codepostal.ma` / bureau de poste) | Moyen (NAP, cohérence GBP) | Lot 2.1 : remplacer `postalCode` 93000 → 93030 dans `src/lib/site.ts` et `src/lib/content-ar.ts` après ta validation ; en attendant, 93000 reste en production |
+| 5 | Coordonnées GPS | **35.5685, -5.3684** en production (JSON-LD FR/AR) ; **35.567056, -5.370667 proposé** (DMS `35°34'01.4"N 5°22'14.4"W`) | S9 : coordonnées proposées par la propriétaire via hamza ; DMS et décimal concordants | **Proposée** — cohérente avec le secteur Avenue Hassan II / Riad Ouchak (6 m du bord sud de la chaussée, ~130 m du jardin Riyad Al Ochak, ~260 m du point provisoire) ; **emplacement exact de l'entrée non confirmé par une source publique** | **OUI** : confirmer sur place que le point est la porte de l'Immeuble Mtalssi (N° 2) | Moyen (Maps, itinéraires) | Lot 2.1 : remplacer `geo` dans `src/lib/site.ts` et `src/lib/content-ar.ts` après ta validation |
 | 6 | Repère d'accès / position exacte | Carte centrée sur « Avenue Hassan II, Riad Ouchak » ; FAQ : l'immeuble n'est pas un point distinct dans les données cartographiques publiques | S3, S4 | Moyenne | Souhaitable | Faible à moyen (UX) | Préciser le repère (entrée, étage, local) si l'entreprise veut l'afficher |
 | 7 | Zone déclarée (`areaServed`) | **Tétouan uniquement** (JSON-LD LocalBusiness et Service, `llms.txt`) | S2, S3 | Validée (décision) | Non — **ne pas élargir sans validation** | Élevé | Aucune modification ; maintenir |
 | 8 | Communes côtières | **Martil, M'diq, Fnideq : « au cas par cas, sans zone garantie »** (pages villes FR, article 7 FR/AR, `llms.txt`) | S2, S3 | Validée (décision du 18/12) | Non | Moyen | Aucune modification ; contrôle à chaque nouveau contenu |
@@ -69,10 +70,13 @@ Document de travail de la PHASE 2. Il recense chaque information commerciale pub
 | --- | --- | --- | --- | --- |
 | 15/12/2026 | Identité, adresse, téléphones, e-mail | Nom TAMUDA INJAD ; Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan ; 066 708 2907 ; 0539 96 23 23 ; 0539 96 56 56 ; tamuda.injad@gmail.com | Brief écrit (message 19831472) | Publié sur le site (adresse, trois numéros, e-mail) |
 | 18/12/2026 | Martil / M'diq / Fnideq | Demandes étudiées au cas par cas, sans zone garantie | Message 21749445 | Pages villes conservées ; article 7 FR/AR publié ; `areaServed` = Tétouan |
+| 18/12/2026 | Adresse | Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan — confirmée par la propriétaire | Message 21783457 | Inchangée sur le site ; statut « confirmée par la propriétaire » |
+| 18/12/2026 | Code postal | **93030 proposé** — document de correspondance des codes postaux de la propriétaire, ligne `TETOUAN \| IMMEUBLE MTALSSI \| 93030` (entrée distincte `RESIDENCE MTALSI \| 93020`) | Message 21783457 | Documenté ; source officielle à confirmer ; code encore à 93000 en production |
+| 18/12/2026 | Coordonnées GPS | **35.567056, -5.370667 proposé** — `35°34'01.4"N 5°22'14.4"W` | Message 21783457 | Documenté ; cohérence géographique partielle, entrée exacte à confirmer ; code encore à 35.5685, -5.3684 en production |
 
 ## Questions en attente
 
-1. Code postal exact et point GPS de l'entrée de l'immeuble Mtalssi (lien Google Maps ou coordonnées).
+1. Code postal : confirmer la provenance officielle de `93030` (`codepostal.ma` ou bureau de poste). GPS : confirmer sur place que `35.567056, -5.370667` est la porte de l'Immeuble Mtalssi (N° 2).
 2. Prestations : les cinq libellés sont-ils exacts ? « accompagnement médical » est-il le bon terme, ou « transport médicalisé » ou autre chose ? Une autre prestation réelle doit-elle être nommée ? Les horaires officiels sont-ils **24h/24 et 7j/7** ?
 3. Numéros Facebook `06 70 13 28 38` et `06 67 38 60 98` : ceux de l'entreprise ou de tiers ?
 4. WhatsApp : un numéro officiel existe-t-il ? Lequel ?
@@ -86,12 +90,58 @@ Document de travail de la PHASE 2. Il recense chaque information commerciale pub
 | Lot | Objet | État au 18/12/2026 |
 | --- | --- | --- |
 | 2.0 | Document de validation métier (ce document) | Fusionné dans `main` le 18/12/2026 (`cd9d686`) |
-| 2.1 | Code postal et GPS exacts (`src/lib/site.ts`, `src/lib/content-ar.ts`) | En attente des données de l'entreprise |
+| 2.1 | Code postal et GPS exacts (`src/lib/site.ts`, `src/lib/content-ar.ts`) | Données reçues le 18/12 (93030 proposé, GPS 35.567056, -5.370667 proposé) et documentées ; code à modifier après autorisation |
 | 2.2 | Prestations et horaires | En attente des réponses de l'entreprise |
 | 2.3 | Canaux officiels : WhatsApp, réseaux sociaux, `sameAs` | En attente des réponses de l'entreprise |
 | 2.4 | Google Business Profile | Nécessite l'accord et le compte Google de l'entreprise |
 | 2.5 | `telecontact.ma` et annuaires | Nécessite l'accord de l'entreprise |
 | 2.6 | Contrôle final NAP / SEO local (lecture seule) | À lancer après les lots 2.1 à 2.5 |
+
+## Lot 2.1 — localisation : vérifications du 18 décembre 2026
+
+### Statuts de validation
+
+| Information | Valeur proposée | Statut exact | Ce qui manque |
+| --- | --- | --- | --- |
+| Adresse | Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan, Maroc | **Communiquée et confirmée par la propriétaire** | Rien |
+| Code postal | **93030** | **Correspondance exacte dans le document fourni par la propriétaire** (ligne `TETOUAN \| IMMEUBLE MTALSSI \| 93030` ; ne pas confondre avec `RESIDENCE MTALSI \| 93020`) ; **source officielle à confirmer** | Preuve de la provenance officielle (Barid Al-Maghrib / `codepostal.ma` ou bureau de poste) |
+| Coordonnées GPS | **35.567056, -5.370667** (`35°34'01.4"N 5°22'14.4"W`) | **Coordonnées proposées** ; cohérentes avec le secteur Avenue Hassan II / Riad Ouchak ; **emplacement exact de l'entrée de l'immeuble à confirmer** | Confirmation sur place que le point est la porte de l'Immeuble Mtalssi (N° 2) |
+
+Les trois éléments n'ont pas le même niveau de vérification : l'adresse est confirmée par la propriétaire ; le code postal repose sur un document interne (provenance officielle à vérifier) ; le GPS est une proposition dont l'entrée reste à confirmer.
+
+### Vérification géographique du point proposé (18/12/2026)
+
+Méthodes : concordance DMS ↔ décimal ; géocodage inverse OpenStreetMap (Nominatim / Photon, données OSM) ; données OSM autour du point ; ouverture du point dans Google Maps ; recherche Google Maps de l'adresse « Imm. Mtalssi, Avenue Hassan II, Tétouan » ; calculs de distance.
+
+- **DMS ↔ décimal** : `35°34'01.4"N = 35.567056` et `5°22'14.4"W = -5.370667` — concordance exacte.
+- **OpenStreetMap** : le point est dans Tétouan (quartier Médina), à ~6 m du centre de la chaussée taguée « Boulevard Hassan II » (OSM nomme la voie « Boulevard Hassan II » là où l'adresse et Google utilisent « Avenue Hassan II / Av. Hassan II »). Le point est sur le bord sud de la voie.
+- **Distance** : ~131 m du point OSM « Riyad Al Ochak » (jardin/park), ~260 m au sud-ouest de l'ancien point provisoire `35.5685, -5.3684` (centre-ville). Le point n'est pas dans le jardin Riyad Al Ochak.
+- **Google Maps** : à ces coordonnées, le repère n'est rattaché à aucun lieu nommé (Plus code `HJ8H+RPG Tétouan`) ; la recherche « Imm. Mtalssi, Avenue Hassan II, Tétouan » ne retourne aucune fiche « Immeuble Mtalssi » (homonymes affichés : « Imm. Solymar, 15 Av. Hassan II, Tétouan 93000 », « IMM.YASSAMINE », « logement social mtalsi »…).
+- **Limite explicite** : aucune source publique ne permet de confirmer que ce point précis est la porte de l'Immeuble Mtalssi (N° 2). Les coordonnées sont **retenues comme proposées** ; l'entrée exacte reste à confirmer (photo de la porte avec le repère, ou vérification sur place au seuil).
+- **Constat à recouper pour le code postal** : OpenStreetMap indique `93013` comme code postal du tronçon, et les suggestions Google Maps affichent `93000` pour des adresses « Av. Hassan II » — deux sources non officielles et divergentes, qui ne remplacent pas le document de la propriétaire (93030) ni la vérification Barid Al-Maghrib.
+
+### Audit SEO local — où ces informations sont utilisées
+
+| Élément | Fichier(s) | État actuel |
+| --- | --- | --- |
+| `PostalAddress.postalCode` (FR) | `src/lib/site.ts` (~ligne 869, `businessJsonLd`) | `"93000"` — à passer à `93030` après autorisation |
+| `PostalAddress.postalCode` (AR) | `src/lib/content-ar.ts` (~ligne 784, `businessJsonLdAr`) | `"93000"` — même modification à prévoir |
+| `geo.latitude` / `geo.longitude` (FR) | `src/lib/site.ts` (~ligne 874) | `35.5685` / `-5.3684` — provisoire ; à passer à `35.567056` / `-5.370667` après autorisation |
+| `geo.latitude` / `geo.longitude` (AR) | `src/lib/content-ar.ts` (~ligne 787) | idem |
+| `streetAddress` / `addressLocality` / `addressRegion` | `src/lib/site.ts` (JSON-LD FR), `src/lib/content-ar.ts` (JSON-LD AR) | conformes et identiques ; adresse française et arabe cohérentes |
+| Adresse affichée (pied de page, contact FR/AR, mentions, FAQ, `llms.txt`) | via `company` (`src/lib/site.ts` ligne 43) et `content-ar.ts` | aucune coordonnée ni code postal visible sur les pages — pas de modification prévue |
+| Liens de carte (`directionsUrl`, `mapEmbedUrl`) | `src/lib/site.ts` (~lignes 55-65) | requêtes par l'adresse en texte, pas par coordonnées — inchangés |
+| Métadonnées `geo.placename` / `geo.region` | `src/lib/site.ts` (~lignes 804-805) | « Tétouan » / « MA-01 » — inchangées |
+| `LocalBusiness` JSON-LD rendu sur | `/`, `/contact`, `/a-propos`, `/avis`, `/zone-intervention` ; en AR `/ar`, `/ar/contact`, `/ar/avis` | pas de doublon ; pas de modification architecturale prévue |
+
+**Incohérences relevées** : aucune autre occurrence de `93000` ni de `35.5685 / -5.3684` dans le code ou les pages (vérifié par recherche dans `src/`, `public/`, `docs/`). Point d'attention sans urgence : `/ar/avis` utilise le JSON-LD français (`businessJsonLd`) et non `businessJsonLdAr` — à examiner hors lot 2.1.
+
+**Recommandations (à faire seulement après ton autorisation, dans le lot 2.1 code)** :
+
+1. Remplacer `postalCode` et `geo` dans les **deux** fichiers (`site.ts` et `content-ar.ts`) pour garder FR et AR identiques ; mettre à jour le commentaire « centre de Tétouan ».
+2. Vérifier après déploiement que le JSON-LD des pages concernées (FR/AR) porte les nouvelles valeurs et reste valide ; `check-live` 38/38.
+3. Quand la fiche Google Business Profile existera (lot 2.4), reprendre exactement le même code postal et le même point (ou le point ajusté sur l'entrée) pour la cohérence NAP.
+4. Ne pas ajouter de coordonnées dans le texte visible des pages (la carte et les itinéraires restent basés sur l'adresse).
 
 ## Références
 
