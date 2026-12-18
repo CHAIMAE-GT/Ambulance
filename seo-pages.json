@@ -88,6 +88,10 @@
     {
       "fr": "/blog/ambulance-nuit-tetouan",
       "ar": "/ar/blog/ambulance-nuit-tetouan"
+    },
+    {
+      "fr": "/blog/ambulance-martil-mdiq-fnideq",
+      "ar": "/ar/blog/ambulance-martil-mdiq-fnideq"
     }
   ],
   "frOnly": [
@@ -108,8 +112,9 @@
     "/ambulance-mdiq": "2026-12-17",
     "/ar": "2026-12-17",
     "/ar/avis": "2026-12-17",
-    "/ar/blog": "2026-12-17",
+    "/ar/blog": "2026-12-18",
     "/ar/blog/accompagner-proche-transport-sanitaire": "2026-12-17",
+    "/ar/blog/ambulance-martil-mdiq-fnideq": "2026-12-18",
     "/ar/blog/ambulance-nuit-tetouan": "2026-12-17",
     "/ar/blog/ambulance-privee-ou-samu": "2026-12-17",
     "/ar/blog/facture-transport-sanitaire": "2026-12-17",
@@ -129,8 +134,9 @@
     "/ar/services/transport-sanitaire": "2026-12-17",
     "/ar/services/urgences-secours": "2026-12-17",
     "/avis": "2026-12-17",
-    "/blog": "2026-12-17",
+    "/blog": "2026-12-18",
     "/blog/accompagner-proche-transport-sanitaire": "2026-12-17",
+    "/blog/ambulance-martil-mdiq-fnideq": "2026-12-18",
     "/blog/ambulance-nuit-tetouan": "2026-12-17",
     "/blog/ambulance-privee-ou-samu": "2026-12-17",
     "/blog/facture-transport-sanitaire": "2026-12-17",

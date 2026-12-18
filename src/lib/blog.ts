@@ -2096,6 +2096,309 @@ const ambulanceNuitAr: BlogContent = {
   ],
 };
 
+const martilMdiqFnideqFr: BlogContent = {
+  title: "Ambulance depuis Martil, M'diq ou Fnideq : comment demander",
+  seoTitle: "Ambulance depuis Martil, M'diq ou Fnideq : comment demander",
+  description:
+    "Départ de la côte, arrivée à Tétouan ou ailleurs : ce qu’il faut préciser, et pourquoi la faisabilité se confirme à chaque demande.",
+  publishedAt: "2026-12-18",
+  updatedAt: "2026-12-18",
+  breadcrumb: "Ambulance depuis Martil, M'diq ou Fnideq",
+  lead: [
+    "Martil, M'diq et Fnideq sont trois communes côtières au nord de Tétouan. De là partent des demandes de transport vers un hôpital, un rendez-vous médical, une sortie d’établissement ou un retour à domicile. Le trajet est possible, mais il ne se promet pas à l’avance : voici ce qui change quand on part de la côte, et comment formuler la demande pour obtenir une réponse claire.",
+    "TAMUDA INJAD étudie au cas par cas toute demande dont le départ ou l’arrivée se situe dans l’une de ces trois communes, sans zone garantie. Ce que l’entreprise confirme, c’est le trajet précis que vous décrivez, à la date que vous demandez. En cas de danger immédiat pour la vie, ce sont les secours publics qui prennent la main : 15 ou 141.",
+  ],
+  blocks: [
+    { type: "h2", text: "Ce qui change quand on part de la côte" },
+    {
+      type: "p",
+      text: "À l’intérieur de Tétouan, l’adresse de départ et l’établissement d’arrivée sont souvent dans la même ville : le trajet est court et la demande simple. Depuis Martil, M'diq ou Fnideq, il faut d’abord compter avec la route : le véhicule quitte Tétouan, rejoint la côte, puis revient — ou poursuit vers une autre destination. Ce temps de route fait partie de ce que l’entreprise évalue.",
+    },
+    {
+      type: "p",
+      text: "Trois éléments pèsent dans cette évaluation, et ce sont souvent ceux qui manquent au premier appel :",
+    },
+    {
+      type: "ul",
+      items: [
+        "La distance exacte entre les deux adresses. Martil s’étire le long du rivage, M'diq s’étend sur la côte au-delà de l’agglomération, et Fnideq se trouve à l’extrémité nord, près de Ceuta : deux points de la même commune ne donnent pas le même trajet.",
+        "Le moment retenu : un rendez-vous tôt le matin, une sortie d’hôpital en fin de journée ou un retour le soir ne se préparent pas de la même façon.",
+        "La précision de l’adresse : un nom de rue seul, une résidence saisonnière, une rue secondaire sans numéro visible allongent la recherche. Un repère connu à proximité vaut mieux qu’une phrase d’itinéraire.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Ces éléments changent la disponibilité et les conditions que l’entreprise peut annoncer.",
+    },
+
+    img(galleryPhotos.cortege, "fr"),
+    { type: "h2", text: "Le trajet vers Tétouan" },
+    {
+      type: "p",
+      text: "Les demandes depuis la côte concernent souvent Tétouan : un rendez-vous médical, une consultation, une sortie d’établissement, un retour à domicile après une hospitalisation. Le principe est celui d’un transport sanitaire : le véhicule vient chercher la personne à l’adresse indiquée et la dépose à la destination convenue, une fois le trajet confirmé.",
+    },
+    {
+      type: "p",
+      text: "Pour ce trajet, préparez les informations suivantes avant d’appeler :",
+    },
+    {
+      type: "ul",
+      items: [
+        "L’adresse exacte du départ à Martil, M'diq ou Fnideq, avec étage, ascenseur ou escalier, largeur de porte et place de stationnement devant l’immeuble.",
+        "La destination complète à Tétouan : nom de l’établissement, service concerné s’il est connu, entrée à utiliser.",
+        "La date, l’heure du rendez-vous et la marge de temps souhaitée.",
+        "La position de la personne pendant le trajet : assise, allongée, en fauteuil roulant.",
+        "Un numéro de téléphone joignable au départ et à l’arrivée.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Deux détails compliquent souvent les demandes. D’abord l’entrée de l’établissement : demandez à celui-ci par où la personne entrera, ou sortira, car un mauvais point de rendez-vous fait tourner le véhicule dans le quartier. Ensuite le retour : demandez-vous, dès le premier appel, si le véhicule attend sur place ou revient chercher la personne à l’heure convenue. Les deux formules existent ; l’entreprise dit laquelle elle peut confirmer pour ce rendez-vous.",
+    },
+    {
+      type: "p",
+      text: "Un troisième point compte : l’accompagnement. Si un proche doit voyager avec la personne, dites-le dès le premier appel : la place de l’accompagnant se confirme avec le trajet, rien ne se suppose à l’avance.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ambulance-martil", label: "Ambulance à Martil : la démarche de demande" },
+        { to: "/ambulance-mdiq", label: "Ambulance à M'diq : préparer sa demande" },
+        { to: "/ambulance-fnideq", label: "Ambulance à Fnideq : les points à préciser" },
+        { to: "/blog/accompagner-proche-transport-sanitaire", label: "Accompagner un proche pendant un transport sanitaire" },
+      ],
+    },
+
+    { type: "h2", text: "Vers Tanger ou une autre ville : un trajet plus long" },
+    {
+      type: "p",
+      text: "Toutes les demandes ne s’arrêtent pas à Tétouan. Depuis la côte, une famille peut vouloir rejoindre un établissement de Tanger, ou une autre ville du Royaume pour un examen, une consultation spécialisée ou un transfert programmé. Ce trajet ne se prépare pas comme une course urbaine : la route est plus longue, les conditions comptent davantage, et il faut poser la question du retour dès le premier appel.",
+    },
+    {
+      type: "p",
+      text: "La demande se construit de la même façon : les deux adresses complètes, le moment souhaité, les contraintes d’accès et la position de la personne. Un aller simple, un aller-retour ou une attente sur place ne représentent pas la même organisation ; dites la formule que vous souhaitez et écoutez ce que l’entreprise peut confirmer.",
+    },
+    {
+      type: "p",
+      text: "Aucun tarif et aucun délai ne sont publiés sur ce site, ni pour la côte, ni pour Tanger, ni pour une autre destination. Les conditions sont dites par téléphone, trajet par trajet, avant le départ.",
+    },
+
+    { type: "h2", text: "Confirmer avant de compter dessus" },
+    {
+      type: "p",
+      text: "La règle est la même pour les trois communes : la demande est étudiée au cas par cas, sans zone garantie. L’entreprise ne promet pas de véhicule disponible à toute heure pour un départ de la côte, et les pages du site ne l’affirment nulle part. Elle dit, au téléphone, si le trajet peut être organisé et à quelles conditions.",
+    },
+    {
+      type: "p",
+      text: "Trois principes en découlent :",
+    },
+    {
+      type: "ol",
+      items: [
+        "L’appel décrit le trajet : départ, destination, moment, accès, position de la personne. Sans ces éléments, la réponse ne peut pas être utile.",
+        "La réponse peut être oui, non, ou une proposition ajustée : un autre créneau, une autre formule. Un refus se dit aussi clairement qu’une acceptation.",
+        "Rien n’est engagé tant que l’entreprise n’a pas confirmé expressément le trajet et ses conditions.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Il ne faut donc pas compter sur une place « réservée d’avance » depuis une page web, ni sur un délai d’arrivée affiché. Le site décrit la démarche ; le téléphone dit ce qui est possible pour votre trajet. Et si un changement survient — heure avancée, porte bloquée, adresse modifiée —, signalez-le par téléphone dès qu’il est connu : une annulation non signalée mobilise un véhicule qui pourrait manquer ailleurs.",
+    },
+
+    img(galleryPhotos.ambulancesFileRue, "fr"),
+    { type: "h2", text: "Demander un transport depuis la côte" },
+    {
+      type: "p",
+      text: "Les trois numéros de l’entreprise répondent à toute heure : +212 667 082 907, +212 539 962 323 et +212 539 965 656. L’adresse, si le trajet part de chez l’entreprise : Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, à Tétouan. L’e-mail tamuda.injad@gmail.com convient pour une question ou un document qui peut attendre. Le formulaire de contact du site prépare un e-mail : il n’enregistre rien et ne réserve aucun trajet.",
+    },
+    {
+      type: "p",
+      text: "Au téléphone, une phrase suffit pour commencer : d’où part la personne (adresse précise à Martil, M'diq ou Fnideq), où elle doit aller, quand, et comment elle voyagera. Le reste se précise au fil de l’échange. Si vous appelez pour quelqu’un d’autre, dites tout de suite que vous n’êtes pas sur place.",
+    },
+    {
+      type: "note",
+      text: "En cas de danger immédiat pour la vie — perte de connaissance, difficulté à respirer, douleur intense, accident —, appelez d’abord le 15 (Protection civile) ou le 141 (SAMU). TAMUDA INJAD est une entreprise privée de transport sanitaire, distincte des secours publics : elle n’est pas un service d’urgence.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services/transport-sanitaire", label: "Transport sanitaire : ce que couvre la prestation" },
+        { to: "/services/intervention-24h", label: "Intervention 24h/24 et 7j/7 : ce qui est annoncé" },
+        { to: "/zone-intervention", label: "Zone d’intervention : ce qui est annoncé" },
+        { to: "/contact", label: "Contacter TAMUDA INJAD" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "Un trajet depuis Martil, M'diq ou Fnideq est-il garanti ?",
+      a: "Non. Toute demande dont le départ ou l’arrivée se situe dans l’une de ces trois communes est étudiée au cas par cas, sans zone garantie. L’entreprise dit au téléphone si le trajet peut être organisé et à quelles conditions.",
+    },
+    {
+      q: "Comment se déroule un trajet vers Tétouan ?",
+      a: "Une fois le trajet confirmé, le véhicule vient chercher la personne à l’adresse indiquée et la dépose à la destination convenue. Décrivez l’adresse exacte, l’établissement et son entrée, le créneau, l’accès au logement et la position de la personne pendant le trajet.",
+    },
+    {
+      q: "Peut-on demander un trajet de Fnideq vers Tanger ?",
+      a: "Un trajet plus long peut être demandé depuis n’importe laquelle des trois communes. Il n’est pas promis à l’avance : l’entreprise confirme s’il peut être organisé, pour quelle date et à quelles conditions. Aucun tarif ni délai n’est publié.",
+    },
+    {
+      q: "Que faire en cas d’urgence à Martil, M'diq ou Fnideq ?",
+      a: "En urgence vitale, appelez le 15 (Protection civile) ou le 141 (SAMU) avant tout autre appel. TAMUDA INJAD est une entreprise privée de transport sanitaire, distincte des secours publics.",
+    },
+  ],
+};
+
+const martilMdiqFnideqAr: BlogContent = {
+  title: "سيارة إسعاف من مرتيل، المضيق أو الفنيدق",
+  seoTitle: "سيارة إسعاف من مرتيل، المضيق أو الفنيدق: كيف تطلبونها",
+  description:
+    "الانطلاق من الساحل نحو تطوان أو نحو وجهة أخرى: ما يجب توضيحه، ولماذا يُؤكَّد توفر كل رحلة عند كل طلب.",
+  publishedAt: "2026-12-18",
+  updatedAt: "2026-12-18",
+  breadcrumb: "سيارة إسعاف من مرتيل، المضيق أو الفنيدق",
+  lead: [
+    "مرتيل والمضيق والفنيدق ثلاث جماعات ساحلية شمال تطوان. منها تنطلق طلبات نقل نحو مستشفى أو موعد طبي أو خروج من مؤسسة صحية أو عودة إلى المنزل. الرحلة ممكنة، لكنها لا تُوعَد مسبقًا: إليكم ما يتغيّر حين يكون الانطلاق من الساحل، وكيف تصفون الطلب لتحصلوا على جواب واضح.",
+    "TAMUDA INJAD تدرس حالة بحالة كل طلب يكون انطلاقه أو وصوله في إحدى هذه الجماعات الثلاث، دون منطقة مضمونة. ما تؤكّده الشركة هو الرحلة المحددة التي تصفونها، في التاريخ الذي تطلبونه. وفي حالة الخطر المباشر على الحياة، تعود الأولوية للطوارئ العمومية: 15 أو 141.",
+  ],
+  blocks: [
+    { type: "h2", text: "ما يتغيّر حين يكون الانطلاق من الساحل" },
+    {
+      type: "p",
+      text: "داخل تطوان، غالبًا ما يكون عنوان الانطلاق ومؤسسة الوصول في المدينة نفسها: الرحلة قصيرة والطلب بسيط. أما من مرتيل أو المضيق أو الفنيدق، فالطريق تُحسب أولًا. السيارة تخرج من تطوان، تصل إلى الساحل، ثم تعود — أو تكمل نحو وجهة أخرى. زمن الطريق هذا جزء مما تقيّمه الشركة حين تجيب على طلب.",
+    },
+    {
+      type: "p",
+      text: "ثلاثة عناصر تزن في هذا التقييم، وهي غالبًا ما ينقص في أول مكالمة:",
+    },
+    {
+      type: "ul",
+      items: [
+        "المسافة الدقيقة بين العنوانين. مرتيل تمتدّ بمحاذاة الشاطئ، والمضيق يمتدّ على الساحل بعد مدينة تطوان، والفنيدق في أقصى الشمال قرب سبتة: فالنقطتان في الجماعة نفسها لا تعطيان الرحلة نفسها.",
+        "الوقت المختار: موعد في أول الصباح، أو خروج من المستشفى في آخر النهار، أو عودة في المساء، لا تُحضَّر بالطريقة نفسها.",
+        "دقّة العنوان: اسم شارع وحده، أو إقامة موسمية، أو شارع فرعي بلا رقم ظاهر، كلها تطيل البحث. وعلامة بارزة قريبة أنفع من شرح مسار.",
+      ],
+    },
+    {
+      type: "p",
+      text: "هذه العناصر ليست شكلية: هي التي تغيّر التوفر والشروط التي يمكن للشركة أن تعلنها. وكلما وُصفت بدقة، كان الجواب أوضح.",
+    },
+
+    img(galleryPhotos.cortege, "ar"),
+    { type: "h2", text: "الرحلة نحو تطوان" },
+    {
+      type: "p",
+      text: "الطلبات من الساحل تتعلّق غالبًا بتطوان: موعد طبي، استشارة، خروج من مؤسسة صحية، عودة إلى المنزل بعد الاستشفاء. والمبدأ هو مبدأ النقل الصحي: السيارة تأتي لتنقل الشخص من العنوان المحدد وتنزله في الوجهة المتفق عليها، بعد تأكيد الرحلة.",
+    },
+    {
+      type: "p",
+      text: "لهذه الرحلة، حضّروا المعلومات التالية قبل الاتصال:",
+    },
+    {
+      type: "ul",
+      items: [
+        "عنوان الانطلاق الدقيق في مرتيل أو المضيق أو الفنيدق، مع الطابق، والمصعد أو الدرج، وعرض الباب، ومكان إيقاف السيارة أمام العمارة.",
+        "الوجهة كاملة في تطوان: اسم المؤسسة، والمصلحة إن كانت معروفة، والمدخل الذي يجب استعماله.",
+        "التاريخ وساعة الموعد والهامش الزمني المرغوب.",
+        "وضعية الشخص خلال الطريق: جالس، مستلقٍ، أو على كرسي متحرك.",
+        "رقم هاتف يمكن الاتصال به عند الانطلاق وعند الوصول.",
+      ],
+    },
+    {
+      type: "p",
+      text: "تفصيلان يتكرران في الطلبات التي تتعثّر لنقص الدقة. الأول مدخل المؤسسة: اسألوا المؤسسة من أي جهة سيدخل الشخص أو سيخرج، لأن نقطة لقاء خاطئة تجعل السيارة تدور في الحي. والثاني العودة: اسألوا من أول مكالمة إن كانت السيارة ستنتظر في المكان أو ستعود لجلب الشخص في الساعة المتفق عليها. الصيغتان موجودتان؛ والشركة تقول أيّهما يمكنها تأكيدها لهذا الموعد.",
+    },
+    {
+      type: "p",
+      text: "وثالثة تزن بالقدر نفسه: المرافقة. إذا كان على قريب أن يسافر مع الشخص، قولوا ذلك من أول مكالمة، لأن مكان المرافق وكيفية المرافقة يُؤكَّدان مع الرحلة. ولا يُفترض شيء مسبقًا: لا وجود شخص ثانٍ في السيارة، ولا طريقة العودة.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/blog/accompagner-proche-transport-sanitaire", label: "مرافقة قريب أثناء النقل الصحي" },
+      ],
+    },
+
+    { type: "h2", text: "نحو طنجة أو مدينة أخرى: رحلة أطول" },
+    {
+      type: "p",
+      text: "ليست كل الطلبات تنتهي في تطوان. من الساحل، قد ترغب أسرة في الوصول إلى مؤسسة بطنجة، أو إلى مدينة أخرى بالمملكة لفحص أو استشارة متخصصة أو تحويل مبرمج. هذه الرحلة لا تُحضَّر مثل تنقّل داخل المدينة: الطريق أطول، والشروط أهم، ويجب طرح سؤال العودة من أول مكالمة.",
+    },
+    {
+      type: "p",
+      text: "الطلب يُبنى بالطريقة نفسها: العنوانان كاملين، والوقت المرغوب، وقيود الولوج، ووضعية الشخص. الذهاب فقط، أو الذهاب والإياب، أو الانتظار في المكان، ليست كلها تنظيمًا واحدًا؛ قولوا الصيغة التي تريدونها واستمعوا إلى ما يمكن للشركة تأكيده.",
+    },
+    {
+      type: "p",
+      text: "لا تُنشر على هذا الموقع أي تعريفة ولا أي مدة، لا من الساحل ولا نحو طنجة ولا نحو أي وجهة أخرى. الشروط تُقال هاتفيًا، رحلة برحلة، قبل الانطلاق.",
+    },
+
+    { type: "h2", text: "التأكيد قبل الاعتماد على الرحلة" },
+    {
+      type: "p",
+      text: "القاعدة واحدة في الجماعات الثلاث: الطلب يُدرس حالة بحالة، دون منطقة مضمونة. الشركة لا تعِد بسيارة متوفرة في كل ساعة لانطلاق من الساحل، ولا تقول صفحات الموقع ذلك. هي تقول، في الهاتف، إن كانت الرحلة ممكنة وبأي شروط.",
+    },
+    {
+      type: "p",
+      text: "ثلاثة مبادئ تترتّب على ذلك:",
+    },
+    {
+      type: "ol",
+      items: [
+        "المكالمة تصف الرحلة: الانطلاق، والوجهة، والوقت، والولوج، ووضعية الشخص. بدون هذه العناصر لا يمكن أن يكون الجواب مفيدًا.",
+        "الجواب قد يكون نعم، أو لا، أو اقتراحًا معدّلًا: وقت آخر، أو صيغة أخرى. والرفض يُقال بوضوح كما يُقال القبول.",
+        "لا شيء يُلزم قبل أن تؤكّد الشركة صراحةً الرحلة وشروطها.",
+      ],
+    },
+    {
+      type: "p",
+      text: "لذلك لا تعتمدوا على مكان «محجوز مسبقًا» من صفحة ويب، ولا على مدة وصول معروضة. الموقع يصف المسار؛ والهاتف يقول ما هو ممكن لرحلتكم. وإذا جدّ تغيير — تقدّم الوقت، أو باب مغلق، أو تغيّر العنوان — فأبلغوا هاتفيًا فور معرفته: فالإلغاء الذي لا يُبلَّغ يشغل سيارة قد تنقص في مكان آخر.",
+    },
+
+    img(galleryPhotos.ambulancesFileRue, "ar"),
+    { type: "h2", text: "طلب نقل من الساحل" },
+    {
+      type: "p",
+      text: "اتصلوا بأحد أرقام الشركة الثلاثة، المتاحة في كل وقت: ‎+212 667 082 907 و‎+212 539 962 323 و‎+212 539 965 656. والعنوان، إن انطلقت الرحلة من مقر الشركة: شارع الحسن الثاني، عمارة متلسي، رقم 2، رياض أوشاك، تطوان. والبريد الإلكتروني tamuda.injad@gmail.com مناسب لسؤال أو وثيقة يمكن أن تنتظر. أما استمارة الاتصال في الموقع فتُعدّ بريدًا إلكترونيًا: لا تحفظ شيئًا ولا تحجز أي رحلة.",
+    },
+    {
+      type: "p",
+      text: "في الهاتف تكفي جملة واحدة للبدء: من أين ينطلق الشخص (عنوان دقيق في مرتيل أو المضيق أو الفنيدق)، وإلى أين، ومتى، وكيف سيسافر. والباقي يتّضح خلال المحادثة. وإذا كنتم تتصلون نيابة عن غيركم، قولوا فورًا إنكم لستم في المكان.",
+    },
+    {
+      type: "note",
+      text: "في حالة خطر مباشر على الحياة — فقدان الوعي، صعوبة في التنفس، ألم شديد، حادثة — اتصلوا أولًا بـ15 (الوقاية المدنية) أو 141 (المساعدة الطبية المستعجلة). TAMUDA INJAD شركة خاصة للنقل الصحي، متميزة عن الطوارئ العمومية: وليست خدمة استعجالية.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/transport-sanitaire", label: "النقل الصحي: ما تشمله الخدمة" },
+        { to: "/ar/services/intervention-24h", label: "التدخل 24 ساعة على 24 و7 أيام في الأسبوع: ما هو معلن" },
+        { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+        { to: "/ar/blog/transport-sanitaire-tetouan-tanger-rabat-casablanca", label: "النقل الصحي بين تطوان وطنجة والرباط والدار البيضاء" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "هل رحلة من مرتيل أو المضيق أو الفنيدق مضمونة؟",
+      a: "لا. كل طلب يكون انطلاقه أو وصوله في إحدى هذه الجماعات الثلاث يُدرس حالة بحالة، دون منطقة مضمونة. والشركة تقول هاتفيًا إن كانت الرحلة ممكنة وبأي شروط.",
+    },
+    {
+      q: "كيف تتم الرحلة نحو تطوان؟",
+      a: "بعد تأكيد الرحلة، تأتي السيارة لتنقل الشخص من العنوان المحدد وتنزله في الوجهة المتفق عليها. صفوا العنوان الدقيق، والمؤسسة ومدخلها، والوقت، والولوج إلى المنزل، ووضعية الشخص خلال الطريق.",
+    },
+    {
+      q: "هل يمكن طلب رحلة من الفنيدق إلى طنجة؟",
+      a: "يمكن طلب رحلة أطول من أي من الجماعات الثلاث. وهي غير مضمونة مسبقًا: الشركة تؤكّد إن كانت ممكنة، ولأي تاريخ وبأي شروط. ولا تُنشر أي تعريفة ولا أي مدة.",
+    },
+    {
+      q: "ماذا نفعل في حالة طارئة بمرتيل أو المضيق أو الفنيدق؟",
+      a: "في حالة الخطر المباشر على الحياة، اتصلوا بـ15 (الوقاية المدنية) أو 141 (المساعدة الطبية المستعجلة) قبل أي اتصال آخر. TAMUDA INJAD شركة خاصة للنقل الصحي، متميزة عن الطوارئ العمومية.",
+    },
+  ],
+};
+
 export const blogArticles: BlogArticle[] = [
   {
     slug: "ambulance-privee-ou-samu",
@@ -2164,6 +2467,11 @@ export const blogArticles: BlogArticle[] = [
     slug: "ambulance-nuit-tetouan",
     fr: ambulanceNuitFr,
     ar: ambulanceNuitAr,
+  },
+  {
+    slug: "ambulance-martil-mdiq-fnideq",
+    fr: martilMdiqFnideqFr,
+    ar: martilMdiqFnideqAr,
   },
 ];
 
