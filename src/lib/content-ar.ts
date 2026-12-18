@@ -781,10 +781,13 @@ export function businessJsonLdAr() {
       streetAddress: "شارع الحسن الثاني، عمارة متلسي، رقم 2، حي رياض وشناك",
       addressLocality: "تطوان",
       addressRegion: "طنجة-تطوان-الحسيمة",
-      postalCode: "93000",
+      // Valeurs transmises par la propriétaire le 18/12/2026 (lot 2.1) :
+      // code postal 93030 (document de correspondance, provenance officielle à confirmer) ;
+      // GPS proposé, point d'entrée de l'immeuble à confirmer.
+      postalCode: "93030",
       addressCountry: "MA",
     },
-    geo: { "@type": "GeoCoordinates", latitude: 35.5685, longitude: -5.3684 },
+    geo: { "@type": "GeoCoordinates", latitude: 35.567056, longitude: -5.370667 },
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",

@@ -866,12 +866,14 @@ export function businessJsonLd() {
       streetAddress: company.street,
       addressLocality: company.city,
       addressRegion: "Tanger-Tétouan-Al Hoceïma",
-      postalCode: "93000",
+      // Valeurs transmises par la propriétaire le 18/12/2026 (lot 2.1) :
+      // code postal 93030 (document de correspondance, provenance officielle à confirmer) ;
+      // GPS proposé, point d'entrée de l'immeuble à confirmer.
+      // Voir docs/validation-metier-phase2.md.
+      postalCode: "93030",
       addressCountry: "MA",
     },
-    // Coordonnées actuelles = centre de Tétouan.
-    // À REMPLACER par le GPS exact de l'immeuble Mtalssi quand l'entreprise le fournit.
-    geo: { "@type": "GeoCoordinates", latitude: 35.5685, longitude: -5.3684 },
+    geo: { "@type": "GeoCoordinates", latitude: 35.567056, longitude: -5.370667 },
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
