@@ -1,6 +1,6 @@
 # Suivi du projet TAMUDA INJAD — document central
 
-Dernière mise à jour : 18 décembre 2026 (14 h 10 UTC / 15 h 10 heure de Paris), PHASE 1 — LOTS A, B et C exécutés ; bilan de phase présenté, validation hamza attendue avant la PHASE 2.
+Dernière mise à jour : 18 décembre 2026 (14 h 20 UTC / 15 h 20 heure de Paris), PHASE 2 — audit SEO local livré, confirmations métier attendues.
 
 Ce document centralise l'état du projet, la feuille de route en 6 phases et les décisions validées. Il ne remplace pas les documents techniques détaillés (index en fin de fichier) mais donne la vue d'ensemble et les points de validation.
 
@@ -19,8 +19,8 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 | Phase | Contenu | Statut |
 | --- | --- | --- |
-| PHASE 1 | Finalisation technique et qualité du site | Terminée sous réserve de validation — LOTS A, B, C exécutés et vérifiés ; variable Vercel `VITE_GROK_EXTENSIONS=0` non posée (accord et accès attendus) ; photos non touchées par choix |
-| PHASE 2 | Validation métier et SEO local | À venir après validation de la phase 1 |
+| PHASE 1 | Finalisation technique et qualité du site | Validée par hamza (18/12) — LOTS A, B, C exécutés et vérifiés ; variable Vercel `VITE_GROK_EXTENSIONS=0` non posée, photos non touchées |
+| PHASE 2 | Validation métier et SEO local | En cours — audit livré le 18/12 ; réponses métier et accès Google attendus avant toute modification |
 | PHASE 3 | Référencement, indexation et analytics | À venir |
 | PHASE 4 | Fonctionnalités, conversion et stratégie éditoriale | À venir |
 | PHASE 5 | Audit global et validation finale avant lancement | À venir |
@@ -91,6 +91,29 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 - **Restant hors exécution** : P2-1 (variable Vercel `VITE_GROK_EXTENSIONS=0`, accord et accès attendus) ; P3-3 (photos, volontairement non touchées).
 - **Prêt pour la PHASE 2** : validation métier et SEO local (villes, libellés, GPS, réseaux, WhatsApp, Google Business Profile).
 
+## PHASE 2 — Validation métier et SEO local
+
+### État vérifié le 18 décembre 2026 (14 h 15 UTC)
+
+- **NAP conforme** : nom `TAMUDA INJAD`, adresse Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan, trois téléphones et `tamuda.injad@gmail.com` identiques sur `/`, `/contact`, `/ar/contact`, `/mentions-legales`, `/a-propos`, `/zone-intervention` et dans le JSON-LD.
+- **JSON-LD** : `LocalBusiness` + `EmergencyService` valide, `areaServed` Tétouan, horaires 24h/24, 5 prestations ; `sameAs` vide (aucun réseau officiel vérifié) ; `geo` = `35.5685, -5.3684` (centre de Tétouan, approximatif) et `postalCode` 93000 à confirmer.
+- **Pages villes** : `/ambulance-martil`, `/ambulance-mdiq`, `/ambulance-fnideq` existent, FR seulement, dans le sitemap, textes prudents (demandes étudiées au cas par cas, sans promesse). **Article 7 non publié** (prérequis : confirmation des villes).
+- **Présence en ligne** : le site n'apparaît pas dans les recherches publiques « TAMUDA INJAD ambulance Tétouan » ni en arabe ; aucune fiche `telecontact.ma` trouvée ; aucune fiche Google Business Profile vérifiable sans compte Google ; des publications Facebook tierces « شركة تمودة إنجاد – تطوان » circulent avec des numéros **06 70 13 28 38** et **06 67 38 60 98** différents des numéros officiels.
+- **WhatsApp** : masqué (`whatsappPhone` vide).
+
+### Points ouverts Phase 2 (détail et brouillons GBP dans le document joint à la conversation)
+
+| ID | Priorité | Point | Action proposée | Statut |
+| --- | --- | --- | --- | --- |
+| M1 | **P1** | Villes Martil/M'diq/Fnideq non confirmées | Réponse ville par ville ; trois scénarios prêts (retrait/redirection des pages, statu quo prudent, ou ouverture) ; article 7 conditionnel | Attente réponse hamza |
+| M2 | **P1** | GPS approximatif et code postal non confirmé | Fournir le repère exact de l'entrée Mtalssi ; mise à jour `geo` et `postalCode` | Attente réponse hamza |
+| M3 | **P1** | Aucune fiche Google Business Profile vérifiée | Création/revendication avec NAP exact, catégories, horaires 24/7, zone Tétouan, description FR/AR, photos réelles, vérification vidéo par hamza | Plan et brouillons prêts ; attente compte Google |
+| M4 | **P1** | Publications Facebook tierces avec des numéros différents | Confirmer les profils officiels ; créer une page officielle si besoin ; renseigner `sameAs` | Attente réponse hamza |
+| M5 | **P2** | Libellés des 5 services et horaires à reconfirmer | Confirmation métier ; changement seulement si écart | Attente réponse hamza |
+| M6 | **P2** | WhatsApp masqué | Afficher seulement si un numéro officiel est confirmé | Attente réponse hamza |
+| M7 | **P2** | Aucune citation/annuaire identifié | Fiche `telecontact.ma` et profils officiels au même NAP, avec accord | Attente réponse hamza |
+| M8 | **P3** | Pages villes sans version arabe ; article 7 non publié | Article 7 FR/AR après réponse M1 ; versions arabes seulement si villes confirmées | Conditionné |
+
 ### Déjà traités les jours précédents (pour mémoire, ne pas refaire)
 
 - Articles 11 et 12 FR/AR publiés et déployés (`1bdb577`, `dcd7ba1`) ; sitemap 47 → 51 URL.
@@ -109,7 +132,8 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 - 17-18 décembre 2026 — Articles 11 et 12 du blog rédigés en FR et AR, publiés en production (`main` `592de8c` → `dcd7ba1`), 51 URL, `check-live` 38/38.
 - 18 décembre 2026 — Réordonnancement du projet : le domaine `tamudainjad.com` devient la PHASE 6, après validation des phases 1 à 5. Le site reste sur `ambulancetamuda.vercel.app`.
-- 18 décembre 2026 — PHASE 1 : audit technique livré (ce document) ; aucune correction exécutée avant validation.
+- 18 décembre 2026 — PHASE 1 validée par hamza ; PHASE 2 lancée : audit SEO local livré, aucune modification effectuée, confirmations métier attendues.
+- 18 décembre 2026 — PHASE 1 : audit technique livré ; aucune correction exécutée avant validation.
 - 18 décembre 2026 — LOT C (vidéo) validé et exécuté : boucle 12 s appliquée, documentation mise à jour, production revérifiée (`40d40e8`).
 - 18 décembre 2026 — LOT C (textes) validé et exécuté : 14 meta descriptions et 1 title raccourcis ; déployé sur `main` (`a6ee879`). Essai vidéo 12 s présenté ; variable Vercel non modifiée.
 - 18 décembre 2026 — LOT B validé et exécuté : redirections directes, favicon, `lastmod` par page, frein de connexion admin, renvoi documentaire ; déployé sur `main` (`84e9d2b`), production revérifiée.
