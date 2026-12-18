@@ -68,3 +68,10 @@ Remarques :
 | `VITE_BING_SITE_VERIFICATION` | `<meta name="msvalidate.01" content="…">` |
 
 Sans variable, aucune balise n'est rendue (`src/lib/site-verification.ts`). Les valeurs sont publiques (elles figurent dans le HTML), jamais inventées.
+
+### Contrôle automatique
+
+`node scripts/check-live.mjs <https://...>` (ou `npm run check:live -- <url>`) vérifie désormais :
+
+- la présence de `<meta name="google-site-verification" content="…">` dans le `<head>` du HTML initial (SSR), une seule balise, format valide ; si `VITE_GOOGLE_SITE_VERIFICATION` est définie dans l'environnement de la commande, la valeur est comparée sans être affichée ;
+- `<meta name="msvalidate.01" content="…">` : unique et valide si présente, exigée et comparée si `VITE_BING_SITE_VERIFICATION` est définie.

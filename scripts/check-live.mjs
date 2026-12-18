@@ -54,6 +54,13 @@ async function main() {
   check("Referrer-Policy présente", Boolean(home.headers.get("referrer-policy")));
   check("page sans vidéo préchargée en tête", !/<link[^>]+as="video"/.test(home.text));
 
+  // 1 bis. Balises de vérification des moteurs, rendues côté serveur (SSR).
+  // La balise Google est exigée (variable Vercel Production + Preview posée) ;
+  // si VITE_GOOGLE_SITE_VERIFICATION / VITE_BING_SITE_VERIFICATION sont définies
+  // dans l'environnement courant, la valeur est comparée sans être affichée.
+  checkVerificationMeta(home.text, "google-site-verification", "VITE_GOOGLE_SITE_VERIFICATION", { required: true });
+  checkVerificationMeta(home.text, "msvalidate.01", "VITE_BING_SITE_VERIFICATION");
+
   // 2. robots.txt et sitemap
   const robots = await get("/robots.txt");
   check("robots.txt répond 200", robots.status === 200);
@@ -138,6 +145,44 @@ async function main() {
 
   console.log(`\n${checks - failures}/${checks} contrôles réussis.`);
   process.exit(failures === 0 ? 0 : 1);
+}
+
+function metaTags(html, name) {
+  return html.match(new RegExp(`<meta\\b[^>]*\\bname=["']${name}["'][^>]*>`, "gi")) ?? [];
+}
+
+function metaContent(tag) {
+  return tag.match(/\bcontent=["']([^"']*)["']/i)?.[1] ?? "";
+}
+
+/**
+ * Contrôle une balise meta de vérification dans le HTML initial (sans JS).
+ * - env définie : présence dans le <head>, unicité et valeur égale (jamais affichée) ;
+ * - sinon, si `required` : présence dans le <head> avec un jeton au format valide ;
+ * - sinon : unique et valide si présente (aucune exigence de présence).
+ */
+function checkVerificationMeta(html, name, envName, { required = false } = {}) {
+  const head = html.split(/<\/head>/i)[0] ?? html;
+  const inHead = metaTags(head, name);
+  const all = metaTags(html, name);
+  const content = inHead.length === 1 ? metaContent(inHead[0]) : "";
+  const valid = /^[A-Za-z0-9._-]{10,100}$/.test(content);
+  const expected = (process.env[envName] ?? "").trim();
+  if (expected) {
+    const ok = all.length === 1 && inHead.length === 1 && content === expected;
+    const detail = ok ? "" : all.length === 0 ? "absente" : inHead.length !== 1 ? `${inHead.length} balise(s) dans le head` : "valeur différente";
+    check(`balise ${name} présente dans le head SSR et conforme à ${envName}`, ok, detail);
+  } else if (required) {
+    const ok = all.length === 1 && inHead.length === 1 && valid;
+    const detail = ok ? "" : all.length === 0 ? "absente" : !valid ? "format invalide" : `${all.length} balise(s)`;
+    check(`balise ${name} présente dans le head SSR`, ok, detail);
+  } else {
+    check(
+      `balise ${name} : unique et valide si présente`,
+      all.length <= 1 && (all.length === 0 || (inHead.length === 1 && valid)),
+      all.length === 0 ? "absente" : "présente",
+    );
+  }
 }
 
 function jsonLdBlocks(html) {
