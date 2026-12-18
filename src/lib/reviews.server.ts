@@ -5,6 +5,7 @@
 import { createHash, randomUUID, timingSafeEqual } from "node:crypto";
 import { SignJWT, jwtVerify } from "jose";
 import { dbSource, getSql } from "@/lib/db";
+import { createAttemptLimiter } from "@/lib/login-rate-limit";
 import {
   REVIEW_RATE_LIMIT_PER_HOUR,
   checkReviewContent,
@@ -17,6 +18,7 @@ import {
 } from "@/lib/reviews";
 
 const ADMIN_SESSION_HOURS = 12;
+const adminLoginLimiter = createAttemptLimiter();
 
 /** Jeton d'administration, fourni par variable d'environnement uniquement. */
 function adminToken(): string | null {
@@ -166,9 +168,14 @@ export async function submitReview(
 export async function adminLogin(password: string): Promise<{ ok: boolean; code?: string }> {
   const token = adminToken();
   if (!token) return { ok: false, code: "admin_not_configured" };
+  if (adminLoginLimiter.isLocked()) return { ok: false, code: "rate_limited" };
   const given = createHash("sha256").update(password ?? "").digest();
   const expected = createHash("sha256").update(token).digest();
-  if (!timingSafeEqual(given, expected)) return { ok: false, code: "invalid_credentials" };
+  if (!timingSafeEqual(given, expected)) {
+    adminLoginLimiter.recordFailure();
+    return { ok: false, code: "invalid_credentials" };
+  }
+  adminLoginLimiter.recordSuccess();
   return { ok: true };
 }
 

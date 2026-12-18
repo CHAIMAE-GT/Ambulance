@@ -124,7 +124,15 @@ export function renderSitemap(siteUrl, paths = sitemapPaths) {
     throw new TypeError("Sitemap paths must be unique absolute paths.");
   }
 
-  const lastmod = new Date().toISOString().slice(0, 10);
+  const buildDate = new Date().toISOString().slice(0, 10);
+  // Date de dernière modification réelle déclarée dans seo-pages.json (pas la
+  // date du build) ; une page sans date retombe sur la date du jour.
+  const lastmodFor = (path) => {
+    const declared = seoPages.lastmod?.[path];
+    return typeof declared === "string" && /^\d{4}-\d{2}-\d{2}$/.test(declared)
+      ? declared
+      : buildDate;
+  };
   const changefreqFor = (path) => seoPages.changefreq[path] ?? "monthly";
   const priorityFor = (path) => seoPages.priority[path] ?? "0.5";
 
@@ -135,7 +143,7 @@ export function renderSitemap(siteUrl, paths = sitemapPaths) {
           const lines = [
             "  <url>",
             `    <loc>${origin}${path}</loc>`,
-            `    <lastmod>${lastmod}</lastmod>`,
+            `    <lastmod>${lastmodFor(path)}</lastmod>`,
             `    <changefreq>${changefreqFor(path)}</changefreq>`,
             `    <priority>${priorityFor(path)}</priority>`,
             ...(alternates

@@ -57,7 +57,9 @@ function AdminAvisPage() {
       setError(
         result.code === "admin_not_configured"
           ? "Le jeton d’administration n’est pas configuré sur ce déploiement (REVIEWS_ADMIN_TOKEN)."
-          : "Mot de passe refusé.",
+          : result.code === "rate_limited"
+            ? "Trop de tentatives. Réessayez dans quelques instants."
+            : "Mot de passe refusé.",
       );
       return;
     }

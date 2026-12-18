@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 import {
   alternatesFor,
@@ -34,6 +35,15 @@ test("sitemap lists every real page with a lastmod date", () => {
   assert.equal((sitemap.match(/<loc>/g) ?? []).length, sitemapPaths.length);
   assert.ok(sitemapPaths.every((path) => sitemap.includes(`<loc>https://example.test${path}</loc>`)));
   assert.match(sitemap, /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
+});
+
+test("sitemap uses the declared lastmod per page and a fallback for new pages", () => {
+  const pages = JSON.parse(readFileSync(new URL("../seo-pages.json", import.meta.url), "utf8"));
+  assert.ok(sitemapPaths.every((path) => /^\d{4}-\d{2}-\d{2}$/.test(pages.lastmod?.[path] ?? "")));
+  const sitemap = renderSitemap("https://example.test");
+  assert.ok(sitemap.includes(`<lastmod>${pages.lastmod["/"]}</lastmod>`));
+  const fallback = renderSitemap("https://example.test", ["/page-nouvelle"]);
+  assert.match(fallback, /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
 });
 
 test("llms.txt gets one site URL and no domain placeholder", () => {

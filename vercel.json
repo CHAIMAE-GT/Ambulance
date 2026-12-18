@@ -28,8 +28,18 @@
       "statusCode": 301
     },
     {
+      "source": "/temoignages/",
+      "destination": "/avis",
+      "statusCode": 301
+    },
+    {
       "source": "/temoignages",
       "destination": "/avis",
+      "statusCode": 301
+    },
+    {
+      "source": "/tarifs-devis/",
+      "destination": "/contact",
       "statusCode": 301
     },
     {
@@ -38,7 +48,17 @@
       "statusCode": 301
     },
     {
+      "source": "/AR/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
       "source": "/AR",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/Ar/",
       "destination": "/ar",
       "statusCode": 301
     },
@@ -48,8 +68,18 @@
       "statusCode": 301
     },
     {
+      "source": "/aR/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
       "source": "/aR",
       "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/favicon.ico",
+      "destination": "/favicon.svg",
       "statusCode": 301
     },
     {
