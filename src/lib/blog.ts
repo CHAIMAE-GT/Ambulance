@@ -2528,6 +2528,7 @@ const ambulancePriveeTetouanFr: BlogContent = {
       items: [
         { to: "/services/transport-sanitaire", label: "Transport sanitaire à Tétouan : la prestation" },
         { to: "/services/accompagnement-medical", label: "Accompagnement médical : ce qui est proposé" },
+        { to: "/blog/transport-rendez-vous-medical-tetouan", label: "Transport sanitaire pour un rendez-vous médical à Tétouan" },
         { to: "/contact", label: "Contacter TAMUDA INJAD" },
       ],
     },
@@ -2693,6 +2694,7 @@ const ambulancePriveeTetouanAr: BlogContent = {
       items: [
         { to: "/ar/services/transport-sanitaire", label: "النقل الصحي بتطوان: الخدمة" },
         { to: "/ar/services/accompagnement-medical", label: "المرافقة الطبية: ما هو مقترح" },
+        { to: "/ar/blog/transport-rendez-vous-medical-tetouan", label: "النقل الصحي لحضور موعد طبي في تطوان" },
         { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
       ],
     },
