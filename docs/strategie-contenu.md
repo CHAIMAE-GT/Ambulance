@@ -10,7 +10,7 @@ Requêtes visées, telles qu'un habitant de Tétouan les tape. Trois familles : 
 | --- | --- | --- | --- | --- |
 | 1 | ambulance Tétouan | commerciale locale | `/` | déjà en place |
 | 2 | transport sanitaire Tétouan | commerciale locale | `/services/transport-sanitaire` | déjà en place |
-| 3 | ambulance privée Tétouan | commerciale | `/` + article dédié | article à produire |
+| 3 | ambulance privée Tétouan | commerciale | `/` + article 13 | article 13 publié le 18/12/2026 (`/blog/ambulance-privee-tetouan`, `/ar/blog/ambulance-privee-tetouan`) |
 | 4 | ambulance 24h/24 Tétouan | commerciale urgente | `/services/intervention-24h` | déjà en place |
 | 5 | transfert hospitalier Tétouan | commerciale | `/services/transfert-hospitalier` | déjà en place |
 | 6 | ambulance Martil / M'diq / Fnideq | commerciale locale | pages villes + article 7 | pages prudentes ; demande étudiée au cas par cas (confirmé le 18/12) |
@@ -39,8 +39,9 @@ Requêtes secondaires à intégrer naturellement dans les articles : « comment 
 | 11 | Transporter un parent âgé à Tétouan sans voiture adaptée | `/blog/transport-personne-agee-tetouan` | `/ar/blog/transport-personne-agee-tetouan` | 17 décembre 2026 |
 | 12 | Ambulance de nuit à Tétouan : comment joindre l'entreprise | `/blog/ambulance-nuit-tetouan` | `/ar/blog/ambulance-nuit-tetouan` | 17 décembre 2026 |
 | 7 | Ambulance depuis Martil, M'diq ou Fnideq : comment demander | `/blog/ambulance-martil-mdiq-fnideq` | `/ar/blog/ambulance-martil-mdiq-fnideq` | 18 décembre 2026 |
+| 13 | Ambulance privée à Tétouan : comment demander un transport sanitaire | `/blog/ambulance-privee-tetouan` | `/ar/blog/ambulance-privee-tetouan` | 18 décembre 2026 |
 
-Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les 12 articles du calendrier sont publiés : l'article 7 est sorti le 18 décembre 2026 après la confirmation que les demandes pour Martil, M'diq et Fnideq sont étudiées au cas par cas, sans zone garantie.
+Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les 12 articles du calendrier sont publiés : l'article 7 est sorti le 18 décembre 2026 après la confirmation que les demandes pour Martil, M'diq et Fnideq sont étudiées au cas par cas, sans zone garantie. L'article 13 (hors calendrier initial, plan de suivi 30 jours) est publié le 18 décembre 2026.
 
 ## 3. Calendrier éditorial — 12 articles
 
@@ -168,6 +169,16 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Structure** : H2 « Ce qui est annoncé : 24h/24, 7j/7 » ; H2 « Ce qu'il faut avoir sous la main » ; H2 « Ce que l'appel ne garantit pas » ; H2 « Si c'est vital : 15 ou 141 ».
 - **Liens internes** : `/services/intervention-24h`, `/contact`, `/services/urgences-secours`
 - **Arabe** : `سيارة إسعاف ليلاً بتطوان`
+
+### Article 13 — Ambulance privée à Tétouan : comment demander un transport sanitaire — **publié**
+
+- **Mot-clé principal** : ambulance privée Tétouan
+- **Intention** : commerciale
+- **Title SEO** : Ambulance privée à Tétouan : comment demander un transport
+- **Meta** : Ambulance privée à Tétouan : ce que recouvre le terme, quand appeler le 15 ou le 141, et les informations à préparer pour demander un transport sanitaire.
+- **Structure** : H2 « « Ambulance privée » à Tétouan : de quoi parle-t-on ? » ; H2 « Avant tout : ambulance privée, SAMU ou Protection civile ? » ; H2 « Dans quels cas demander une ambulance privée à Tétouan ? » ; H2 « Ce que TAMUDA INJAD publie — et ce qu'elle ne publie pas » ; H2 « Comment faire la demande, étape par étape » ; H2 « Que demander avant de réserver ? » ; H2 « Si quelque chose change, prévenez l'entreprise ».
+- **Liens internes** : `/services/transport-sanitaire`, `/services/accompagnement-medical`, `/services/urgences-secours`, `/blog/ambulance-privee-ou-samu`, `/contact`
+- **Arabe** : `سيارة إسعاف خاصة بتطوان: كيف تطلبون النقل الصحي؟`
 
 ## 4. Règles de rédaction (non négociables)
 

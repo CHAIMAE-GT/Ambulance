@@ -92,6 +92,10 @@
     {
       "fr": "/blog/ambulance-martil-mdiq-fnideq",
       "ar": "/ar/blog/ambulance-martil-mdiq-fnideq"
+    },
+    {
+      "fr": "/blog/ambulance-privee-tetouan",
+      "ar": "/ar/blog/ambulance-privee-tetouan"
     }
   ],
   "frOnly": [
@@ -117,6 +121,7 @@
     "/ar/blog/ambulance-martil-mdiq-fnideq": "2026-12-18",
     "/ar/blog/ambulance-nuit-tetouan": "2026-12-17",
     "/ar/blog/ambulance-privee-ou-samu": "2026-12-17",
+    "/ar/blog/ambulance-privee-tetouan": "2026-12-18",
     "/ar/blog/facture-transport-sanitaire": "2026-12-17",
     "/ar/blog/numeros-urgence-maroc": "2026-12-17",
     "/ar/blog/organiser-transport-sanitaire-tetouan": "2026-12-17",
@@ -139,6 +144,7 @@
     "/blog/ambulance-martil-mdiq-fnideq": "2026-12-18",
     "/blog/ambulance-nuit-tetouan": "2026-12-17",
     "/blog/ambulance-privee-ou-samu": "2026-12-17",
+    "/blog/ambulance-privee-tetouan": "2026-12-18",
     "/blog/facture-transport-sanitaire": "2026-12-17",
     "/blog/numeros-urgence-maroc": "2026-12-17",
     "/blog/organiser-transport-sanitaire-tetouan": "2026-12-17",

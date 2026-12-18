@@ -2399,6 +2399,336 @@ const martilMdiqFnideqAr: BlogContent = {
   ],
 };
 
+const ambulancePriveeTetouanFr: BlogContent = {
+  title: "Ambulance privée à Tétouan : comment demander un transport sanitaire",
+  seoTitle: "Ambulance privée à Tétouan : comment demander un transport",
+  description:
+    "Ambulance privée à Tétouan : ce que recouvre le terme, quand appeler le 15 ou le 141, et les informations à préparer pour demander un transport sanitaire.",
+  publishedAt: "2026-12-18",
+  updatedAt: "2026-12-18",
+  breadcrumb: "Ambulance privée à Tétouan",
+  lead: [
+    "Vous cherchez une ambulance privée à Tétouan pour sortir un proche de l’hôpital, préparer un transfert entre deux établissements ou assurer un rendez-vous médical. Le mot « privé » ne dit pas tout : il faut d’abord savoir à quel circuit on a affaire, puis préparer une demande claire.",
+    "TAMUDA INJAD est une entreprise privée de transport sanitaire à Tétouan. Voici ce qu’elle annonce, ce qui relève des secours publics, et comment faire une demande sans perdre de temps.",
+  ],
+  blocks: [
+    { type: "h2", text: "« Ambulance privée » à Tétouan : de quoi parle-t-on ?" },
+    {
+      type: "p",
+      text: "Une ambulance privée est le véhicule d’une entreprise, distinct des services publics d’urgence. À Tétouan, TAMUDA INJAD se présente comme une entreprise de transport sanitaire : elle annonce cinq prestations — transport sanitaire, intervention 24h/24 – 7j/7, accompagnement médical, transfert hospitalier, urgences et secours — et un accueil téléphonique à toute heure, sept jours sur sept.",
+    },
+    {
+      type: "p",
+      text: "Le mot « privée » ne veut pas dire « hors organisation » : il indique que le trajet est organisé par une entreprise, selon les conditions confirmées à l’appel. Pour une urgence vitale, ce ne sont pas ces lignes qu’il faut composer en premier : voir plus bas.",
+    },
+    {
+      type: "p",
+      text: "L’entreprise publie trois numéros — +212 667 082 907, +212 539 962 323 et +212 539 965 656 —, une adresse, Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030, et l’e-mail tamuda.injad@gmail.com.",
+    },
+
+    img(galleryPhotos.ambulanceAgence, "fr"),
+    { type: "h2", text: "Avant tout : ambulance privée, SAMU ou Protection civile ?" },
+    {
+      type: "p",
+      text: "La première question à se poser n’est pas « quelle entreprise appeler ? » mais « à qui revient ce trajet ? ». En cas de danger immédiat pour la vie — malaise grave, difficulté à respirer, accident, douleur intense —, les numéros à composer en premier sont le 15 (Protection civile) et le 141 (SAMU). Ces services régulent l’urgence vitale.",
+    },
+    {
+      type: "p",
+      text: "L’ambulance privée intervient pour l’organisation : sortie d’hôpital, transfert entre deux établissements, transport vers un rendez-vous ou un centre de dialyse, trajet d’une personne qui ne peut plus prendre un taxi. Si vous hésitez entre les deux circuits, appelez d’abord le 15 ou le 141 ; l’article « Ambulance privée ou SAMU : qui appeler, quand ? » reprend le détail.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services/urgences-secours", label: "Urgences et secours : le cadre d’intervention" },
+        { to: "/blog/ambulance-privee-ou-samu", label: "Ambulance privée ou SAMU : qui appeler, quand ?" },
+      ],
+    },
+
+    { type: "h2", text: "Dans quels cas demander une ambulance privée à Tétouan ?" },
+    {
+      type: "ul",
+      items: [
+        "Une sortie d’hôpital : le retour à domicile après une hospitalisation, quand la personne ne peut pas voyager assise dans une voiture ordinaire.",
+        "Un transfert hospitalier : un déplacement entre deux établissements de santé, programmé par les équipes ou la famille.",
+        "Un rendez-vous médical ou des séances régulières, comme la dialyse, quand les allers-retours ne peuvent pas se faire autrement.",
+        "Le transport d’une personne âgée ou alitée, sans voiture adaptée à domicile.",
+        "Un trajet avec un accompagnant, quand la présence d’un proche est nécessaire pendant le voyage.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Pour un départ de Martil, M’diq ou Fnideq, l’entreprise étudie la demande au cas par cas : aucune zone n’est garantie au-delà de Tétouan. Le mieux est de poser la question à l’appel.",
+    },
+
+    { type: "h2", text: "Ce que TAMUDA INJAD publie — et ce qu’elle ne publie pas" },
+    {
+      type: "p",
+      text: "Le site de l’entreprise annonce une présence téléphonique 24h/24 et 7j/7, trois numéros, une adresse à Tétouan et cinq prestations. Il précise que la disponibilité d’un véhicule et le tarif sont confirmés par téléphone avant le départ.",
+    },
+    {
+      type: "p",
+      text: "Il ne publie ni tarif, ni délai d’intervention, ni liste d’équipements, ni certification, ni convention ou prise en charge. Ces informations ne sont pas affirmées tant qu’elles ne sont pas confirmées. En pratique, la question se pose directement à l’appel, pour le trajet précis que vous demandez.",
+    },
+
+    img(galleryPhotos.equipe, "fr"),
+    { type: "h2", text: "Comment faire la demande, étape par étape" },
+    {
+      type: "p",
+      text: "Le canal prévu pour une demande qui ne peut pas attendre est le téléphone. Le formulaire de contact du site prépare un e-mail vers l’entreprise : il n’enregistre rien sur le site, n’est pas relevé en temps réel et ne réserve aucun trajet.",
+    },
+    {
+      type: "ol",
+      items: [
+        "Appelez l’un des trois numéros (+212 667 082 907, +212 539 962 323, +212 539 965 656). Si une ligne ne répond pas, essayez la suivante.",
+        "Dites le point de départ exact : adresse, immeuble, numéro, étage, porte, et un repère si la rue est peu connue.",
+        "Dites la destination : nom exact de l’établissement, entrée, service ou étage.",
+        "Précisez la date et le créneau souhaités, en distinguant une heure fixe (rendez-vous) d’une plage approximative.",
+        "Décrivez l’accès et la position de la personne : ascenseur ou escalier, largeur de porte, place devant l’immeuble ; assise, allongée, en fauteuil roulant.",
+        "Donnez un numéro joignable pendant l’appel et le trajet, et le nom de la personne qui ouvrira ou recevra le véhicule.",
+        "Écoutez la réponse et faites confirmer ce qui est retenu : heure, adresse, destination, conditions.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Aucun diagnostic, aucun résultat d’examen, aucun nom de traitement n’est nécessaire pour organiser le trajet. Ce qui compte, c’est la contrainte pratique du transport — comment la personne voyagera — et non ce qu’a dit le médecin.",
+    },
+    {
+      type: "p",
+      text: "Si vous appelez pour une sortie d’hôpital, demandez aussi à l’établissement par quelle entrée la sortie se fera : certains accès sont fermés à certaines heures. C’est une information de l’établissement, pas du site.",
+    },
+
+    { type: "h2", text: "Que demander avant de réserver ?" },
+    { type: "p", text: "Quelques questions, à poser avant de raccrocher, évitent les malentendus :" },
+    {
+      type: "ul",
+      items: [
+        "L’heure et le lieu de prise en charge sont-ils confirmés pour ce trajet ?",
+        "Le véhicule peut-il prendre la personne dans la position décrite (assise, allongée, fauteuil) ?",
+        "Quel est le prix ou la condition indiquée pour ce trajet ? Le site n’en publie aucun : la réponse est donnée à l’appel.",
+        "Le départ ou l’arrivée est-il dans une commune autre que Tétouan ? Si oui, la demande est étudiée au cas par cas.",
+        "Que faire si l’heure d’un rendez-vous change ou si la sortie d’hôpital est avancée ?",
+      ],
+    },
+    {
+      type: "p",
+      text: "Demandez aussi s’il y a une information à donner à l’entrée de l’établissement ou un document à préparer côté transport. Chaque établissement a sa propre procédure : l’entreprise vous dira ce qu’elle attend.",
+    },
+
+    { type: "h2", text: "Si quelque chose change, prévenez l’entreprise" },
+    {
+      type: "p",
+      text: "La sortie est avancée, la personne est finalement prête, l’adresse de dépôt n’est plus la même : rappelez l’entreprise pour le dire. Une annulation non signalée mobilise un véhicule qui pourrait manquer ailleurs, et une heure non confirmée ne réserve rien.",
+    },
+    {
+      type: "p",
+      text: "Si un proche vient vous remplacer pour accueillir le véhicule, transmettez le nom et le numéro de la personne qui sera sur place.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services/transport-sanitaire", label: "Transport sanitaire à Tétouan : la prestation" },
+        { to: "/services/accompagnement-medical", label: "Accompagnement médical : ce qui est proposé" },
+        { to: "/contact", label: "Contacter TAMUDA INJAD" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "Une ambulance privée peut-elle venir la nuit à Tétouan ?",
+      a: "L’entreprise annonce des numéros joignables 24h/24 et 7j/7, week-ends et jours fériés compris. En pratique, appelez l’un des trois numéros : la disponibilité pour ce trajet précis est dite au téléphone. Aucun délai n’est garanti sur le site.",
+    },
+    {
+      q: "Combien coûte une ambulance privée à Tétouan ?",
+      a: "Le site ne publie aucun tarif. Les conditions sont confirmées par téléphone avant le départ, pour le trajet demandé.",
+    },
+    {
+      q: "Quelle est la différence avec le SAMU ?",
+      a: "Le 15 (Protection civile) et le 141 (SAMU) régulent l’urgence vitale. Une ambulance privée organise un transport : sortie d’hôpital, transfert, rendez-vous. En cas de danger immédiat, appelez d’abord le 15 ou le 141.",
+    },
+    {
+      q: "L’entreprise se déplace-t-elle à Martil, M’diq ou Fnideq ?",
+      a: "Les demandes au départ ou à destination de ces communes sont étudiées au cas par cas, sans zone garantie. Posez la question à l’appel.",
+    },
+    {
+      q: "Faut-il transmettre un diagnostic ou une ordonnance ?",
+      a: "Non. Décrivez seulement la contrainte de transport (assise, allongée, fauteuil, accès). Ne transmettez ni diagnostic, ni résultat, ni traitement.",
+    },
+    {
+      q: "Comment réserver un transport pour une sortie d’hôpital ?",
+      a: "Appelez dès que l’heure de sortie est connue, même approximative, avec l’entrée de l’établissement et l’adresse de retour. La disponibilité est confirmée pour ce créneau-là.",
+    },
+    {
+      q: "Le formulaire de contact réserve-t-il un trajet ?",
+      a: "Non. Il prépare un e-mail vers tamuda.injad@gmail.com ; il n’est pas relevé en temps réel et ne réserve rien. Pour une demande urgente ou le jour même, appelez.",
+    },
+  ],
+};
+
+const ambulancePriveeTetouanAr: BlogContent = {
+  title: "سيارة إسعاف خاصة بتطوان: كيف تطلبون النقل الصحي؟",
+  seoTitle: "سيارة إسعاف خاصة بتطوان: كيف تطلبون النقل الصحي؟",
+  description:
+    "سيارة إسعاف خاصة بتطوان: ما يعنيه المصطلح، ومتى تتصلون بالرقم 15 أو 141، والمعلومات التي تُحضّرونها لطلب نقل صحي.",
+  publishedAt: "2026-12-18",
+  updatedAt: "2026-12-18",
+  breadcrumb: "سيارة إسعاف خاصة بتطوان",
+  lead: [
+    "تبحثون عن سيارة إسعاف خاصة بتطوان لنقل قريب لكم من المستشفى، أو لتنظيم نقل بين مؤسستين، أو لموعد طبي. كلمة «خاصة» لا تكفي وحدها: من المفيد أولًا أن نعرف إلى أي مسار يتعلق الأمر، ثم نُحضّر طلبًا واضحًا.",
+    "TAMUDA INJAD شركة خاصة للنقل الصحي بتطوان. هذا ما تعلنه الشركة، وما يخصّ خدمات الطوارئ العمومية، وكيف تُقدّمون الطلب دون تضييع الوقت.",
+  ],
+  blocks: [
+    { type: "h2", text: "«سيارة إسعاف خاصة» بتطوان: ما المقصود؟" },
+    {
+      type: "p",
+      text: "سيارة الإسعاف الخاصة هي مركبة تتبع شركة، تختلف عن خدمات الطوارئ العمومية. بتطوان، تُعرّف TAMUDA INJAD نفسها بأنها شركة للنقل الصحي: تعلن خمس خدمات — النقل الصحي، والتدخل 24 ساعة على 24 طوال 7 أيام في الأسبوع، والمرافقة الطبية، والنقل بين المؤسسات الاستشفائية، والحالات الطارئة والإنقاذ — واستقبالًا هاتفيًا في كل وقت، سبعة أيام في الأسبوع.",
+    },
+    {
+      type: "p",
+      text: "«خاصة» لا تعني «دون تنظيم»: تعني أن الرحلة تنظّمها شركة وفق الشروط التي تُؤكَّد في المكالمة. وفي حالة الخطر المباشر على الحياة، ليست هذه الأرقام أول ما يُطلب: انظروا أدناه.",
+    },
+    {
+      type: "p",
+      text: "تعلن الشركة ثلاثة أرقام — ‎+212 667 082 907 و‎+212 539 962 323 و‎+212 539 965 656 — وعنوانًا: شارع الحسن الثاني، عمارة متلسي، رقم 2، رياض أوشاك، تطوان 93030، وبريدًا إلكترونيًا: tamuda.injad@gmail.com.",
+    },
+
+    img(galleryPhotos.ambulanceAgence, "ar"),
+    { type: "h2", text: "قبل كل شيء: سيارة إسعاف خاصة أم SAMU أم الوقاية المدنية؟" },
+    {
+      type: "p",
+      text: "السؤال الأول ليس «أي شركة نتصل؟» بل «لمن تعود هذه الرحلة؟». في حالة الخطر المباشر على الحياة — إغماء خطير، صعوبة في التنفس، حادثة، ألم شديد — الرقمان اللذان يُطلبان أولًا هما 15 (الوقاية المدنية) و141 (المساعدة الطبية المستعجلة). هاتان الخدمتان تنظّمان الاستعجال على الحياة.",
+    },
+    {
+      type: "p",
+      text: "أما سيارة الإسعاف الخاصة فتدخل في التنظيم: الخروج من المستشفى، النقل بين مؤسستين، النقل إلى موعد طبي أو إلى مركز غسيل الكلى، أو رحلة شخص لم يعد قادرًا على أخذ سيارة أجرة. وإذا تردّدتم بين المسارين، اتصلوا أولًا بـ15 أو 141؛ ومقال «سيارة إسعاف خاصة أم SAMU: من تتصلون به؟» يفصّل الفرق.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/urgences-secours", label: "الطوارئ والإنقاذ: إطار التدخل" },
+        { to: "/ar/blog/ambulance-privee-ou-samu", label: "سيارة إسعاف خاصة أم SAMU: من تتصلون به؟" },
+      ],
+    },
+
+    { type: "h2", text: "متى تطلبون سيارة إسعاف خاصة بتطوان؟" },
+    {
+      type: "ul",
+      items: [
+        "خروج من المستشفى: العودة إلى المنزل بعد الإقامة، حين لا يستطيع الشخص السفر جالسًا في سيارة عادية.",
+        "نقل بين مؤسستين استشفائيتين: انتقال مبرمج بين مؤسستين، تنظّمه الفرق أو الأسرة.",
+        "موعد طبي أو جلسات منتظمة، مثل غسيل الكلى، حين لا يمكن تنظيم الذهاب والإياب بطريقة أخرى.",
+        "نقل شخص مسنّ أو طريح الفراش، دون سيارة مهيأة في المنزل.",
+        "رحلة بصحبة مرافق، حين يكون حضور قريب ضروريًا خلال الطريق.",
+      ],
+    },
+    {
+      type: "p",
+      text: "أما الانطلاق من مرتيل أو المضيق أو الفنيدق، فكل طلب يُدرس حالة بحالة: لا توجد منطقة مضمونة خارج تطوان. الأفضل طرح السؤال في المكالمة.",
+    },
+
+    { type: "h2", text: "ما تعلنه TAMUDA INJAD وما لا تعلنه" },
+    {
+      type: "p",
+      text: "يعلن الموقع استقبالًا هاتفيًا 24 ساعة على 24 و7 أيام في الأسبوع، وثلاثة أرقام، وعنوانًا بتطوان، وخمس خدمات. ويوضح أن توفر سيارة والتعريفة يُؤكَّدان هاتفيًا قبل الانطلاق.",
+    },
+    {
+      type: "p",
+      text: "ولا ينشر الموقع تعريفة، ولا مدة تدخل، ولا قائمة تجهيزات، ولا شهادة، ولا اتفاقية أو تغطية. هذه المعلومات لا تُعلن إلا بعد تأكيدها. وعمليًا، تُطرح هذه الأسئلة مباشرة في المكالمة، للرحلة التي تطلبونها بالتحديد.",
+    },
+
+    img(galleryPhotos.equipe, "ar"),
+    { type: "h2", text: "كيف تُقدّمون الطلب، خطوة بخطوة" },
+    {
+      type: "p",
+      text: "القناة المخصصة للطلب الذي لا يحتمل الانتظار هي الهاتف. استمارة الاتصال في الموقع تُعدّ بريدًا إلكترونيًا نحو الشركة: لا تسجّل شيئًا في الموقع، ولا تُقرأ في الوقت الحقيقي، ولا تحجز أي رحلة.",
+    },
+    {
+      type: "ol",
+      items: [
+        "اتصلوا بأحد الأرقام الثلاثة (‎+212 667 082 907، ‎+212 539 962 323، ‎+212 539 965 656). وإذا لم يجب أحد على خط، جرّبوا التالي.",
+        "قولوا نقطة الانطلاق بدقة: العنوان، العمارة، الرقم، الطابق، الباب، مع علامة إن كان الشارع قليل الشهرة.",
+        "قولوا الوجهة: الاسم الدقيق للمؤسسة، المدخل، المصلحة أو الطابق.",
+        "حدّدوا التاريخ والفترة المطلوبة، مع التمييز بين ساعة ثابتة (موعد) وفترة تقريبية.",
+        "صفوا الولوج ووضعية الشخص: مصعد أم درج، عرض الباب، مكان أمام العمارة؛ جالس، مستلقٍ، على كرسي متحرك.",
+        "أعطوا رقمًا يمكن الاتصال به أثناء المكالمة والطريق، واسم الشخص الذي سيفتح أو سيستقبل السيارة.",
+        "استمعوا إلى الجواب واطلبوا تأكيد ما تقرّر: الساعة، العنوان، الوجهة، الشروط.",
+      ],
+    },
+    {
+      type: "p",
+      text: "لا حاجة إلى تشخيص ولا إلى نتيجة فحص ولا إلى اسم دواء لتنظيم الرحلة. المهم هو القيد العملي للنقل — كيف سيسافر الشخص — لا ما قاله الطبيب.",
+    },
+    {
+      type: "p",
+      text: "إذا كان الاتصال من أجل الخروج من المستشفى، اسألوا المؤسسة أيضًا من أي مدخل سيتم الخروج: بعض المنافذ تُغلق في بعض الساعات. المعلومة تعطيها المؤسسة، لا الموقع.",
+    },
+
+    { type: "h2", text: "ماذا تسألون قبل الحجز؟" },
+    { type: "p", text: "بضعة أسئلة تُطرحونها قبل إنهاء المكالمة تجنّب سوء الفهم:" },
+    {
+      type: "ul",
+      items: [
+        "هل الساعة ومكان الاستقبال مؤكدان لهذه الرحلة؟",
+        "هل يمكن للسيارة استقبال الشخص في الوضعية الموصوفة (جالسًا، مستلقيًا، على كرسي متحرك)؟",
+        "ما هو الثمن أو الشرط المعلن لهذه الرحلة؟ الموقع لا ينشر أي تعريفة: الجواب يُعطى في المكالمة.",
+        "هل الانطلاق أو الوصول في جماعة أخرى غير تطوان؟ إذا كان الأمر كذلك، يُدرس الطلب حالة بحالة.",
+        "ماذا نفعل إذا تغيّرت ساعة الموعد أو تقدّم الخروج من المستشفى؟",
+      ],
+    },
+    {
+      type: "p",
+      text: "اسألوا أيضًا إن كانت هناك معلومة يجب تقديمها عند مدخل المؤسسة أو وثيقة يجب تحضيرها من جهة النقل. لكل مؤسسة إجراءاتها: الشركة ستقول لكم ما تنتظره.",
+    },
+
+    { type: "h2", text: "إذا تغيّر شيء، أبلغوا الشركة" },
+    {
+      type: "p",
+      text: "تقدّم الخروج، أصبح الشخص جاهزًا، تغيّر عنوان الوصول: أعيدوا الاتصال بالشركة لإعلامها. الإلغاء الذي لا يُبلَّغ يشغل سيارة قد تنقص في مكان آخر، والساعة التي لا تُؤكَّد لا تحجز شيئًا.",
+    },
+    {
+      type: "p",
+      text: "وإذا جاء قريب آخر ليستقبل السيارة، أعطوا اسم الشخص ورقم الهاتف الذي سيكون في المكان.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/transport-sanitaire", label: "النقل الصحي بتطوان: الخدمة" },
+        { to: "/ar/services/accompagnement-medical", label: "المرافقة الطبية: ما هو مقترح" },
+        { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "هل تأتي سيارة إسعاف خاصة ليلًا إلى تطوان؟",
+      a: "تعلن الشركة أرقامًا يمكن الاتصال بها 24 ساعة على 24 و7 أيام في الأسبوع، بما في ذلك نهاية الأسبوع وأيام العطل. عمليًا، اتصلوا بأحد الأرقام الثلاثة: توفر السيارة لهذه الرحلة يُقال في الهاتف. ولا تُنشر أي مدة مضمونة.",
+    },
+    {
+      q: "كم يكلف إسعاف خاص في تطوان؟",
+      a: "الموقع لا ينشر أي تعريفة. الشروط تُؤكَّد هاتفيًا قبل الانطلاق، للرحلة المطلوبة.",
+    },
+    {
+      q: "ما الفرق مع SAMU؟",
+      a: "15 (الوقاية المدنية) و141 (المساعدة الطبية المستعجلة) ينظّمان الاستعجال على الحياة. سيارة الإسعاف الخاصة تنظّم النقل: الخروج من المستشفى، النقل بين مؤسستين، المواعيد. وفي حالة الخطر المباشر اتصلوا أولًا بـ15 أو 141.",
+    },
+    {
+      q: "هل تتحرك الشركة إلى مرتيل أو المضيق أو الفنيدق؟",
+      a: "الطلبات من هذه الجماعات أو إليها تُدرس حالة بحالة، دون منطقة مضمونة. اطرحوا السؤال في المكالمة.",
+    },
+    {
+      q: "هل يجب إرسال تشخيص أو وصفة؟",
+      a: "لا. صفوا فقط قيد النقل (جالس، مستلقٍ، كرسي متحرك، الولوج). لا ترسلوا تشخيصًا ولا نتيجة ولا دواء.",
+    },
+    {
+      q: "كيف نحجز نقلًا للخروج من المستشفى؟",
+      a: "اتصلوا بمجرد معرفة ساعة الخروج، حتى تقريبية، مع مدخل المؤسسة وعنوان العودة. التوفر يُؤكَّد لتلك الفترة.",
+    },
+    {
+      q: "هل تحجز الاستمارة رحلة؟",
+      a: "لا. تُعدّ بريدًا إلكترونيًا نحو tamuda.injad@gmail.com، ولا تُقرأ في الوقت الحقيقي ولا تحجز شيئًا. للطلب العاجل أو لنفس اليوم، اتصلوا هاتفيًا.",
+    },
+  ],
+};
+
 export const blogArticles: BlogArticle[] = [
   {
     slug: "ambulance-privee-ou-samu",
@@ -2472,6 +2802,11 @@ export const blogArticles: BlogArticle[] = [
     slug: "ambulance-martil-mdiq-fnideq",
     fr: martilMdiqFnideqFr,
     ar: martilMdiqFnideqAr,
+  },
+  {
+    slug: "ambulance-privee-tetouan",
+    fr: ambulancePriveeTetouanFr,
+    ar: ambulancePriveeTetouanAr,
   },
 ];
 
