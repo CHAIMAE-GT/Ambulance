@@ -1,6 +1,6 @@
 # Suivi du projet TAMUDA INJAD — document central
 
-Dernière mise à jour : 18 décembre 2026 (15 h 35 heure de Paris), PHASE 2 — villes confirmées « au cas par cas » (Martil, M'diq, Fnideq) et article 7 FR/AR déployé en production (`main` `1858db2`, sitemap 53 URL) ; autres confirmations métier attendues.
+Dernière mise à jour : 18 décembre 2026 (15 h 40 heure de Paris), PHASE 2 — villes confirmées « au cas par cas » (Martil, M'diq, Fnideq), article 7 FR/AR déployé en production (`main` `1858db2`, sitemap 53 URL) ; lot 2.0 (document de validation métier) sur la branche `doc-validation-phase2` ; autres confirmations métier attendues.
 
 Ce document centralise l'état du projet, la feuille de route en 6 phases et les décisions validées. Il ne remplace pas les documents techniques détaillés (index en fin de fichier) mais donne la vue d'ensemble et les points de validation.
 
@@ -28,7 +28,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 ## État de référence vérifié — 18 décembre 2026
 
-- **Dépôt** : `main` = `1858db2` (poussé), arbre propre. Toutes les branches (`seo-international-404-301`, `seo-master-audit-20261217`, `contenu-articles-11-12`, `contenu-article-7`) sont contenues dans `main` (fusion en fast-forward), aucun commit d'avance, aucun conflit.
+- **Dépôt** : `main` = `1858db2` (poussé), arbre propre, complété par `383aa71` (doc de suivi). Toutes les branches (`seo-international-404-301`, `seo-master-audit-20261217`, `contenu-articles-11-12`, `contenu-article-7`) sont contenues dans `main` (fusion en fast-forward), aucun commit d'avance, aucun conflit. Branche de travail en cours : `doc-validation-phase2` (lot 2.0, documentation seule, en attente de fusion).
 - **Production** : `https://ambulancetamuda.vercel.app`, déployée depuis `main` (`1858db2`, article 7 inclus). `scripts/check-live.mjs` : **38/38**.
 - **URL** : sitemap 53 URL (30 FR + 23 AR), 138 balises `xhtml:link`, 53/53 en 200 ; 4 URL avec `lastmod` au 2026-12-18 (article 7 FR/AR, `/blog`, `/ar/blog`).
 - **Blog** : 12 articles FR + 12 AR en production — le calendrier des 12 articles est complet ; article 7 (`/blog/ambulance-martil-mdiq-fnideq`, `/ar/blog/ambulance-martil-mdiq-fnideq`) déployé le 18/12.
@@ -93,6 +93,8 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 ## PHASE 2 — Validation métier et SEO local
 
+> Tableau de validation des informations commerciales (valeurs, sources, fiabilité, actions) : [`docs/validation-metier-phase2.md`](validation-metier-phase2.md) — lot 2.0, créé le 18/12/2026 depuis l'audit PHASE 2.
+
 ### État vérifié le 18 décembre 2026 (14 h 15 UTC)
 
 - **NAP conforme** : nom `TAMUDA INJAD`, adresse Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan, trois téléphones et `tamuda.injad@gmail.com` identiques sur `/`, `/contact`, `/ar/contact`, `/mentions-legales`, `/a-propos`, `/zone-intervention` et dans le JSON-LD.
@@ -131,6 +133,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 ## Journal des décisions
 
+- 18 décembre 2026 — Lot 2.0 (documentation seule) : `docs/validation-metier-phase2.md` créé sur la branche `doc-validation-phase2` (tableau des 30 informations commerciales, sources S1–S8, réponses connues, lots 2.0 à 2.6) ; lien ajouté dans ce document. Aucune modification de `src/`, `public/` ni `site.config.json`.
 - 18 décembre 2026 — Article 7 déployé en production après validation de hamza (« Déployer en production ») : `main` `9b5c3de` → `1858db2` (fast-forward), Vercel production à jour, `check-live` 38/38, sitemap 53 URL, article FR/AR et 3 pages villes vérifiés en ligne (desktop et mobile), blog complet (12 articles FR + 12 AR).
 - 18 décembre 2026 — Réponse de hamza sur les villes (M1) : Martil, M'diq et Fnideq sont traitées **au cas par cas**, sans zone garantie. Scénario (b) appliqué : les trois pages villes restent telles quelles, `areaServed` reste Tétouan, et l'article 7 est rédigé FR/AR (slug `ambulance-martil-mdiq-fnideq`) sur la branche `contenu-article-7`, soumis à validation avant fusion et production. Sitemap passé de 51 à 53 URL sur la branche.
 - 17-18 décembre 2026 — Articles 11 et 12 du blog rédigés en FR et AR, publiés en production (`main` `592de8c` → `dcd7ba1`), 51 URL, `check-live` 38/38.
@@ -147,6 +150,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 | Document | Contenu |
 | --- | --- |
 | `docs/suivi-projet.md` | Ce document : vue d'ensemble, roadmap, état par phase, décisions |
+| `docs/validation-metier-phase2.md` | Tableau de validation des informations commerciales (PHASE 2) : valeurs, sources, fiabilité, actions |
 | `docs/strategie-contenu.md` | Calendrier éditorial, suivi mensuel SEO |
 | `docs/audit-seo-2026-12-15.md` | Audit SEO initial |
 | `docs/rapport-executif-master-2026-12-17.md`, `docs/rapport-technique-master-2026-12-17.md`, `docs/plan-execution-master-2026-12-17.md` | Mission master : rapport, preuves, plan |
