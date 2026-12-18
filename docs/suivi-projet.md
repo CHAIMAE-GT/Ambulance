@@ -1,6 +1,6 @@
 # Suivi du projet TAMUDA INJAD — document central
 
-Dernière mise à jour : 18 décembre 2026 (15 h 30 heure de Paris), PHASE 2 — villes confirmées « au cas par cas » (Martil, M'diq, Fnideq), article 7 FR/AR rédigé sur branche, en attente de validation avant fusion ; autres confirmations métier attendues.
+Dernière mise à jour : 18 décembre 2026 (15 h 35 heure de Paris), PHASE 2 — villes confirmées « au cas par cas » (Martil, M'diq, Fnideq) et article 7 FR/AR déployé en production (`main` `1858db2`, sitemap 53 URL) ; autres confirmations métier attendues.
 
 Ce document centralise l'état du projet, la feuille de route en 6 phases et les décisions validées. Il ne remplace pas les documents techniques détaillés (index en fin de fichier) mais donne la vue d'ensemble et les points de validation.
 
@@ -20,7 +20,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 | Phase | Contenu | Statut |
 | --- | --- | --- |
 | PHASE 1 | Finalisation technique et qualité du site | Validée par hamza (18/12) — LOTS A, B, C exécutés et vérifiés ; variable Vercel `VITE_GROK_EXTENSIONS=0` non posée, photos non touchées |
-| PHASE 2 | Validation métier et SEO local | En cours — audit livré le 18/12 ; villes confirmées « au cas par cas » et article 7 FR/AR rédigé (branche `contenu-article-7`, en attente de validation) ; autres réponses métier et accès Google attendus |
+| PHASE 2 | Validation métier et SEO local | En cours — audit livré le 18/12 ; villes confirmées « au cas par cas » et article 7 FR/AR déployé en production (`main` `1858db2`, sitemap 53 URL) ; autres réponses métier et accès Google attendus |
 | PHASE 3 | Référencement, indexation et analytics | À venir |
 | PHASE 4 | Fonctionnalités, conversion et stratégie éditoriale | À venir |
 | PHASE 5 | Audit global et validation finale avant lancement | À venir |
@@ -28,11 +28,11 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 ## État de référence vérifié — 18 décembre 2026
 
-- **Dépôt** : `main` = `9b5c3de` (poussé), arbre propre. Toutes les branches (`seo-international-404-301`, `seo-master-audit-20261217`, `contenu-articles-11-12`) sont contenues dans `main`, aucun commit d'avance, aucun conflit. Branche de travail en cours : `contenu-article-7` (article 7 FR/AR, pas encore fusionnée).
-- **Production** : `https://ambulancetamuda.vercel.app`, déployée depuis `main` (avant l'article 7). `scripts/check-live.mjs` : **38/38**.
-- **URL** : en production, sitemap 51 URL (29 FR + 22 AR), 132 balises `xhtml:link`, 51/51 en 200 ; sur la branche `contenu-article-7`, 53 URL prévues (30 FR + 23 AR).
-- **Blog** : 11 articles FR + 11 AR en production (articles 1-6 et 8-12 du calendrier) ; article 7 FR/AR prêt sur la branche `contenu-article-7` (2026-12-18), en attente de validation avant fusion et production. Une fois publié, le calendrier des 12 articles sera complet.
-- **Outils** (après LOT A) : `npm run typecheck` 0 erreur ; `npm run lint` 0 erreur, 0 avertissement ; `npm run build` OK ; tests lib 65/65 ; tests scripts 207 au total dont 199 réussis, 0 échec et 8 ignorés conditionnellement (consignes du gabarit `.grok` absentes du dépôt du site).
+- **Dépôt** : `main` = `1858db2` (poussé), arbre propre. Toutes les branches (`seo-international-404-301`, `seo-master-audit-20261217`, `contenu-articles-11-12`, `contenu-article-7`) sont contenues dans `main` (fusion en fast-forward), aucun commit d'avance, aucun conflit.
+- **Production** : `https://ambulancetamuda.vercel.app`, déployée depuis `main` (`1858db2`, article 7 inclus). `scripts/check-live.mjs` : **38/38**.
+- **URL** : sitemap 53 URL (30 FR + 23 AR), 138 balises `xhtml:link`, 53/53 en 200 ; 4 URL avec `lastmod` au 2026-12-18 (article 7 FR/AR, `/blog`, `/ar/blog`).
+- **Blog** : 12 articles FR + 12 AR en production — le calendrier des 12 articles est complet ; article 7 (`/blog/ambulance-martil-mdiq-fnideq`, `/ar/blog/ambulance-martil-mdiq-fnideq`) déployé le 18/12.
+- **Outils** : `npm run typecheck` 0 erreur ; `npm run lint` 0 erreur, 0 avertissement ; `npm run build` OK ; tests lib 68/68 ; tests scripts 208 au total dont 200 réussis, 0 échec et 8 ignorés conditionnellement (consignes du gabarit `.grok` absentes du dépôt du site).
 - **Fonctionnalités réelles** : avis clients inactifs (message explicite, formulaire masqué ; base Postgres et jeton non configurés) ; GA4 inactif (aucune bannière, aucune requête Google) ; Search Console non vérifiée ; WhatsApp masqué ; domaine toujours sur `.vercel.app`. Tout cela est volontairement reporté aux phases suivantes ou à la phase 6.
 
 ## PHASE 1 — Audit technique et finalisation du site existant
@@ -97,7 +97,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 - **NAP conforme** : nom `TAMUDA INJAD`, adresse Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan, trois téléphones et `tamuda.injad@gmail.com` identiques sur `/`, `/contact`, `/ar/contact`, `/mentions-legales`, `/a-propos`, `/zone-intervention` et dans le JSON-LD.
 - **JSON-LD** : `LocalBusiness` + `EmergencyService` valide, `areaServed` Tétouan, horaires 24h/24, 5 prestations ; `sameAs` vide (aucun réseau officiel vérifié) ; `geo` = `35.5685, -5.3684` (centre de Tétouan, approximatif) et `postalCode` 93000 à confirmer.
-- **Pages villes** : `/ambulance-martil`, `/ambulance-mdiq`, `/ambulance-fnideq` existent, FR seulement, dans le sitemap, textes prudents (demandes étudiées au cas par cas, sans promesse) ; elles restent telles quelles après la réponse « au cas par cas » du 18/12. **Article 7** : rédigé FR/AR sur la branche `contenu-article-7` (slug `ambulance-martil-mdiq-fnideq`), en attente de validation ; `areaServed` reste limité à Tétouan.
+- **Pages villes** : `/ambulance-martil`, `/ambulance-mdiq`, `/ambulance-fnideq` existent, FR seulement, dans le sitemap, textes prudents (demandes étudiées au cas par cas, sans promesse) ; elles restent telles quelles après la réponse « au cas par cas » du 18/12. **Article 7** : déployé en production le 18/12 (slug `ambulance-martil-mdiq-fnideq`, FR et AR) ; `areaServed` reste limité à Tétouan.
 - **Présence en ligne** : le site n'apparaît pas dans les recherches publiques « TAMUDA INJAD ambulance Tétouan » ni en arabe ; aucune fiche `telecontact.ma` trouvée ; aucune fiche Google Business Profile vérifiable sans compte Google ; des publications Facebook tierces « شركة تمودة إنجاد – تطوان » circulent avec des numéros **06 70 13 28 38** et **06 67 38 60 98** différents des numéros officiels.
 - **WhatsApp** : masqué (`whatsappPhone` vide).
 
@@ -105,17 +105,18 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 | ID | Priorité | Point | Action proposée | Statut |
 | --- | --- | --- | --- | --- |
-| M1 | **P1** | Villes Martil/M'diq/Fnideq non confirmées | Scénario (b) retenu par hamza le 18/12 : les trois communes au cas par cas, sans zone garantie. Pages villes conservées telles quelles, `areaServed` Tétouan inchangé, article 7 FR/AR rédigé (branche `contenu-article-7`) | ✅ Répondu (18/12) ; article 7 en attente de validation avant fusion |
+| M1 | **P1** | Villes Martil/M'diq/Fnideq non confirmées | Scénario (b) retenu par hamza le 18/12 : les trois communes au cas par cas, sans zone garantie. Pages villes conservées telles quelles, `areaServed` Tétouan inchangé, article 7 FR/AR déployé en production (`main` `1858db2`) | ✅ Répondu et déployé (18/12) |
 | M2 | **P1** | GPS approximatif et code postal non confirmé | Fournir le repère exact de l'entrée Mtalssi ; mise à jour `geo` et `postalCode` | Attente réponse hamza |
 | M3 | **P1** | Aucune fiche Google Business Profile vérifiée | Création/revendication avec NAP exact, catégories, horaires 24/7, zone Tétouan, description FR/AR, photos réelles, vérification vidéo par hamza | Plan et brouillons prêts ; attente compte Google |
 | M4 | **P1** | Publications Facebook tierces avec des numéros différents | Confirmer les profils officiels ; créer une page officielle si besoin ; renseigner `sameAs` | Attente réponse hamza |
 | M5 | **P2** | Libellés des 5 services et horaires à reconfirmer | Confirmation métier ; changement seulement si écart | Attente réponse hamza |
 | M6 | **P2** | WhatsApp masqué | Afficher seulement si un numéro officiel est confirmé | Attente réponse hamza |
 | M7 | **P2** | Aucune citation/annuaire identifié | Fiche `telecontact.ma` et profils officiels au même NAP, avec accord | Attente réponse hamza |
-| M8 | **P3** | Pages villes sans version arabe ; article 7 non publié | Article 7 FR/AR rédigé sur la branche `contenu-article-7` (lié aux pages villes en FR, aux pages arabes existantes en AR) ; versions arabes des pages villes non créées (villes non confirmées comme zones garanties) | Article 7 en attente de validation ; pages villes AR non prévues |
+| M8 | **P3** | Pages villes sans version arabe ; article 7 non publié | Article 7 FR/AR déployé (lié aux pages villes en FR, aux pages arabes existantes en AR) ; versions arabes des pages villes non créées (villes non confirmées comme zones garanties) | ✅ Article 7 déployé (18/12) ; pages villes AR non prévues |
 
 ### Déjà traités les jours précédents (pour mémoire, ne pas refaire)
 
+- Article 7 FR/AR « Ambulance depuis Martil, M'diq ou Fnideq » déployé le 18 décembre 2026 (`4e9d85a`, `1858db2`) ; sitemap 51 → 53 URL ; villes confirmées « au cas par cas », pages villes inchangées.
 - Articles 11 et 12 FR/AR publiés et déployés (`1bdb577`, `dcd7ba1`) ; sitemap 47 → 51 URL.
 - Corrections de la mission master déployées (crédits photo, `llms.txt` 15/141, H1 `/avis`, image JSON-LD, alt et légendes, benchmark).
 - 9 photos de l'habitacle, du matériel et de la flotte intégrées ; carrousels accessibles FR/AR ; formulaire d'avis et modération codés (inactifs tant que la base n'est pas branchée).
@@ -130,6 +131,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 ## Journal des décisions
 
+- 18 décembre 2026 — Article 7 déployé en production après validation de hamza (« Déployer en production ») : `main` `9b5c3de` → `1858db2` (fast-forward), Vercel production à jour, `check-live` 38/38, sitemap 53 URL, article FR/AR et 3 pages villes vérifiés en ligne (desktop et mobile), blog complet (12 articles FR + 12 AR).
 - 18 décembre 2026 — Réponse de hamza sur les villes (M1) : Martil, M'diq et Fnideq sont traitées **au cas par cas**, sans zone garantie. Scénario (b) appliqué : les trois pages villes restent telles quelles, `areaServed` reste Tétouan, et l'article 7 est rédigé FR/AR (slug `ambulance-martil-mdiq-fnideq`) sur la branche `contenu-article-7`, soumis à validation avant fusion et production. Sitemap passé de 51 à 53 URL sur la branche.
 - 17-18 décembre 2026 — Articles 11 et 12 du blog rédigés en FR et AR, publiés en production (`main` `592de8c` → `dcd7ba1`), 51 URL, `check-live` 38/38.
 - 18 décembre 2026 — Réordonnancement du projet : le domaine `tamudainjad.com` devient la PHASE 6, après validation des phases 1 à 5. Le site reste sur `ambulancetamuda.vercel.app`.
