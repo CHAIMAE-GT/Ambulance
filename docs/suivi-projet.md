@@ -1,0 +1,101 @@
+# Suivi du projet TAMUDA INJAD — document central
+
+Dernière mise à jour : 18 décembre 2026 (13 h 40 UTC / 14 h 40 heure de Paris), PHASE 1.
+
+Ce document centralise l'état du projet, la feuille de route en 6 phases et les décisions validées. Il ne remplace pas les documents techniques détaillés (index en fin de fichier) mais donne la vue d'ensemble et les points de validation.
+
+## Consignes de travail applicables
+
+- Ne recommencer aucun travail déjà terminé et vérifié ; ne rien reconstruire.
+- Conserver toutes les fonctionnalités, photos réelles, carrousels, articles et corrections en production.
+- Ne pas modifier les contenus validés sans justification.
+- Vérifier les branches GitHub et les déploiements Vercel avant chaque publication ; pas de force push sur `main`.
+- Ne modifier aucun DNS, ne pas acheter/configurer le domaine `tamudainjad.com` avant la PHASE 6 ; le site reste sur `https://ambulancetamuda.vercel.app`.
+- Exécuter uniquement les tâches techniques validées ; ne rien supprimer ; pas de migration destructive ; aucun secret dans le dépôt.
+- Tester après chaque intervention ; mettre à jour ce document ; présenter un bilan et demander validation avant chaque phase suivante.
+- Urgences vitales de l'entreprise : 15 (Protection civile) et 141 (SAMU), jamais l'inverse. Aucun tarif, délai, certification, équipement ni zone non confirmés.
+
+## Feuille de route — 6 phases
+
+| Phase | Contenu | Statut |
+| --- | --- | --- |
+| PHASE 1 | Finalisation technique et qualité du site | En cours — audit livré, corrections en attente de validation |
+| PHASE 2 | Validation métier et SEO local | À venir après validation de la phase 1 |
+| PHASE 3 | Référencement, indexation et analytics | À venir |
+| PHASE 4 | Fonctionnalités, conversion et stratégie éditoriale | À venir |
+| PHASE 5 | Audit global et validation finale avant lancement | À venir |
+| PHASE 6 | Achat de `tamudainjad.com` (Namecheap) et connexion à Vercel — **dernière étape** | À venir après validation des phases 1 à 5 |
+
+## État de référence vérifié — 18 décembre 2026
+
+- **Dépôt** : `main` = `dcd7ba1` (poussé), arbre propre. Toutes les branches (`seo-international-404-301`, `seo-master-audit-20261217`, `contenu-articles-11-12`) sont contenues dans `main`, aucun commit d'avance, aucun conflit.
+- **Production** : `https://ambulancetamuda.vercel.app`, déployée depuis `main`. `scripts/check-live.mjs` : **38/38**.
+- **URL** : sitemap 51 URL (29 FR + 22 AR), 132 balises `xhtml:link`, 51/51 en 200.
+- **Blog** : 11 articles FR + 11 AR (articles 1-6 et 8-12 du calendrier) ; article 7 en attente de la confirmation des villes (Phase 2).
+- **Outils** : `npm run typecheck` 0 erreur ; `npm run lint` 0 erreur, 1 avertissement ; `npm run build` OK ; tests lib 65/65 ; tests scripts 199/207 (8 échecs liés au gabarit, voir P1-1).
+- **Fonctionnalités réelles** : avis clients inactifs (message explicite, formulaire masqué ; base Postgres et jeton non configurés) ; GA4 inactif (aucune bannière, aucune requête Google) ; Search Console non vérifiée ; WhatsApp masqué ; domaine toujours sur `.vercel.app`. Tout cela est volontairement reporté aux phases suivantes ou à la phase 6.
+
+## PHASE 1 — Audit technique et finalisation du site existant
+
+### Ce qui est vérifié comme sain (déjà fait, à ne pas refaire)
+
+1. **Disponibilité et rendu** : 51/51 URL en 200, un seul H1 par page, aucun débordement horizontal sur mobile (390 px) sur les 51 pages, images chargées avec `alt` et dimensions (`0` image sans `alt`, `0` sans dimensions).
+2. **SEO technique** : titles et meta descriptions uniques (aucun doublon), canonical auto-référent sur les 51 URL, hreflang réciproques `fr-MA` / `ar-MA` / `x-default` sur les 22 paires, 7 pages FR sans traduction arabe sans hreflang (normal), JSON-LD valide sans doublon (LocalBusiness/EmergencyService, WebSite, WebPage, FAQPage, Article, BreadcrumbList), `lang`/`dir` corrects FR/AR.
+3. **Liens et routes** : 135 liens internes testés, aucun lien cassé (le seul 404 détecté, `/__grok/manifest.webmanifest` en HEAD, répond 200 en GET : faux positif) ; 404 personnalisée avec statut 404 et `noindex` ; redirections 301 fonctionnelles (`/AR`, `/temoignages`, `/tarifs-devis`, slashs).
+4. **Indexation** : `sitemap.xml` 51 URL + 132 alternates ; `robots.txt` avec `Sitemap:` et autorisation des robots IA (GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Google-Extended, ClaudeBot, Applebot-Extended), `Disallow: /admin`, `/api/` ; `llms.txt` en 200.
+5. **Sécurité** : CSP, HSTS, X-Content-Type-Options, Referrer-Policy, X-Frame-Options, Permissions-Policy actifs en production ; `/admin` en `noindex` + `X-Robots-Tag` ; aucun secret dans le dépôt, aucun `.env` versionné ; scan de motifs sensibles vide.
+6. **Accessibilité de base** : aucun champ de formulaire sans libellé, aucun `id` dupliqué, aucun lien vide ; contrastes et structure à revoir seulement si une phase dédiée est demandée.
+7. **Contenus techniques** : polices chargées sans blocage, vidéos légères (`tamuda-injad-480.mp4` 3,3 Mo, `720` 6,8 Mo), images WebP prioritaires via `SmartImg`, cache long sur `/assets`, `/photos`, `/videos`.
+8. **Fonctions vérifiées** : formulaire de contact (prépare un e-mail, ne stocke rien), liens `tel:` sur toutes les pages, 404 blog, redirections des anciennes pages, mentions légales et politique de confidentialité à jour.
+
+### Problèmes restants classés et corrections proposées (rien n'est exécuté sans validation)
+
+| ID | Priorité | Problème vérifié | Correction proposée | Fichiers / paramètres | Risque | Résultat attendu |
+| --- | --- | --- | --- | --- | --- | --- |
+| P1-1 | **P1** | `npm test` échoue : 8 tests sur 207 attendent des fichiers du gabarit absents du dépôt (`.grok/skills/og/SKILL.md`, `.grok/app-env.json`, sections d'AGENTS.md). Les 65 tests applicatifs passent. | Rendre ces 4 blocs de tests conditionnels (les ignorer proprement quand les fichiers gabarit n'existent pas) sans toucher aux tests de l'application. | `scripts/brand-check.test.mjs`, `scripts/check-auth-invariant.test.mjs`, `scripts/with-app-env.test.mjs`, `scripts/write-atomic.test.mjs` | Faible (tests uniquement, aucun runtime) | `npm test` vert : 207/207 + 65/65 ; les régressions réelles redeviennent visibles |
+| P1-2 | **P1** | 1 avertissement ESLint : `react-refresh/only-export-components` sur `src/components/reviews.tsx:16` (le fichier exporte un composant et des constantes/fonctions). | Déplacer les constantes/fonctions non composants dans un module dédié (ou désactiver la règle sur ce fichier avec justification) ; aucun changement de comportement. | `src/components/reviews.tsx`, `src/components/reviews-copy.ts` (nouveau) et imports | Très faible | `npm run lint` : 0 erreur, 0 avertissement |
+| P2-1 | **P2** | Erreur console sur les 51 pages : script plateforme `https://grok.com/grok-app-builder/extensions.js` bloqué par la CSP (aucun impact visiteur). | Poser `VITE_GROK_EXTENSIONS=0` dans les variables de build Vercel (Production + Preview) puis redéployer ; le code gère déjà ce cas (test existant). | Variable Vercel `VITE_GROK_EXTENSIONS` | Nul à faible (vérifier pages après) | Console propre sur les 51 pages |
+| P2-2 | **P2** | 14 meta descriptions dépassent 165 caractères (jusqu'à 214) et 1 title dépasse 65 (`/blog/organiser-transport-sanitaire-tetouan`, 74). Google tronque. | Réécrire les descriptions au-delà de 160 et raccourcir ce title en gardant le sens et le mot-clé ; propositions soumises avant application (contenus validés). | `src/lib/site.ts`, `src/routes/_site/ambulance-*.tsx`, `src/lib/blog.ts`, `src/lib/content-ar.ts` (textes FR/AR) | Faible (texte SEO validé à relire) | Balises dans les longueurs recommandées, sans perte de sens |
+| P2-3 | **P2** | Accueil : la vidéo représente l'essentiel du poids mobile (480p 3,3 Mo ; 720p 6,8 Mo). LCP mesuré 2,2 s sur profil 4G lente simulée. | Proposer un montage court en boucle (10-15 s) ou un chargement différé après l'affiche, sans changer les photos ni le rendu validé ; mesure avant/après. | `public/videos/*`, `src/routes/_site/index.tsx`, `media-source/`, `docs/performance.md` | Moyen (validation du rendu par l'entreprise) | Transfert mobile réduit, rendu validé conservé |
+| P2-4 | **P2** | Chaînes de redirection sur variantes de casse/barre finale : `/AR/` → `/AR` → `/ar`, `/tarifs-devis/` → `/tarifs-devis` → `/contact`, `/temoignages/` → `/temoignages` → `/avis`, double slash 308→301. | Ajouter des règles 301 directes pour ces variantes avant la règle générique des slashs ; tester chaque URL. | `vercel.json` | Faible | Redirection en un seul saut 301 |
+| P2-5 | **P2** | `/favicon.ico` répond 404 (le site déclare `/favicon.svg`, 200). Certains navigateurs/agents demandent `.ico`. | Ajouter un `public/favicon.ico` (ou une redirection 301 `/favicon.ico` → `/favicon.svg`). | `public/favicon.ico` ou `vercel.json` | Faible | `/favicon.ico` en 200/301 |
+| P3-1 | P3 | `lastmod` identique (`2026-12-17`) sur toutes les URL du sitemap. | Générer un `lastmod` par page : dates `updatedAt` des articles, dates déclarées pour les pages statiques. | `scripts/sync-seo-files.mjs`, `seo-pages.json`, tests | Faible | Sitemap plus fidèle aux mises à jour réelles |
+| P3-2 | P3 | Pas de limitation de tentatives sur le login admin (`adminLogin`). | Ajouter une temporisation progressive / compteur d'échecs par instance (à défaut d'un store partagé), sans changer l'API. | `src/lib/reviews.server.ts`, test | Faible | Tentatives répétées ralenties ; fonctionnalité avis toujours inactive en attendant la Phase 4 |
+| P3-3 | P3 | Dossier `public/photos` à 12 Mo ; fichiers JPEG de repli 230-375 Ko ; au moins un fichier non référencé (`palais.jpg` à confirmer). | Compresser les JPEG de repli, retirer le fichier inutilisé après vérification ; conserver toutes les photos réelles servies. | `public/photos/*` | Faible | Moins de poids déployé, aucune photo supprimée sans vérification |
+| P3-4 | P3 | Documentation partiellement datée (`docs/mise-en-production.md` mentionne encore `e91fc1f`, 47 URL, 9 articles). | Ce document central devient la référence ; ajouter un renvoi en tête de `docs/mise-en-production.md` sans réécrire l'historique. | `docs/suivi-projet.md`, `docs/mise-en-production.md` | Nul | Point d'entrée unique de suivi |
+
+### Déjà traités les jours précédents (pour mémoire, ne pas refaire)
+
+- Articles 11 et 12 FR/AR publiés et déployés (`1bdb577`, `dcd7ba1`) ; sitemap 47 → 51 URL.
+- Corrections de la mission master déployées (crédits photo, `llms.txt` 15/141, H1 `/avis`, image JSON-LD, alt et légendes, benchmark).
+- 9 photos de l'habitacle, du matériel et de la flotte intégrées ; carrousels accessibles FR/AR ; formulaire d'avis et modération codés (inactifs tant que la base n'est pas branchée).
+- GA4 codé derrière consentement (inactif tant que l'identifiant n'est pas fourni) ; Search Console non ouverte.
+
+### Points qui ne sont pas de la Phase 1 (rappel du placement)
+
+- **Phase 2** : confirmation des villes Martil/M'diq/Fnideq et article 7 ; libellé « accompagnement médical » ; GPS exact et code postal ; réseaux sociaux (`sameAs`) ; numéro WhatsApp ; horaires 24/7 ; Google Business Profile.
+- **Phase 3** : Search Console (vérification, sitemap, indexation), GA4 (`VITE_GA_MEASUREMENT_ID`), Bing Webmaster Tools, suivi 90 jours.
+- **Phase 4** : activation des avis (PostgreSQL `DATABASE_URL`, `REVIEWS_ADMIN_TOKEN`, `REVIEWS_SALT`), WhatsApp si confirmé, calendrier éditorial suivant, conversions.
+- **Phase 6** : achat de `tamudainjad.com` chez Namecheap et connexion à Vercel (`SITE_URL`, redirections, vérifications) — rien avant.
+
+## Journal des décisions
+
+- 17-18 décembre 2026 — Articles 11 et 12 du blog rédigés en FR et AR, publiés en production (`main` `592de8c` → `dcd7ba1`), 51 URL, `check-live` 38/38.
+- 18 décembre 2026 — Réordonnancement du projet : le domaine `tamudainjad.com` devient la PHASE 6, après validation des phases 1 à 5. Le site reste sur `ambulancetamuda.vercel.app`.
+- 18 décembre 2026 — PHASE 1 : audit technique livré (ce document) ; aucune correction exécutée avant validation.
+
+## Index des documents
+
+| Document | Contenu |
+| --- | --- |
+| `docs/suivi-projet.md` | Ce document : vue d'ensemble, roadmap, état par phase, décisions |
+| `docs/strategie-contenu.md` | Calendrier éditorial, suivi mensuel SEO |
+| `docs/audit-seo-2026-12-15.md` | Audit SEO initial |
+| `docs/rapport-executif-master-2026-12-17.md`, `docs/rapport-technique-master-2026-12-17.md`, `docs/plan-execution-master-2026-12-17.md` | Mission master : rapport, preuves, plan |
+| `docs/benchmark.md` | Benchmark concurrentiel local |
+| `docs/performance.md` | Mesures LCP/CLS et poids, historique des photos |
+| `docs/avis-clients.md` | Fonctionnement, sécurité et activation des avis |
+| `docs/analytics.md` | GA4 et consentement |
+| `docs/lancement-domaine-google.md` | Plan domaine, Search Console, Google Business Profile |
+| `docs/mise-en-production.md` | Procédure de mise en production et retour arrière |
+| Plan finalisation / indexation SEO (livré en conversation) | Plan priorisé antérieur au réordonnancement en 6 phases |
