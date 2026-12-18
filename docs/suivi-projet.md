@@ -1,6 +1,6 @@
 # Suivi du projet TAMUDA INJAD — document central
 
-Dernière mise à jour : 18 décembre 2026 (13 h 50 UTC / 14 h 50 heure de Paris), PHASE 1 — LOT A exécuté.
+Dernière mise à jour : 18 décembre 2026 (14 h 00 UTC / 15 h 00 heure de Paris), PHASE 1 — LOTS A et B exécutés.
 
 Ce document centralise l'état du projet, la feuille de route en 6 phases et les décisions validées. Il ne remplace pas les documents techniques détaillés (index en fin de fichier) mais donne la vue d'ensemble et les points de validation.
 
@@ -19,7 +19,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 | Phase | Contenu | Statut |
 | --- | --- | --- |
-| PHASE 1 | Finalisation technique et qualité du site | En cours — LOT A exécuté et vérifié ; LOT B en attente de validation |
+| PHASE 1 | Finalisation technique et qualité du site | En cours — LOTS A et B exécutés et vérifiés ; LOT C (variable Vercel, textes, vidéo) à présenter avant application |
 | PHASE 2 | Validation métier et SEO local | À venir après validation de la phase 1 |
 | PHASE 3 | Référencement, indexation et analytics | À venir |
 | PHASE 4 | Fonctionnalités, conversion et stratégie éditoriale | À venir |
@@ -57,12 +57,12 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 | P2-1 | **P2** | Erreur console sur les 51 pages : script plateforme `https://grok.com/grok-app-builder/extensions.js` bloqué par la CSP (aucun impact visiteur). | Poser `VITE_GROK_EXTENSIONS=0` dans les variables de build Vercel (Production + Preview) puis redéployer ; le code gère déjà ce cas (test existant). | Variable Vercel `VITE_GROK_EXTENSIONS` | Nul à faible (vérifier pages après) | Console propre sur les 51 pages |
 | P2-2 | **P2** | 14 meta descriptions dépassent 165 caractères (jusqu'à 214) et 1 title dépasse 65 (`/blog/organiser-transport-sanitaire-tetouan`, 74). Google tronque. | Réécrire les descriptions au-delà de 160 et raccourcir ce title en gardant le sens et le mot-clé ; propositions soumises avant application (contenus validés). | `src/lib/site.ts`, `src/routes/_site/ambulance-*.tsx`, `src/lib/blog.ts`, `src/lib/content-ar.ts` (textes FR/AR) | Faible (texte SEO validé à relire) | Balises dans les longueurs recommandées, sans perte de sens |
 | P2-3 | **P2** | Accueil : la vidéo représente l'essentiel du poids mobile (480p 3,3 Mo ; 720p 6,8 Mo). LCP mesuré 2,2 s sur profil 4G lente simulée. | Proposer un montage court en boucle (10-15 s) ou un chargement différé après l'affiche, sans changer les photos ni le rendu validé ; mesure avant/après. | `public/videos/*`, `src/routes/_site/index.tsx`, `media-source/`, `docs/performance.md` | Moyen (validation du rendu par l'entreprise) | Transfert mobile réduit, rendu validé conservé |
-| P2-4 | **P2** | Chaînes de redirection sur variantes de casse/barre finale : `/AR/` → `/AR` → `/ar`, `/tarifs-devis/` → `/tarifs-devis` → `/contact`, `/temoignages/` → `/temoignages` → `/avis`, double slash 308→301. | Ajouter des règles 301 directes pour ces variantes avant la règle générique des slashs ; tester chaque URL. | `vercel.json` | Faible | Redirection en un seul saut 301 |
-| P2-5 | **P2** | `/favicon.ico` répond 404 (le site déclare `/favicon.svg`, 200). Certains navigateurs/agents demandent `.ico`. | Ajouter un `public/favicon.ico` (ou une redirection 301 `/favicon.ico` → `/favicon.svg`). | `public/favicon.ico` ou `vercel.json` | Faible | `/favicon.ico` en 200/301 |
-| P3-1 | P3 | `lastmod` identique (`2026-12-17`) sur toutes les URL du sitemap. | Générer un `lastmod` par page : dates `updatedAt` des articles, dates déclarées pour les pages statiques. | `scripts/sync-seo-files.mjs`, `seo-pages.json`, tests | Faible | Sitemap plus fidèle aux mises à jour réelles |
-| P3-2 | P3 | Pas de limitation de tentatives sur le login admin (`adminLogin`). | Ajouter une temporisation progressive / compteur d'échecs par instance (à défaut d'un store partagé), sans changer l'API. | `src/lib/reviews.server.ts`, test | Faible | Tentatives répétées ralenties ; fonctionnalité avis toujours inactive en attendant la Phase 4 |
-| P3-3 | P3 | Dossier `public/photos` à 12 Mo ; fichiers JPEG de repli 230-375 Ko ; au moins un fichier non référencé (`palais.jpg` à confirmer). | Compresser les JPEG de repli, retirer le fichier inutilisé après vérification ; conserver toutes les photos réelles servies. | `public/photos/*` | Faible | Moins de poids déployé, aucune photo supprimée sans vérification |
-| P3-4 | P3 | Documentation partiellement datée (`docs/mise-en-production.md` mentionne encore `e91fc1f`, 47 URL, 9 articles). | Ce document central devient la référence ; ajouter un renvoi en tête de `docs/mise-en-production.md` sans réécrire l'historique. | `docs/suivi-projet.md`, `docs/mise-en-production.md` | Nul | Point d'entrée unique de suivi |
+| P2-4 — **fait (LOT B)** | **P2** | Chaînes de redirection sur variantes de casse/barre finale (`/AR/` → `/AR` → `/ar`, etc.). | **Appliqué** : règles 301 directes dans `vercel.json` pour `/AR/`, `/Ar/`, `/aR/` → `/ar`, `/temoignages/` → `/avis`, `/tarifs-devis/` → `/contact`. | `vercel.json` | Faible | ✅ Vérifié en production (avec cache-buster) : un seul saut 301 ; la normalisation `//` en 308 reste faite par Vercel en amont (aucun lien interne concerné) |
+| P2-5 — **fait (LOT B)** | **P2** | `/favicon.ico` répondait 404 (le site sert `/favicon.svg`, 200). | **Appliqué** : 301 `/favicon.ico` → `/favicon.svg` dans `vercel.json` (aucun nouveau fichier image). | `vercel.json` | Faible | ✅ `/favicon.ico` → 301 vers `/favicon.svg` (200) |
+| P3-1 — **fait (LOT B)** | P3 | `lastmod` prenait la date du build sur toutes les URL. | **Appliqué** : table `lastmod` dans `seo-pages.json` (51 chemins, date `2026-12-17` de dernière mise à jour de contenu), lue par `renderSitemap` ; repli sur la date du jour pour une page non déclarée ; test ajouté. | `seo-pages.json`, `scripts/sync-seo-files.mjs`, `scripts/sync-seo-files.test.mjs` | Faible | ✅ Sitemap en ligne : 51 `<lastmod>2026-12-17</lastmod>` stables entre les builds |
+| P3-2 — **fait (LOT B)** | P3 | Pas de limitation de tentatives sur le login admin (`adminLogin`). | **Appliqué** : module `src/lib/login-rate-limit.ts` (verrou de 30 s après 5 échecs, remise à zéro sur succès), branché dans `adminLogin` ; message « Trop de tentatives » dans `/admin/avis` ; test unitaire ajouté. | `src/lib/login-rate-limit.ts` (nouveau), `src/lib/login-rate-limit.test.ts` (nouveau), `src/lib/reviews.server.ts`, `src/routes/admin/avis.tsx`, `package.json` | Faible (mémoire par instance serverless : frein, pas barrière partagée ; avis inactifs jusqu'à la Phase 4) | ✅ 3 tests unitaires verts ; aucun changement du jeton ni de la session |
+| P3-3 — **non traité (choix)** | P3 | Dossier `public/photos` à 12 Mo. | Non inclus dans le LOT B pour respecter la consigne de conserver les photos à l'identique : aucune suppression ni recompression. | — | — | Photos inchangées |
+| P3-4 — **fait (LOT B)** | P3 | Documentation partiellement datée. | **Appliqué** : renvoi ajouté en tête de `docs/mise-en-production.md` vers ce document central, sans réécrire l'historique. | `docs/mise-en-production.md` | Nul | ✅ Point d'entrée de suivi clair |
 
 ### LOT A — exécuté et vérifié le 18 décembre 2026
 
@@ -70,6 +70,13 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 - Vérifications après correction : `npm test` exit 0 (207 tests : 199 réussis, 0 échec, 8 ignorés gabarit ; 65/65 lib), `npm run lint` 0 erreur / 0 avertissement, `npm run typecheck` 0 erreur, `npm run build` OK.
 - Vérification fonctionnelle locale (Playwright 390 px) : `/avis`, `/ar/avis`, `/admin/avis`, `/`, `/blog/ambulance-nuit-tetouan` en 200, un seul H1, aucun débordement, aucune erreur console applicative ; `check-live` local 35/38 (les 3 contrôles restants sont les en-têtes propres à Vercel).
 - Aucun changement de contenu, de photo, de carrousel ni de design. Aucun DNS ni variable Vercel touchés.
+
+### LOT B — exécuté et vérifié le 18 décembre 2026
+
+- B1 à B5 appliqués (ci-dessus). Commit `84e9d2b`.
+- Vérifications après correction : `npm test` exit 0 (208 tests scripts : 200 réussis, 0 échec, 8 ignorés gabarit ; 68/68 lib dont 3 nouveaux tests de limitation), `npm run lint` 0 erreur / 0 avertissement, `npm run typecheck` 0 erreur, `npm run build` OK.
+- Production après déploiement : `check-live` 38/38 ; `/AR/`, `/Ar/`, `/aR/` → 301 direct `/ar` ; `/temoignages/` → 301 `/avis` ; `/tarifs-devis/` → 301 `/contact` ; `/favicon.ico` → 301 `/favicon.svg` (200) ; `/services/` et `/blog/.../` un seul saut ; sitemap 51 URL, 132 alternates, 51 `lastmod` à `2026-12-17` ; `/admin/avis` en 200.
+- Aucun design, aucune photo, aucun carrousel, aucun texte visible modifiés ; domaine toujours non touché.
 
 ### Déjà traités les jours précédents (pour mémoire, ne pas refaire)
 
@@ -90,6 +97,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 - 17-18 décembre 2026 — Articles 11 et 12 du blog rédigés en FR et AR, publiés en production (`main` `592de8c` → `dcd7ba1`), 51 URL, `check-live` 38/38.
 - 18 décembre 2026 — Réordonnancement du projet : le domaine `tamudainjad.com` devient la PHASE 6, après validation des phases 1 à 5. Le site reste sur `ambulancetamuda.vercel.app`.
 - 18 décembre 2026 — PHASE 1 : audit technique livré (ce document) ; aucune correction exécutée avant validation.
+- 18 décembre 2026 — LOT B validé et exécuté : redirections directes, favicon, `lastmod` par page, frein de connexion admin, renvoi documentaire ; déployé sur `main` (`84e9d2b`), production revérifiée.
 - 18 décembre 2026 — LOT A validé et exécuté : P1-1 (tests du gabarit conditionnels) et P1-2 (`reviewCopy` isolé) ; tests, lint, typecheck et build verts ; déployé sur `main` (`917cb40`, suivi `c643ab0`), production revérifiée : `check-live` 38/38, `/avis`, `/ar/avis`, `/admin/avis` en 200 avec le message d'inactivité attendu, aucune erreur console applicative.
 
 ## Index des documents
