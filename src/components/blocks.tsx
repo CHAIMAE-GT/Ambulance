@@ -2,6 +2,7 @@ import type { ImgHTMLAttributes } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, MessageCircle, Navigation } from "lucide-react";
 import { useState, type FormEvent } from "react";
+import { CONVERSION_EVENTS, trackEvent } from "@/lib/analytics";
 import {
   company,
   breadcrumbJsonLd,
@@ -436,6 +437,9 @@ export function ContactForm() {
     setDraft(body);
     setStatus("ready");
     setCopyStatus("idle");
+    // Le formulaire ne fait qu'ouvrir le client e-mail (aucun envoi serveur) :
+    // l'événement marque cette ouverture, pas une demande envoyée.
+    trackEvent(CONVERSION_EVENTS.mailtoOpen);
     window.location.href = href;
   }
 

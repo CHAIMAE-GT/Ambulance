@@ -94,3 +94,71 @@ export function openConsentBanner(): void {
   if (typeof window === "undefined") return;
   window.dispatchEvent(new Event(OPEN_CONSENT_EVENT));
 }
+
+/**
+ * Événements de conversion envoyés à GA4, uniquement après consentement et
+ * si un identifiant est configuré. Aucun paramètre personnel n'est joint :
+ * seulement le chemin de la page (`page_path`), ajouté par `trackEvent`.
+ *
+ * - `clic_telephone` : clic sur un lien `tel:` (numéros officiels, 15, 141).
+ * - `clic_whatsapp` : clic sur le lien WhatsApp, présent seulement si un
+ *   numéro officiel est configuré dans site.config.json.
+ * - `clic_email` : clic sur un lien `mailto:` de la page (pied de page, CTA).
+ * - `ouverture_mailto` : formulaire de contact validé, client e-mail ouvert.
+ *   Le formulaire n'envoie rien à un serveur : un événement de « véritable
+ *   soumission » (`demande_envoyee`) n'existera que si un endpoint est ajouté.
+ */
+export const CONVERSION_EVENTS = {
+  phoneClick: "clic_telephone",
+  whatsappClick: "clic_whatsapp",
+  emailClick: "clic_email",
+  mailtoOpen: "ouverture_mailto",
+} as const;
+
+export type ConversionEventName = (typeof CONVERSION_EVENTS)[keyof typeof CONVERSION_EVENTS];
+
+/** Classe un lien cliqué : téléphone, WhatsApp ou e-mail ; sinon null. */
+export function conversionEventForHref(href: string): ConversionEventName | null {
+  const value = href.trim().toLowerCase();
+  if (value.startsWith("tel:")) return CONVERSION_EVENTS.phoneClick;
+  if (/^https?:\/\/(wa\.me|api\.whatsapp\.com)\//.test(value)) return CONVERSION_EVENTS.whatsappClick;
+  if (value.startsWith("mailto:")) return CONVERSION_EVENTS.emailClick;
+  return null;
+}
+
+/**
+ * Envoie un événement GA4. Ne fait rien sans identifiant configuré, sans
+ * consentement « Accepter », ou tant que gtag n'est pas chargé.
+ */
+export function trackEvent(name: string, params?: Record<string, string | number | boolean>): void {
+  if (typeof window === "undefined") return;
+  const id = getMeasurementId();
+  if (!id) return;
+  const storage = typeof window.localStorage === "undefined" ? null : window.localStorage;
+  if (readConsent(storage) !== "granted") return;
+  const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+  if (typeof w.gtag !== "function") return;
+  w.gtag("event", name, { page_path: window.location.pathname, ...params });
+}
+
+let conversionTrackingInstalled = false;
+
+/**
+ * Écoute les clics sur les liens `tel:`, `mailto:` et WhatsApp de la page.
+ * Installé une seule fois ; chaque envoi reste soumis au consentement.
+ */
+export function installConversionTracking(): void {
+  if (typeof document === "undefined" || conversionTrackingInstalled) return;
+  conversionTrackingInstalled = true;
+  document.addEventListener(
+    "click",
+    (event) => {
+      const target = event.target as Element | null;
+      const anchor = target?.closest?.("a[href]") as HTMLAnchorElement | null;
+      if (!anchor) return;
+      const name = conversionEventForHref(anchor.getAttribute("href") ?? "");
+      if (name) trackEvent(name);
+    },
+    true,
+  );
+}

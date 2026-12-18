@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 import {
   disableAnalytics,
   getMeasurementId,
+  installConversionTracking,
   loadAnalytics,
   openConsentBanner,
   OPEN_CONSENT_EVENT,
@@ -36,6 +37,7 @@ export function AnalyticsConsent({ lang }: { lang: "fr" | "ar" }) {
 
   useEffect(() => {
     if (!id) return;
+    installConversionTracking();
     const stored = readConsent(window.localStorage);
     setVisible(stored === null);
     if (stored === "granted") loadAnalytics(id);

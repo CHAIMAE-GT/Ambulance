@@ -2,6 +2,7 @@ import { createRootRoute, HeadContent, Outlet, Scripts, useLocation, redirect } 
 import { normalizePath } from "@/lib/redirects";
 import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
+import { searchVerificationMeta } from "@/lib/site-verification";
 import appCss from "../styles.css?url";
 
 export const Route = createRootRoute({
@@ -29,6 +30,9 @@ export const Route = createRootRoute({
       { name: "theme-color", content: "#203566" },
       { name: "geo.placename", content: "Tétouan" },
       { name: "geo.region", content: "MA-01" },
+      // Vérification Google Search Console / Bing : rendue seulement si la
+      // variable d'environnement correspondante est renseignée au build.
+      ...searchVerificationMeta(),
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
