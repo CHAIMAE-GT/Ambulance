@@ -1,6 +1,6 @@
 # Validation métier — PHASE 2 : tableau des informations commerciales
 
-Dernière mise à jour : 18 décembre 2026 (16 h 35 heure de Paris).
+Dernière mise à jour : 18 décembre 2026 (16 h 50 heure de Paris).
 
 Document de travail de la PHASE 2. Il recense chaque information commerciale publiée sur le site, sa source, son niveau de fiabilité et ce qui reste à confirmer. **Aucune information non confirmée n'est publiée ou modifiée** ; chaque réponse de l'entreprise est consignée avec sa date et sa source.
 
@@ -36,8 +36,8 @@ Document de travail de la PHASE 2. Il recense chaque information commerciale pub
 | 1 | Nom de l'entreprise | **TAMUDA INJAD** (pied de page, mentions, JSON-LD, `llms.txt`) | S1, S3 | Confirmée | Non (sauf changement) | Élevé (entité, NAP) | Aucune modification |
 | 2 | Activité / catégorie | « Transport sanitaire privé », JSON-LD `LocalBusiness` + `EmergencyService` ; catégorie GBP proposée : « Service d'ambulance » | S1, S3, S6 | Confirmée pour l'activité ; catégorie GBP = recommandation | Oui pour le choix de la catégorie GBP | Élevé | Confirmer la catégorie au moment de la fiche Google |
 | 3 | Adresse | **Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan, Maroc** (pied de page, contact FR/AR, mentions, JSON-LD, `llms.txt`) | S1, S3, S9 | **Confirmée par la propriétaire** (18/12/2026) | Non (sauf changement) | Élevé (NAP) | Aucune modification |
-| 4 | Code postal | **93000** en production (JSON-LD FR/AR) ; **93030 proposé** (à appliquer après autorisation) | S9 : document de correspondance des codes postaux fourni par la propriétaire, ligne `TETOUAN \| IMMEUBLE MTALSSI \| 93030` (entrée distincte `RESIDENCE MTALSI \| 93020` à ne pas confondre) | **Correspondance exacte dans le document fourni ; source officielle (Barid Al-Maghrib) à confirmer** | **OUI** : confirmer la provenance officielle (`codepostal.ma` / bureau de poste) | Moyen (NAP, cohérence GBP) | Lot 2.1 : remplacer `postalCode` 93000 → 93030 dans `src/lib/site.ts` et `src/lib/content-ar.ts` après ta validation ; en attendant, 93000 reste en production |
-| 5 | Coordonnées GPS | **35.5685, -5.3684** en production (JSON-LD FR/AR) ; **35.567056, -5.370667 proposé** (DMS `35°34'01.4"N 5°22'14.4"W`) | S9 : coordonnées proposées par la propriétaire via hamza ; DMS et décimal concordants | **Proposée** — cohérente avec le secteur Avenue Hassan II / Riad Ouchak (6 m du bord sud de la chaussée, ~130 m du jardin Riyad Al Ochak, ~260 m du point provisoire) ; **emplacement exact de l'entrée non confirmé par une source publique** | **OUI** : confirmer sur place que le point est la porte de l'Immeuble Mtalssi (N° 2) | Moyen (Maps, itinéraires) | Lot 2.1 : remplacer `geo` dans `src/lib/site.ts` et `src/lib/content-ar.ts` après ta validation |
+| 4 | Code postal | **93030** (JSON-LD FR et AR depuis le 18/12/2026) | S9 : document de correspondance des codes postaux fourni par la propriétaire, ligne `TETOUAN \| IMMEUBLE MTALSSI \| 93030` (entrée distincte `RESIDENCE MTALSI \| 93020` à ne pas confondre) | **Correspondance exacte dans le document fourni ; source officielle (Barid Al-Maghrib) à confirmer** | **OUI** : confirmer la provenance officielle (`codepostal.ma` / bureau de poste) | Moyen (NAP, cohérence GBP) | Appliqué en production le 18/12/2026 (`39c4978`) ; confirmer la provenance officielle pour clore le point |
+| 5 | Coordonnées GPS | **35.567056, -5.370667** (JSON-LD FR et AR depuis le 18/12/2026 ; DMS `35°34'01.4"N 5°22'14.4"W`) | S9 : coordonnées proposées par la propriétaire via hamza ; DMS et décimal concordants | **Proposée** — cohérente avec le secteur Avenue Hassan II / Riad Ouchak (6 m du bord sud de la chaussée, ~130 m du jardin Riyad Al Ochak, ~260 m de l'ancien point provisoire) ; **emplacement exact de l'entrée non confirmé par une source publique** | **OUI** : confirmer sur place que le point est la porte de l'Immeuble Mtalssi (N° 2) | Moyen (Maps, itinéraires) | Appliqué en production le 18/12/2026 (`39c4978`) ; confirmer le point d'entrée sur place |
 | 6 | Repère d'accès / position exacte | Carte centrée sur « Avenue Hassan II, Riad Ouchak » ; FAQ : l'immeuble n'est pas un point distinct dans les données cartographiques publiques | S3, S4 | Moyenne | Souhaitable | Faible à moyen (UX) | Préciser le repère (entrée, étage, local) si l'entreprise veut l'afficher |
 | 7 | Zone déclarée (`areaServed`) | **Tétouan uniquement** (JSON-LD LocalBusiness et Service, `llms.txt`) | S2, S3 | Validée (décision) | Non — **ne pas élargir sans validation** | Élevé | Aucune modification ; maintenir |
 | 8 | Communes côtières | **Martil, M'diq, Fnideq : « au cas par cas, sans zone garantie »** (pages villes FR, article 7 FR/AR, `llms.txt`) | S2, S3 | Validée (décision du 18/12) | Non | Moyen | Aucune modification ; contrôle à chaque nouveau contenu |
@@ -90,7 +90,7 @@ Document de travail de la PHASE 2. Il recense chaque information commerciale pub
 | Lot | Objet | État au 18/12/2026 |
 | --- | --- | --- |
 | 2.0 | Document de validation métier (ce document) | Fusionné dans `main` le 18/12/2026 (`cd9d686`) |
-| 2.1 | Code postal et GPS exacts (`src/lib/site.ts`, `src/lib/content-ar.ts`) | Données reçues le 18/12 (93030 proposé, GPS 35.567056, -5.370667 proposé) et documentées ; code à modifier après autorisation |
+| 2.1 | Code postal et GPS exacts (`src/lib/site.ts`, `src/lib/content-ar.ts`) | Appliqué en production le 18/12/2026 (`39c4978`) : `postalCode` 93030 et `geo` 35.567056, -5.370667 dans les JSON-LD FR/AR ; restent à confirmer la provenance officielle du code postal et le point d'entrée |
 | 2.2 | Prestations et horaires | En attente des réponses de l'entreprise |
 | 2.3 | Canaux officiels : WhatsApp, réseaux sociaux, `sameAs` | En attente des réponses de l'entreprise |
 | 2.4 | Google Business Profile | Nécessite l'accord et le compte Google de l'entreprise |
@@ -108,6 +108,8 @@ Document de travail de la PHASE 2. Il recense chaque information commerciale pub
 | Coordonnées GPS | **35.567056, -5.370667** (`35°34'01.4"N 5°22'14.4"W`) | **Coordonnées proposées** ; cohérentes avec le secteur Avenue Hassan II / Riad Ouchak ; **emplacement exact de l'entrée de l'immeuble à confirmer** | Confirmation sur place que le point est la porte de l'Immeuble Mtalssi (N° 2) |
 
 Les trois éléments n'ont pas le même niveau de vérification : l'adresse est confirmée par la propriétaire ; le code postal repose sur un document interne (provenance officielle à vérifier) ; le GPS est une proposition dont l'entrée reste à confirmer.
+
+**Mise en œuvre (18/12/2026)** : `postalCode` et `geo` ont été appliqués en production après validation de hamza (`main` `39c4978`, branche `code-lot-2-1-localisation` fusionnée en fast-forward). Contrôle des 53 URL de production : les 8 pages `LocalBusiness` portent `"postalCode":"93030"` et `"latitude":35.567056,"longitude":-5.370667`, aucune ancienne valeur (`93000`, `35.5685`, `-5.3684`) ne subsiste, JSON-LD valide, `check-live` 38/38.
 
 ### Vérification géographique du point proposé (18/12/2026)
 
