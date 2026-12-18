@@ -42,3 +42,29 @@ La CSP de `vercel.json` autorise déjà `https://www.googletagmanager.com` (scri
 ## Point juridique
 
 La loi marocaine 09-08 sur la protection des données personnelles encadre la collecte. Le choix retenu ici est le plus protecteur : consentement préalable explicite, refus possible, retrait facile, aucun transfert avant accord. À faire valider par un conseil juridique si l'entreprise veut modifier cette approche.
+
+## Événements de conversion (préparés le 18/12/2026, PHASE 3)
+
+Envoyés à GA4 uniquement si `VITE_GA_MEASUREMENT_ID` est défini, que le visiteur a cliqué « Accepter » et que `gtag` est chargé. Paramètre unique : `page_path`. Aucune donnée personnelle (ni numéro, ni message).
+
+| Événement | Déclenchement | Code |
+| --- | --- | --- |
+| `clic_telephone` | clic sur un lien `tel:` | écoute globale des clics (`installConversionTracking`) |
+| `clic_whatsapp` | clic sur le lien `wa.me` (présent seulement si `whatsappPhone` est renseigné) | même écoute |
+| `clic_email` | clic sur un lien `mailto:` | même écoute |
+| `ouverture_mailto` | formulaire de contact validé, ouverture du client e-mail | `ContactForm.onSubmit` (`src/components/blocks.tsx`) |
+
+Remarques :
+
+- Le formulaire n'envoie rien à un serveur : `ouverture_mailto` marque l'ouverture d'un e-mail, pas une demande reçue. Un événement de véritable soumission (`demande_envoyee`) est réservé pour le jour où un endpoint serveur existera.
+- À déclarer comme événements clés dans GA4 : `clic_telephone` et `ouverture_mailto` (puis `clic_whatsapp` quand le canal existera).
+- Vérification : dans GA4 → Temps réel et DebugView, événements visibles après acceptation et absents sans consentement.
+
+## Vérification Search Console / Bing (variables d'environnement)
+
+| Variable (Vercel, Production et Preview) | Balise rendue |
+| --- | --- |
+| `VITE_GOOGLE_SITE_VERIFICATION` | `<meta name="google-site-verification" content="…">` |
+| `VITE_BING_SITE_VERIFICATION` | `<meta name="msvalidate.01" content="…">` |
+
+Sans variable, aucune balise n'est rendue (`src/lib/site-verification.ts`). Les valeurs sont publiques (elles figurent dans le HTML), jamais inventées.

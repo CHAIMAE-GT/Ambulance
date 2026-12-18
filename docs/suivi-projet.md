@@ -1,6 +1,6 @@
 # Suivi du projet TAMUDA INJAD — document central
 
-Dernière mise à jour : 18 décembre 2026 (17 h 15 heure de Paris), PHASE 2 — lots 2.2 à 2.6 exécutés, fusionnés dans `main` (`325ca92`) et déployés en production après validation de hamza (choix « Fusionner et déployer la branche ») : corrections de cohérence FR/AR, kit Google Business Profile, étude des annuaires, audit final des 53 URL, plan PHASE 3. Vérifié en ligne : `check-live` 38/38, 53 URL au sitemap, `postalCode` 93030, `geo` 35.567056, -5.370667. Voir `docs/phase2-rapport-cloture.md`.
+Dernière mise à jour : 18 décembre 2026 (17 h 30 heure de Paris), PHASE 3 — démarrage sur la branche `phase3-execution` (depuis `main` `b411c99`, non fusionnée) : préparation Search Console et Bing par variables d'environnement, événements de conversion GA4 derrière consentement, tableau de suivi. Aucun identifiant ni balise inventés. Voir `docs/phase3-demarrage.md`.
 
 Ce document centralise l'état du projet, la feuille de route en 6 phases et les décisions validées. Il ne remplace pas les documents techniques détaillés (index en fin de fichier) mais donne la vue d'ensemble et les points de validation.
 
@@ -20,8 +20,8 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 | Phase | Contenu | Statut |
 | --- | --- | --- |
 | PHASE 1 | Finalisation technique et qualité du site | Validée par hamza (18/12) — LOTS A, B, C exécutés et vérifiés ; variable Vercel `VITE_GROK_EXTENSIONS=0` non posée, photos non touchées |
-| PHASE 2 | Validation métier et SEO local | En cours — audit livré le 18/12 ; villes confirmées « au cas par cas » et article 7 FR/AR déployé en production (`main` `1858db2`, sitemap 53 URL) ; autres réponses métier et accès Google attendus |
-| PHASE 3 | Référencement, indexation et analytics | À venir |
+| PHASE 2 | Validation métier et SEO local | Terminée le 18/12 — lots 2.2 à 2.6 fusionnés dans `main` (`325ca92`) et déployés ; reste externe : GBP, annuaires, confirmations de localisation |
+| PHASE 3 | Référencement, indexation et analytics | En cours — branche `phase3-execution` : préparation Search Console, Bing, GA4 (événements) et tableau de suivi ; en attente des comptes/identifiants de hamza |
 | PHASE 4 | Fonctionnalités, conversion et stratégie éditoriale | À venir |
 | PHASE 5 | Audit global et validation finale avant lancement | À venir |
 | PHASE 6 | Achat de `tamudainjad.com` (Namecheap) et connexion à Vercel — **dernière étape** | À venir après validation des phases 1 à 5 |
@@ -133,6 +133,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 ## Journal des décisions
 
+- 18 décembre 2026 — PHASE 3 démarrée sur la branche `phase3-execution` (`ae21a14`, non fusionnée ; `main` = `b411c99`) : `src/lib/site-verification.ts` + `__root.tsx` (balises `google-site-verification` / `msvalidate.01` rendues seulement si `VITE_GOOGLE_SITE_VERIFICATION` / `VITE_BING_SITE_VERIFICATION` sont définies) ; `analytics.ts` (événements `clic_telephone`, `clic_whatsapp`, `clic_email`, `ouverture_mailto`, `trackEvent` soumis à consentement + identifiant, `installConversionTracking`), `analytics-consent.tsx`, `ContactForm` (`ouverture_mailto` avant l'ouverture du `mailto:`) ; docs `phase3-demarrage.md`, `phase3-tableau-suivi.md`, `analytics.md`. Tests : typecheck/lint 0, 200 scripts + 73/73 lib, build OK, vérifs navigateur consentement/événements en build local avec valeurs de test jamais commitées. Aucun identifiant réel, aucune fusion.
 - 18 décembre 2026 — Branche `phase2-execution` fusionnée dans `main` en fast-forward (`19b2f8e` → `325ca92`) et poussée, après validation de hamza (« Fusionner et déployer la branche ») ; Vercel production à jour ; `check-live` 38/38 ; sitemap 53 URL (138 alternates) ; vérifié en ligne : JSON-LD arabe sur `/ar/avis` (`areaServed` تطوان), plus de lien `/tarifs-devis` sur `/ambulance-fnideq`, paragraphe AR ajouté sur `/ar/services/urgences-secours`, `lastmod` au 18/12 sur ces 3 pages ; audit des 53 URL : 0 anomalie, 54 liens internes sans lien cassé.
 - 18 décembre 2026 — PHASE 2, lots 2.2 à 2.6 exécutés sur la branche `phase2-execution` (empilée sur `doc-lot-2.2-audit`, poussée, **non fusionnée**) : audit prestations/horaires FR/AR et corrections (`ba11843` : JSON-LD arabe sur `/ar/avis`, lien Fnideq vers `/contact`, paragraphe AR urgences), `lastmod` (`d1364c0`) ; documents `docs/phase2-rapport-cloture.md`, `docs/google-business-profile-kit.md`, `docs/annuaires-locaux-maroc.md`, `docs/phase3-plan-execution.md` ; `docs/validation-metier-phase2.md` mis à jour. Audit final des 53 URL : 53/53 en 200, 1 H1, canonicals et hreflang OK, JSON-LD valide sans doublon, 1 lien interne vers redirection corrigé. Production inchangée (`main` `19b2f8e`).
 - 18 décembre 2026 — Plan opérationnel PHASE 2 (lots 2.2 à 2.6) validé par hamza (choix « Valider le plan PHASE 2 »). Lot 2.2 : audit préalable en lecture seule réalisé (recensement des 5 prestations, horaires, équipements et conventions affichés ; occurrences et fichiers concernés) et consigné dans `docs/validation-metier-phase2.md` sur la branche `doc-lot-2.2-audit`. Aucune modification de code ; en attente des informations de l'entreprise (prestations, libellé « accompagnement médical », horaires, équipements/conventions) et, pour le lot 2.3, du numéro WhatsApp et des profils officiels.
@@ -161,6 +162,8 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 | `docs/google-business-profile-kit.md` | Kit Google Business Profile : NAP, catégorie, descriptions FR/AR, services, photos, procédure |
 | `docs/annuaires-locaux-maroc.md` | Étude des annuaires professionnels marocains et NAP prêt |
 | `docs/phase3-plan-execution.md` | Plan d'exécution PHASE 3 : Search Console, Bing, GA4, suivi |
+| `docs/phase3-demarrage.md` | PHASE 3 — démarrage : audit, préparation des lots 3.1 à 3.4, fichiers, tests, actions de hamza |
+| `docs/phase3-tableau-suivi.md` | Tableau de référence du suivi (53 URL, indicateurs, requêtes, erreurs, événements) |
 | `docs/strategie-contenu.md` | Calendrier éditorial, suivi mensuel SEO |
 | `docs/audit-seo-2026-12-15.md` | Audit SEO initial |
 | `docs/rapport-executif-master-2026-12-17.md`, `docs/rapport-technique-master-2026-12-17.md`, `docs/plan-execution-master-2026-12-17.md` | Mission master : rapport, preuves, plan |

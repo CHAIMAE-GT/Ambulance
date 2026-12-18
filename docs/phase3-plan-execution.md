@@ -1,6 +1,6 @@
 # PHASE 3 — Plan d'exécution : visibilité Google et analytics
 
-Date : 18 décembre 2026. Préparé après l'audit final de la PHASE 2. **Aucune action externe effectuée : aucun identifiant inventé, aucune balise fictive, aucun compte créé.**
+Date : 18 décembre 2026. Préparé après l'audit final de la PHASE 2. Mise en œuvre démarrée le 18/12/2026 sur la branche `phase3-execution` : voir `docs/phase3-demarrage.md` (audit, fichiers, tests, actions de hamza) et `docs/phase3-tableau-suivi.md`. **Aucune action externe effectuée : aucun identifiant inventé, aucune balise fictive, aucun compte créé.**
 
 ## 1. Ce qui est déjà prêt dans le site
 
