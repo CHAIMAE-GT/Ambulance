@@ -13,7 +13,7 @@ Requêtes visées, telles qu'un habitant de Tétouan les tape. Trois familles : 
 | 3 | ambulance privée Tétouan | commerciale | `/` + article dédié | article à produire |
 | 4 | ambulance 24h/24 Tétouan | commerciale urgente | `/services/intervention-24h` | déjà en place |
 | 5 | transfert hospitalier Tétouan | commerciale | `/services/transfert-hospitalier` | déjà en place |
-| 6 | ambulance Martil / M'diq / Fnideq | commerciale locale | pages villes | à confirmer (zone réelle) |
+| 6 | ambulance Martil / M'diq / Fnideq | commerciale locale | pages villes + article 7 | pages prudentes ; demande étudiée au cas par cas (confirmé le 18/12) |
 | 7 | transport patient dialyse Tétouan | commerciale | article + page service | article à produire |
 | 8 | ambulance fauteuil roulant Tétouan | commerciale | article | article à produire |
 | 9 | transport sanitaire Tanger Tétouan | commerciale inter-villes | article | article à produire |
@@ -38,8 +38,9 @@ Requêtes secondaires à intégrer naturellement dans les articles : « comment 
 | 10 | 15, 141, 19, 177 : qui fait quoi au Maroc | `/blog/numeros-urgence-maroc` | `/ar/blog/numeros-urgence-maroc` | 17 décembre 2026 |
 | 11 | Transporter un parent âgé à Tétouan sans voiture adaptée | `/blog/transport-personne-agee-tetouan` | `/ar/blog/transport-personne-agee-tetouan` | 17 décembre 2026 |
 | 12 | Ambulance de nuit à Tétouan : comment joindre l'entreprise | `/blog/ambulance-nuit-tetouan` | `/ar/blog/ambulance-nuit-tetouan` | 17 décembre 2026 |
+| 7 | Ambulance depuis Martil, M'diq ou Fnideq : comment demander | `/blog/ambulance-martil-mdiq-fnideq` | `/ar/blog/ambulance-martil-mdiq-fnideq` | 18 décembre 2026 |
 
-Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Seul l'article 7 reste au calendrier ci-dessous, en attente de confirmation des villes réellement desservies.
+Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les 12 articles du calendrier sont publiés : l'article 7 est sorti le 18 décembre 2026 après la confirmation que les demandes pour Martil, M'diq et Fnideq sont étudiées au cas par cas, sans zone garantie.
 
 ## 3. Calendrier éditorial — 12 articles
 
@@ -106,16 +107,16 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/services/accompagnement-medical`, `/faq`, `/contact`
 - **Arabe** : `مرافقة قريب أثناء النقل الصحي`
 
-### Article 7 — Depuis Martil, M'diq ou Fnideq : comment se passe une demande
+### Article 7 — Depuis Martil, M'diq ou Fnideq : comment se passe une demande — **publié**
 
 - **Mot-clé principal** : ambulance Martil M'diq Fnideq
 - **Intention** : commerciale locale
 - **Title SEO** : Ambulance depuis Martil, M'diq ou Fnideq : comment demander
 - **Meta** : Départ de la côte, arrivée à Tétouan ou ailleurs : ce qu'il faut préciser, et pourquoi la faisabilité se confirme à chaque demande.
-- **Prérequis** : ne publier cet article **qu'après confirmation** des villes réellement desservies.
-- **Structure** : H2 « Ce qui change quand on part de la côte » ; H2 « Le trajet vers Tétouan » ; H2 « Les trajets vers Tanger et Tétouan » ; H2 « Confirmer avant de compter dessus ».
-- **Liens internes** : `/ambulance-martil`, `/ambulance-mdiq`, `/ambulance-fnideq`, `/zone-intervention`
-- **Arabe** : `سيارة إسعاف من مرتيل، المضيق أو الفنيدق`
+- **Confirmation reçue le 18 décembre 2026** : les demandes au départ ou à destination de Martil, M'diq et Fnideq sont étudiées au cas par cas, sans zone garantie ; l'article le dit dès son introduction et dans sa FAQ. `areaServed` reste limité à Tétouan ; les pages villes restent prudentes et sans version arabe.
+- **Structure** : H2 « Ce qui change quand on part de la côte » ; H2 « Le trajet vers Tétouan » ; H2 « Vers Tanger ou une autre ville : un trajet plus long » ; H2 « Confirmer avant de compter dessus » ; H2 « Demander un transport depuis la côte ».
+- **Liens internes** : `/ambulance-martil`, `/ambulance-mdiq`, `/ambulance-fnideq`, `/zone-intervention`, `/services/transport-sanitaire`, `/services/intervention-24h`, `/contact`
+- **Arabe** : `سيارة إسعاف من مرتيل، المضيق أو الفنيدق` (liens vers les pages arabes existantes uniquement ; les pages villes n'ont pas de version arabe)
 
 ### Article 8 — Trajets entre villes : Tétouan vers Tanger, Rabat, Casablanca — **publié**
 
@@ -192,7 +193,8 @@ Indicateurs à suivre en priorité, dans cet ordre : nombre d'URL indexées, imp
 
 ## 6. Ce qui bloque encore la publication
 
-- Confirmation des villes réellement desservies (Martil, M'diq, Fnideq, nord du Maroc) : conditionne l'article 7 et les pages villes.
+- ~~Confirmation des villes réellement desservies (Martil, M'diq, Fnideq, nord du Maroc) : conditionne l'article 7 et les pages villes.~~ **Résolu le 18 décembre 2026** : les trois communes sont traitées au cas par cas, sans zone garantie ; les pages villes restent prudentes et l'article 7 est publié.
 - Confirmation des prestations : « transport médicalisé » et « accompagnement médical » ne doivent être décrits que si l'entreprise les pratique réellement dans les termes publiés.
+- Confirmation des horaires officiels (24h/24, 7j/7), du libellé « accompagnement médical », du GPS exact et du code postal : en attente (PHASE 2).
 - Accès Search Console et Analytics : sans eux, le tableau de suivi reste vide et les décisions se prennent à l'aveugle.
 - Relecture métier de chaque article avant publication.
