@@ -1,6 +1,6 @@
 # Validation métier — PHASE 2 : tableau des informations commerciales
 
-Dernière mise à jour : 18 décembre 2026 (15 h 40 heure de Paris).
+Dernière mise à jour : 18 décembre 2026 (15 h 45 heure de Paris).
 
 Document de travail de la PHASE 2. Il recense chaque information commerciale publiée sur le site, sa source, son niveau de fiabilité et ce qui reste à confirmer. **Aucune information non confirmée n'est publiée ou modifiée** ; chaque réponse de l'entreprise est consignée avec sa date et sa source.
 
@@ -85,7 +85,7 @@ Document de travail de la PHASE 2. Il recense chaque information commerciale pub
 
 | Lot | Objet | État au 18/12/2026 |
 | --- | --- | --- |
-| 2.0 | Document de validation métier (ce document) | Rédigé sur la branche `doc-validation-phase2` ; en attente de fusion dans `main` |
+| 2.0 | Document de validation métier (ce document) | Fusionné dans `main` le 18/12/2026 (`cd9d686`) |
 | 2.1 | Code postal et GPS exacts (`src/lib/site.ts`, `src/lib/content-ar.ts`) | En attente des données de l'entreprise |
 | 2.2 | Prestations et horaires | En attente des réponses de l'entreprise |
 | 2.3 | Canaux officiels : WhatsApp, réseaux sociaux, `sameAs` | En attente des réponses de l'entreprise |
