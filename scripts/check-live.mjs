@@ -84,6 +84,12 @@ async function main() {
   // 3. Redirections et 404
   const caseRedirect = await get("/AR");
   check("/AR redirige en 301 vers /ar", caseRedirect.status === 301 && /\/ar$/.test(caseRedirect.headers.get("location") ?? ""), `${caseRedirect.status}`);
+  const blogSlash = await get("/blog/");
+  check(
+    "/blog/ redirige en 301 vers /blog (pas de boucle)",
+    blogSlash.status === 301 && new URL(blogSlash.headers.get("location") ?? "/", base).pathname === "/blog",
+    `${blogSlash.status} → ${blogSlash.headers.get("location") ?? "?"}`,
+  );
   const oldTemoignages = await get("/temoignages");
   check(
     "/temoignages redirige vers /avis",

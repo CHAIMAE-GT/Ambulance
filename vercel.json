@@ -23,6 +23,11 @@
       "statusCode": 301
     },
     {
+      "source": "/blog/",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
       "source": "/blog/:path*/",
       "destination": "/blog/:path*",
       "statusCode": 301
