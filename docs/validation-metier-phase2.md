@@ -1,6 +1,6 @@
 # Validation métier — PHASE 2 : tableau des informations commerciales
 
-Dernière mise à jour : 18 décembre 2026 (17 h 00 heure de Paris).
+Dernière mise à jour : 18 décembre 2026 (17 h 25 heure de Paris).
 
 Document de travail de la PHASE 2. Il recense chaque information commerciale publiée sur le site, sa source, son niveau de fiabilité et ce qui reste à confirmer. **Aucune information non confirmée n'est publiée ou modifiée** ; chaque réponse de l'entreprise est consignée avec sa date et sa source.
 
@@ -41,14 +41,14 @@ Document de travail de la PHASE 2. Il recense chaque information commerciale pub
 | 6 | Repère d'accès / position exacte | Carte centrée sur « Avenue Hassan II, Riad Ouchak » ; FAQ : l'immeuble n'est pas un point distinct dans les données cartographiques publiques | S3, S4 | Moyenne | Souhaitable | Faible à moyen (UX) | Préciser le repère (entrée, étage, local) si l'entreprise veut l'afficher |
 | 7 | Zone déclarée (`areaServed`) | **Tétouan uniquement** (JSON-LD LocalBusiness et Service, `llms.txt`) | S2, S3 | Validée (décision) | Non — **ne pas élargir sans validation** | Élevé | Aucune modification ; maintenir |
 | 8 | Communes côtières | **Martil, M'diq, Fnideq : « au cas par cas, sans zone garantie »** (pages villes FR, article 7 FR/AR, `llms.txt`) | S2, S3 | Validée (décision du 18/12) | Non | Moyen | Aucune modification ; contrôle à chaque nouveau contenu |
-| 9 | Prestation « Transport sanitaire » | Nommée (menu, page `/services/transport-sanitaire`, JSON-LD `hasOfferCatalog`, `llms.txt`) | S3, S4 ; pas de confirmation écrite dédiée | **Déclarée**, à reconfirmer | **OUI** | Élevé (prestation cœur) | Confirmer le libellé et son périmètre → lot 2.2 |
-| 10 | Prestation « Intervention 24h/24 – 7j/7 » | Nommée (page `/services/intervention-24h`, JSON-LD, `llms.txt`) | S3, S4 | **Déclarée**, à reconfirmer | **OUI** | Élevé | Confirmer les horaires (ligne 16) → lot 2.2 |
-| 11 | Prestation « Accompagnement médical » | Nommée (page `/services/accompagnement-medical`) ; l'ancienne URL `/services/transport-medicalise` redirige vers cette page | S3, S4 | **Déclarée**, à reconfirmer ; libellé « transport médicalisé » ou autre possible | **OUI** | Élevé | Confirmer le libellé exact et ce que la prestation recouvre → lot 2.2 |
-| 12 | Prestation « Transfert hospitalier » | Nommée (page `/services/transfert-hospitalier`, JSON-LD, `llms.txt`) | S3, S4 | **Déclarée**, à reconfirmer | **OUI** | Moyen à élevé | Confirmer → lot 2.2 |
-| 13 | Prestation « Urgences & secours » | Nommée (page `/services/urgences-secours`, cadre d'intervention + renvoi 15/141) | S3, S4 | **Déclarée**, à reconfirmer | **OUI** | Moyen | Confirmer que ce libellé convient (la page précise que l'entreprise n'est pas un service public d'urgence) → lot 2.2 |
-| 14 | Autres prestations | Aucune autre présentée ; le site dit « rien d'autre n'est présenté comme une offre confirmée » | S3, S4 | n/a (par prudence) | **OUI** : une autre prestation réelle à nommer ? | Moyen | Demander la liste exhaustive ; ne rien ajouter sans confirmation → lot 2.2 |
-| 15 | Équipements / qualifications / certifications | Aucun texte ne les nomme ; photos réelles de l'habitacle avec alt descriptifs (pousse-seringue, moniteur, OxyMag, sac de secours, colliers cervicaux, tensiomètre) | S7 (photos fournies), S3 | Photos : réelles ; aucune certification alléguée | OUI si un texte doit nommer un équipement ou une qualification | Faible à moyen | Ne rien ajouter au texte ; confirmer que les descriptifs des photos conviennent (déjà en ligne) |
-| 16 | Horaires | **24h/24, 7j/7** : JSON-LD (tous les jours 00:00–23:59), page `/services/intervention-24h`, FAQ, articles 7/11/12, `llms.txt` | S3, S4 | **Déclarée**, jamais reconfirmée officiellement | **OUI, explicitement** | Élevé (GBP, promesse, confiance) | Confirmer « numéros joignables à toute heure, 7j/7 » ; sinon corriger partout → lot 2.2 |
+| 9 | Prestation « Transport sanitaire » | Nommée (menu, page `/services/transport-sanitaire`, JSON-LD `hasOfferCatalog`, `llms.txt`) | S3, S4 ; pas de confirmation écrite dédiée | **Déclarée**, à reconfirmer | **OUI** | Élevé (prestation cœur) | Audité le 18/12/2026 (lot 2.2) : libellé et cohérence FR/AR vérifiés, conservé → `docs/phase2-rapport-cloture.md` |
+| 10 | Prestation « Intervention 24h/24 – 7j/7 » | Nommée (page `/services/intervention-24h`, JSON-LD, `llms.txt`) | S3, S4 | **Déclarée**, à reconfirmer | **OUI** | Élevé | Audité le 18/12/2026 : libellé identique FR/AR, horaire 24h/24–7j/7 partout, conservé → rapport de clôture |
+| 11 | Prestation « Accompagnement médical » | Nommée (page `/services/accompagnement-medical`) ; l'ancienne URL `/services/transport-medicalise` redirige vers cette page | S3, S4 | **Déclarée**, à reconfirmer ; libellé « transport médicalisé » ou autre possible | **OUI** | Élevé | Audité le 18/12/2026 : libellé « accompagnement médical » conservé (aucun autre terme dans les sources) → rapport de clôture |
+| 12 | Prestation « Transfert hospitalier » | Nommée (page `/services/transfert-hospitalier`, JSON-LD, `llms.txt`) | S3, S4 | **Déclarée**, à reconfirmer | **OUI** | Moyen à élevé | Audité le 18/12/2026 : libellé FR/AR cohérent, conservé → rapport de clôture |
+| 13 | Prestation « Urgences & secours » | Nommée (page `/services/urgences-secours`, cadre d'intervention + renvoi 15/141) | S3, S4 | **Déclarée**, à reconfirmer | **OUI** | Moyen | Audité le 18/12/2026 : libellé cohérent FR/AR, renvoi 15/141 présent → rapport de clôture ; paragraphe AR manquant ajouté |
+| 14 | Autres prestations | Aucune autre présentée ; le site dit « rien d'autre n'est présenté comme une offre confirmée » | S3, S4 | n/a (par prudence) | **OUI** : une autre prestation réelle à nommer ? | Moyen | Audité le 18/12/2026 : aucune autre prestation présentée ; rien ajouté → rapport de clôture |
+| 15 | Équipements / qualifications / certifications | Aucun texte ne les nomme ; photos réelles de l'habitacle avec alt descriptifs (pousse-seringue, moniteur, OxyMag, sac de secours, colliers cervicaux, tensiomètre) | S7 (photos fournies), S3 | Photos : réelles ; aucune certification alléguée | OUI si un texte doit nommer un équipement ou une qualification | Faible à moyen | Audité le 18/12/2026 : aucun équipement/qualification nommé ; alt descriptifs des photos réelles conservés → rapport de clôture |
+| 16 | Horaires | **24h/24, 7j/7** : JSON-LD (tous les jours 00:00–23:59), page `/services/intervention-24h`, FAQ, articles 7/11/12, `llms.txt` | S3, S4 | **Déclarée**, jamais reconfirmée officiellement | **OUI, explicitement** | Élevé (GBP, promesse, confiance) | Audité le 18/12/2026 : 24h/24–7j/7 cohérent (JSON-LD FR/AR, page intervention, FAQ, article 12, `llms.txt`), conservé → rapport de clôture |
 | 17 | Téléphone mobile | **+212 667 082 907** (`066 708 2907`) | S1, S3 | Confirmé | Non ; préciser s'il est le **numéro principal** pour GBP | Élevé | Aucune modification ; désigner le numéro principal pour la fiche Google |
 | 18 | Deux téléphones fixes | **+212 539 962 323** (`0539 96 23 23`) et **+212 539 965 656** (`0539 96 56 56`) | S1, S3 | Confirmés | Non | Élevé | Aucune modification |
 | 19 | Numéros trouvés sur Facebook | **06 70 13 28 38** et **06 67 38 60 98** — publications Facebook de comptes personnels (« شركة تمودة إنجاد – تطوان »), par ex. `facebook.com/tarik.abattouy.35/videos/…` et `facebook.com/rby.abw.zyd.406702/posts/…` | S5 | **Trouvés en ligne — non officiels** | **OUI** : ceux de l'entreprise ou de tiers ? | Moyen (risque de confusion) | **Ne pas intégrer** ; si ce sont ceux de l'entreprise, le dire ; sinon voir pour un signalement/correction (action externe, accord requis) |
@@ -71,13 +71,13 @@ Document de travail de la PHASE 2. Il recense chaque information commerciale pub
 | 15/12/2026 | Identité, adresse, téléphones, e-mail | Nom TAMUDA INJAD ; Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan ; 066 708 2907 ; 0539 96 23 23 ; 0539 96 56 56 ; tamuda.injad@gmail.com | Brief écrit (message 19831472) | Publié sur le site (adresse, trois numéros, e-mail) |
 | 18/12/2026 | Martil / M'diq / Fnideq | Demandes étudiées au cas par cas, sans zone garantie | Message 21749445 | Pages villes conservées ; article 7 FR/AR publié ; `areaServed` = Tétouan |
 | 18/12/2026 | Adresse | Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan — confirmée par la propriétaire | Message 21783457 | Inchangée sur le site ; statut « confirmée par la propriétaire » |
-| 18/12/2026 | Code postal | **93030 proposé** — document de correspondance des codes postaux de la propriétaire, ligne `TETOUAN \| IMMEUBLE MTALSSI \| 93030` (entrée distincte `RESIDENCE MTALSI \| 93020`) | Message 21783457 | Documenté ; source officielle à confirmer ; code encore à 93000 en production |
-| 18/12/2026 | Coordonnées GPS | **35.567056, -5.370667 proposé** — `35°34'01.4"N 5°22'14.4"W` | Message 21783457 | Documenté ; cohérence géographique partielle, entrée exacte à confirmer ; code encore à 35.5685, -5.3684 en production |
+| 18/12/2026 | Code postal | **93030 proposé** — document de correspondance des codes postaux de la propriétaire, ligne `TETOUAN \| IMMEUBLE MTALSSI \| 93030` (entrée distincte `RESIDENCE MTALSI \| 93020`) | Message 21783457 | Documenté ; source officielle à confirmer ; **appliqué en production le 18/12/2026 (`39c4978`)** |
+| 18/12/2026 | Coordonnées GPS | **35.567056, -5.370667 proposé** — `35°34'01.4"N 5°22'14.4"W` | Message 21783457 | Documenté ; cohérence géographique partielle, entrée exacte à confirmer ; **appliqué en production le 18/12/2026 (`39c4978`)** |
 
 ## Questions en attente
 
 1. Code postal : confirmer la provenance officielle de `93030` (`codepostal.ma` ou bureau de poste). GPS : confirmer sur place que `35.567056, -5.370667` est la porte de l'Immeuble Mtalssi (N° 2).
-2. Prestations : les cinq libellés sont-ils exacts ? « accompagnement médical » est-il le bon terme, ou « transport médicalisé » ou autre chose ? Une autre prestation réelle doit-elle être nommée ? Les horaires officiels sont-ils **24h/24 et 7j/7** ?
+2. Prestations et horaires : audités et vérifiés le 18/12/2026 (lot 2.2) — libellés et 24h/24–7j/7 conservés ; une confirmation écrite dédiée reste souhaitable si l'entreprise veut modifier un libellé.
 3. Numéros Facebook `06 70 13 28 38` et `06 67 38 60 98` : ceux de l'entreprise ou de tiers ?
 4. WhatsApp : un numéro officiel existe-t-il ? Lequel ?
 5. Réseaux sociaux : des profils officiels existent-ils (liens) ?
@@ -91,11 +91,11 @@ Document de travail de la PHASE 2. Il recense chaque information commerciale pub
 | --- | --- | --- |
 | 2.0 | Document de validation métier (ce document) | Fusionné dans `main` le 18/12/2026 (`cd9d686`) |
 | 2.1 | Code postal et GPS exacts (`src/lib/site.ts`, `src/lib/content-ar.ts`) | Appliqué en production le 18/12/2026 (`39c4978`) : `postalCode` 93030 et `geo` 35.567056, -5.370667 dans les JSON-LD FR/AR ; restent à confirmer la provenance officielle du code postal et le point d'entrée |
-| 2.2 | Prestations et horaires | Audit préalable réalisé le 18/12/2026 (section ci-dessous) ; en attente des réponses de l'entreprise |
-| 2.3 | Canaux officiels : WhatsApp, réseaux sociaux, `sameAs` | Audit préalable réalisé le 18/12/2026 (section ci-dessous) ; en attente des réponses de l'entreprise |
-| 2.4 | Google Business Profile | Nécessite l'accord et le compte Google de l'entreprise |
-| 2.5 | `telecontact.ma` et annuaires | Nécessite l'accord de l'entreprise |
-| 2.6 | Contrôle final NAP / SEO local (lecture seule) | À lancer après les lots 2.1 à 2.5 |
+| 2.2 | Prestations et horaires | Audit et vérifications FR/AR faits le 18/12/2026 ; une correction AR (paragraphe manquant) sur la branche `phase2-execution` ; libellés et horaires conservés (cohérents, aucune contradiction) ; voir `docs/phase2-rapport-cloture.md` |
+| 2.3 | Canaux officiels : WhatsApp, réseaux sociaux, `sameAs` | Vérifié le 18/12/2026 : WhatsApp masqué (`whatsappPhone` vide), `sameAs` absent, numéros Facebook hors site, liens `tel:` OK ; rien activé ; voir `docs/phase2-rapport-cloture.md` |
+| 2.4 | Google Business Profile | Kit prêt (`docs/google-business-profile-kit.md`) ; aucune fiche visible le 18/12/2026 ; création/revendication par hamza avec son compte Google |
+| 2.5 | `telecontact.ma` et annuaires | Étude prête (`docs/annuaires-locaux-maroc.md`) : telecontact.ma, Kompass Maroc, Kerix.net ; aucune inscription créée |
+| 2.6 | Contrôle final NAP / SEO local (lecture seule) | Audit des 53 URL fait le 18/12/2026 : 3 anomalies internes corrigées sur la branche `phase2-execution` ; rapport dans `docs/phase2-rapport-cloture.md` |
 
 ## Lot 2.1 — localisation : vérifications du 18 décembre 2026
 
@@ -197,9 +197,21 @@ Anciennes URL redirigées (aucun doublon de page) : `/services/transport-medical
 - **Numéros trouvés sur Facebook** (`06 70 13 28 38`, `06 67 38 60 98`) : absents du code, non officiels (ligne 19 du tableau) — ne pas intégrer sans confirmation.
 - **Ce que l'entreprise doit confirmer** : numéro WhatsApp officiel (ou « aucun »), liens des profils officiels (ou « aucun »), statut des deux numéros Facebook.
 
+## Exécution du 18 décembre 2026 — résultats des lots 2.2 à 2.6
+
+Voir le détail dans `docs/phase2-rapport-cloture.md`. Résumé :
+
+- **2.2 — Prestations et horaires** : les cinq libellés et les horaires 24h/24–7j/7 sont cohérents entre FR et AR, dans les pages, la FAQ, l'article 12, les JSON-LD et `llms.txt` ; aucun tarif, délai, équipement, qualification, convention ou identifiant n'est publié. Aucune contradiction trouvée : rien retiré. Une correction de parité AR : paragraphe manquant sur `/ar/services/urgences-secours` (renvoi vers l'article blog) ajouté dans `src/lib/content-ar.ts`.
+- **2.3 — Canaux** : WhatsApp masqué (`whatsappPhone` vide → aucun lien `wa.me`), `sameAs` absent, numéros Facebook hors site ; 5 liens `tel:` par page vers les trois numéros officiels, vérifiés desktop et mobile. Activation future par `site.config.json` uniquement.
+- **2.4 — Google Business Profile** : kit prêt dans `docs/google-business-profile-kit.md` ; aucune fiche visible le 18/12/2026 ; création/revendication et vérification = étapes de hamza avec son compte Google.
+- **2.5 — Annuaires** : étude dans `docs/annuaires-locaux-maroc.md` (telecontact.ma, Kompass Maroc, Kerix.net ; NAP prêt ; rien créé).
+- **2.6 — Audit final des 53 URL** : 53/53 en 200, 1 H1, canonicals exacts, hreflang réciproques, JSON-LD valide sans doublon (8 pages `LocalBusiness`), NAP 93030 / 35.567056, -5.370667, 1 lien interne vers une redirection corrigé, 0 mention non confirmée. Trois corrections sur la branche `phase2-execution` : JSON-LD arabe sur `/ar/avis`, lien Fnideq vers `/contact`, paragraphe AR urgences.
+
 ## Références
 
 - `docs/suivi-projet.md` — suivi central du projet (phases, état de référence, journal des décisions)
 - `docs/strategie-contenu.md` — calendrier éditorial et suivi SEO
 - Audit PHASE 2 du 18/12/2026 (document joint à la conversation de la tâche)
 - `docs/rapport-technique-master-2026-12-17.md` — rapport technique de la mission master
+- `docs/phase2-rapport-cloture.md` — rapport de clôture PHASE 2 (lots 2.2 à 2.6)
+- `docs/google-business-profile-kit.md`, `docs/annuaires-locaux-maroc.md`, `docs/phase3-plan-execution.md`

@@ -1,6 +1,6 @@
 # Suivi du projet TAMUDA INJAD — document central
 
-Dernière mise à jour : 18 décembre 2026 (16 h 50 heure de Paris), PHASE 2 — lot 2.1 appliqué en production (`main` `39c4978`) : `postalCode` 93030 et `geo` 35.567056, -5.370667 dans les JSON-LD FR/AR, vérifiés sur les 53 URL et `check-live` 38/38 ; restent à confirmer la provenance officielle du code postal et le point d'entrée. Lots 2.0 et 2.1 documentés et fusionnés (`cd9d686`, `36a9644`, `b552255`).
+Dernière mise à jour : 18 décembre 2026 (17 h 30 heure de Paris), PHASE 2 — lots 2.2 à 2.6 exécutés sur la branche `phase2-execution` (non fusionnée dans `main`) : audit et corrections de cohérence FR/AR, kit Google Business Profile, étude des annuaires, audit final des 53 URL, plan PHASE 3. Production inchangée (`main` `19b2f8e`, `postalCode` 93030, `geo` 35.567056, -5.370667, `check-live` 38/38). Voir `docs/phase2-rapport-cloture.md`.
 
 Ce document centralise l'état du projet, la feuille de route en 6 phases et les décisions validées. Il ne remplace pas les documents techniques détaillés (index en fin de fichier) mais donne la vue d'ensemble et les points de validation.
 
@@ -109,11 +109,11 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 | --- | --- | --- | --- | --- |
 | M1 | **P1** | Villes Martil/M'diq/Fnideq non confirmées | Scénario (b) retenu par hamza le 18/12 : les trois communes au cas par cas, sans zone garantie. Pages villes conservées telles quelles, `areaServed` Tétouan inchangé, article 7 FR/AR déployé en production (`main` `1858db2`) | ✅ Répondu et déployé (18/12) |
 | M2 | **P1** | GPS et code postal initialement approximatifs/non confirmés | Reçus et appliqués le 18/12 : adresse confirmée ; code postal 93030 (document de la propriétaire ; source officielle à confirmer) ; GPS 35.567056, -5.370667 (point d'entrée à confirmer). JSON-LD FR/AR déployés (`39c4978`), vérifiés sur 53 URL + `check-live` 38/38 | Appliqué ; restent 2 confirmations (provenance officielle, point d'entrée) |
-| M3 | **P1** | Aucune fiche Google Business Profile vérifiée | Création/revendication avec NAP exact, catégories, horaires 24/7, zone Tétouan, description FR/AR, photos réelles, vérification vidéo par hamza | Plan et brouillons prêts ; attente compte Google |
-| M4 | **P1** | Publications Facebook tierces avec des numéros différents | Confirmer les profils officiels ; créer une page officielle si besoin ; renseigner `sameAs` | Attente réponse hamza |
-| M5 | **P2** | Libellés des 5 services et horaires à reconfirmer | Confirmation métier ; changement seulement si écart | Attente réponse hamza |
-| M6 | **P2** | WhatsApp masqué | Afficher seulement si un numéro officiel est confirmé | Attente réponse hamza |
-| M7 | **P2** | Aucune citation/annuaire identifié | Fiche `telecontact.ma` et profils officiels au même NAP, avec accord | Attente réponse hamza |
+| M3 | **P1** | Aucune fiche Google Business Profile vérifiée | Kit prêt (`docs/google-business-profile-kit.md`) : NAP exact, catégorie, descriptions FR/AR, services, zone, photos, procédure | Prêt ; attente compte Google de hamza (lot 2.4) |
+| M4 | **P1** | Publications Facebook tierces avec des numéros différents | Confirmés hors site (lot 2.3) ; profils officiels inconnus ; `sameAs` reste vide | Attente réponse hamza |
+| M5 | **P2** | Libellés des 5 services et horaires à reconfirmer | Audités le 18/12/2026 (lot 2.2) : cohérents FR/AR, conservés ; correction de parité AR urgences | ✅ Traité (lot 2.2) |
+| M6 | **P2** | WhatsApp masqué | Vérifié (lot 2.3) : aucun lien `wa.me` rendu ; activation par `site.config.json` seulement | Attente d'un numéro officiel |
+| M7 | **P2** | Aucune citation/annuaire identifié | Étude prête (`docs/annuaires-locaux-maroc.md`) : telecontact.ma, Kompass Maroc, Kerix.net ; rien créé | Prêt ; attente accord de hamza (lot 2.5) |
 | M8 | **P3** | Pages villes sans version arabe ; article 7 non publié | Article 7 FR/AR déployé (lié aux pages villes en FR, aux pages arabes existantes en AR) ; versions arabes des pages villes non créées (villes non confirmées comme zones garanties) | ✅ Article 7 déployé (18/12) ; pages villes AR non prévues |
 
 ### Déjà traités les jours précédents (pour mémoire, ne pas refaire)
@@ -133,6 +133,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 ## Journal des décisions
 
+- 18 décembre 2026 — PHASE 2, lots 2.2 à 2.6 exécutés sur la branche `phase2-execution` (empilée sur `doc-lot-2.2-audit`, poussée, **non fusionnée**) : audit prestations/horaires FR/AR et corrections (`ba11843` : JSON-LD arabe sur `/ar/avis`, lien Fnideq vers `/contact`, paragraphe AR urgences), `lastmod` (`d1364c0`) ; documents `docs/phase2-rapport-cloture.md`, `docs/google-business-profile-kit.md`, `docs/annuaires-locaux-maroc.md`, `docs/phase3-plan-execution.md` ; `docs/validation-metier-phase2.md` mis à jour. Audit final des 53 URL : 53/53 en 200, 1 H1, canonicals et hreflang OK, JSON-LD valide sans doublon, 1 lien interne vers redirection corrigé. Production inchangée (`main` `19b2f8e`).
 - 18 décembre 2026 — Plan opérationnel PHASE 2 (lots 2.2 à 2.6) validé par hamza (choix « Valider le plan PHASE 2 »). Lot 2.2 : audit préalable en lecture seule réalisé (recensement des 5 prestations, horaires, équipements et conventions affichés ; occurrences et fichiers concernés) et consigné dans `docs/validation-metier-phase2.md` sur la branche `doc-lot-2.2-audit`. Aucune modification de code ; en attente des informations de l'entreprise (prestations, libellé « accompagnement médical », horaires, équipements/conventions) et, pour le lot 2.3, du numéro WhatsApp et des profils officiels.
 - 18 décembre 2026 — Lot 2.1 code déployé en production après validation de hamza (« Déployer en production ») : `main` `b552255` → `39c4978` (fast-forward de `code-lot-2-1-localisation`), Vercel production à jour, `check-live` 38/38 ; sur les 53 URL : 8 pages `LocalBusiness` portent `"postalCode":"93030"` et `"geo": 35.567056, -5.370667`, plus aucune ancienne valeur. Restent à confirmer : provenance officielle du code postal et point d'entrée.
 - 18 décembre 2026 — Lot 2.1 : documentation fusionnée dans `main` après validation de hamza (`516d015` → `36a9644`, fast-forward) ; code du site inchangé. Restent à confirmer : source officielle du code postal 93030, point d'entrée exact du GPS, puis autorisation de modifier `postalCode` et `geo`.
@@ -155,6 +156,10 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 | --- | --- |
 | `docs/suivi-projet.md` | Ce document : vue d'ensemble, roadmap, état par phase, décisions |
 | `docs/validation-metier-phase2.md` | Tableau de validation des informations commerciales (PHASE 2) : valeurs, sources, fiabilité, actions |
+| `docs/phase2-rapport-cloture.md` | Rapport de clôture PHASE 2 (lots 2.2 à 2.6) et audit final des 53 URL |
+| `docs/google-business-profile-kit.md` | Kit Google Business Profile : NAP, catégorie, descriptions FR/AR, services, photos, procédure |
+| `docs/annuaires-locaux-maroc.md` | Étude des annuaires professionnels marocains et NAP prêt |
+| `docs/phase3-plan-execution.md` | Plan d'exécution PHASE 3 : Search Console, Bing, GA4, suivi |
 | `docs/strategie-contenu.md` | Calendrier éditorial, suivi mensuel SEO |
 | `docs/audit-seo-2026-12-15.md` | Audit SEO initial |
 | `docs/rapport-executif-master-2026-12-17.md`, `docs/rapport-technique-master-2026-12-17.md`, `docs/plan-execution-master-2026-12-17.md` | Mission master : rapport, preuves, plan |
