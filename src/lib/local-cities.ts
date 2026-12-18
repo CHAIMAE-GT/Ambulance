@@ -120,7 +120,7 @@ export const localCities: LocalCity[] = [
     title: "Ambulance à Martil : demander un transport avec TAMUDA INJAD",
     seoTitle: "Ambulance Martil | Transport sanitaire | TAMUDA INJAD",
     description:
-      "TAMUDA INJAD, établie à Tétouan, étudie les demandes de transport sanitaire dont le départ ou l'arrivée est à Martil. Comment formuler la demande, ce qu'il faut préparer, ce que la page ne promet pas.",
+      "TAMUDA INJAD, établie à Tétouan, étudie les demandes de transport sanitaire au départ ou à l’arrivée de Martil. Ce qu’il faut préparer, sans promesse.",
     card: "Un trajet vers ou depuis Martil, organisé après confirmation au téléphone. La page décrit la démarche, pas une zone garantie.",
     image: "/photos/cabine.jpg",
     imageAlt:
@@ -202,7 +202,7 @@ export const localCities: LocalCity[] = [
     title: "Ambulance à M'diq : demander un transport avec TAMUDA INJAD",
     seoTitle: "Ambulance M'diq | Transport sanitaire | TAMUDA INJAD",
     description:
-      "TAMUDA INJAD, établie à Tétouan, étudie les demandes de transport sanitaire dont le départ ou l'arrivée est à M'diq. Comment formuler la demande, ce qu'il faut préparer, ce que la page ne promet pas.",
+      "TAMUDA INJAD, établie à Tétouan, étudie les demandes de transport sanitaire au départ ou à l’arrivée de M’diq. Ce qu’il faut préparer, sans promesse.",
     card: "Un trajet vers ou depuis M'diq, organisé après confirmation au téléphone. La page décrit la démarche, pas une zone garantie.",
     image: "/photos/interieur.jpg",
     imageAlt:
@@ -284,7 +284,7 @@ export const localCities: LocalCity[] = [
     title: "Ambulance à Fnideq : demander un transport avec TAMUDA INJAD",
     seoTitle: "Ambulance Fnideq | Transport sanitaire | TAMUDA INJAD",
     description:
-      "TAMUDA INJAD, établie à Tétouan, étudie les demandes de transport sanitaire dont le départ ou l'arrivée est à Fnideq. Comment formuler la demande, ce qu'il faut préparer, ce que la page ne promet pas.",
+      "TAMUDA INJAD, établie à Tétouan, étudie les demandes de transport sanitaire au départ ou à l’arrivée de Fnideq. Ce qu’il faut préparer, sans promesse.",
     card: "Un trajet vers ou depuis Fnideq, organisé après confirmation au téléphone. La page décrit la démarche, pas une zone garantie.",
     image: "/photos/interieur.jpg",
     imageAlt:

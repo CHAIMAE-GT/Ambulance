@@ -8,7 +8,7 @@ export const Route = createFileRoute("/_site/zone-intervention")({
   head: () =>
     pageMeta(
       "Ambulance à Tétouan : localisation et zone | TAMUDA INJAD",
-      "TAMUDA INJAD est établie avenue Hassan II, immeuble Mtalssi, n° 2, Riad Ouchak, à Tétouan. La carte et l’itinéraire. Les destinations hors ville sont confirmées à chaque demande.",
+      "TAMUDA INJAD, avenue Hassan II, immeuble Mtalssi, n° 2, Riad Ouchak, Tétouan. Carte, itinéraire et cadre des destinations hors ville, étudiées au cas par cas.",
       "/zone-intervention",
       [],
       "/photos/tetouan-giratoire.jpg",
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/_site/zone-intervention")({
 function Zone() {
   return (
     <main id="contenu">
-      <JsonLd data={webPageJsonLd({ path: "/zone-intervention", name: "Ambulance à Tétouan : localisation et zone | TAMUDA INJAD", description: "TAMUDA INJAD est établie avenue Hassan II, immeuble Mtalssi, n° 2, Riad Ouchak, à Tétouan. La carte et l’itinéraire. Les destinations hors ville sont confirmées à chaque demande." })} />
+      <JsonLd data={webPageJsonLd({ path: "/zone-intervention", name: "Ambulance à Tétouan : localisation et zone | TAMUDA INJAD", description: "TAMUDA INJAD, avenue Hassan II, immeuble Mtalssi, n° 2, Riad Ouchak, Tétouan. Carte, itinéraire et cadre des destinations hors ville, étudiées au cas par cas." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },

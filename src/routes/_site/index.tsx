@@ -9,7 +9,7 @@ export const Route = createFileRoute("/_site/")({
   head: () =>
     pageMeta(
       "Ambulance à Tétouan | Transport sanitaire | TAMUDA INJAD",
-      "TAMUDA INJAD, ambulance et transport sanitaire à Tétouan. Intervention 24h/24, accompagnement médical, transfert hospitalier, urgences et secours. Avenue Hassan II, Riad Ouchak.",
+      "TAMUDA INJAD, ambulance et transport sanitaire à Tétouan : intervention 24h/24, accompagnement médical, transfert hospitalier. Avenue Hassan II, Riad Ouchak.",
       "/",
       // Pas de preload de la vidéo : le fichier pèse plusieurs mégaoctets et
       // freinait le LCP. L'affiche (poster) est servie tout de suite, la vidéo

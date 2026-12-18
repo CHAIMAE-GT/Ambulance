@@ -54,9 +54,9 @@ export type BlogArticle = {
 
 const transportSanitaireFr: BlogContent = {
   title: "Organiser un transport sanitaire à Tétouan : les six informations à préparer",
-  seoTitle: "Organiser un transport sanitaire à Tétouan : les 6 informations à préparer",
+  seoTitle: "Organiser un transport sanitaire à Tétouan : les 6 infos clés",
   description:
-    "Départ, destination, créneau, accès, position, contact : les six informations qui rendent une demande de transport sanitaire à Tétouan plus claire. Sans aucune donnée médicale à transmettre.",
+    "Départ, destination, créneau, accès, position, contact : les six informations pour préparer un transport sanitaire à Tétouan, sans donnée médicale.",
   publishedAt: "2026-12-17",
   updatedAt: "2026-12-17",
   breadcrumb: "Organiser un transport sanitaire à Tétouan",
@@ -276,7 +276,7 @@ const sortieHopitalFr: BlogContent = {
   title: "Sortie d’hôpital à Tétouan : préparer le transport du retour",
   seoTitle: "Sortie d’hôpital à Tétouan : préparer le transport du retour",
   description:
-    "Heure de sortie, service, documents remis par l’équipe, accès au domicile : ce qui rend un retour d’hôpital organisable à Tétouan. Le transport se confirme avec l’entreprise, pas sur cette page.",
+    "Heure de sortie, service, documents, accès au domicile : ce qui rend un retour d’hôpital organisable à Tétouan. Le transport se confirme avec l’entreprise.",
   publishedAt: "2026-12-17",
   updatedAt: "2026-12-17",
   breadcrumb: "Sortie d’hôpital à Tétouan",
@@ -1073,7 +1073,7 @@ const trajetsIntervillesFr: BlogContent = {
   title: "Transport sanitaire entre Tétouan et Tanger, Rabat ou Casablanca",
   seoTitle: "Transport sanitaire entre Tétouan et Tanger, Rabat ou Casablanca",
   description:
-    "Ce qui change sur un long trajet : durée, attente, retour, confirmation. Aucun tarif ni délai n’est publié ici, et aucune ville n’est annoncée comme desservie sans vérification.",
+    "Ce qui change sur un long trajet : durée, attente, retour, confirmation. Aucun tarif ni délai publié, aucune ville annoncée comme desservie sans vérification.",
   publishedAt: "2026-12-17",
   updatedAt: "2026-12-17",
   breadcrumb: "Trajets entre villes depuis Tétouan",
@@ -1584,7 +1584,7 @@ const personneAgeeFr: BlogContent = {
   title: "Transporter un parent âgé à Tétouan sans voiture adaptée",
   seoTitle: "Transporter un parent âgé à Tétouan sans voiture adaptée",
   description:
-    "Les options réelles pour un rendez-vous médical quand la marche devient difficile : taxi, véhicule adapté, ambulance. Ce qui se décide au téléphone, et ce que le site ne décide pas.",
+    "Rendez-vous médical quand la marche devient difficile : taxi, véhicule adapté, ambulance. Ce qui se décide au téléphone et ce que le site ne décide pas.",
   publishedAt: "2026-12-17",
   updatedAt: "2026-12-17",
   breadcrumb: "Transporter un parent âgé à Tétouan",

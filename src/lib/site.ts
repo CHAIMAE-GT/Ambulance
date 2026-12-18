@@ -88,7 +88,7 @@ export const services: Service[] = [
     title: "Transport sanitaire à Tétouan",
     seoTitle: "Transport sanitaire à Tétouan | TAMUDA INJAD",
     description:
-      "TAMUDA INJAD organise le transport sanitaire à Tétouan : trajet en ambulance confirmé par téléphone, entre une adresse et un établissement. Pas de tarif publié, pas d’urgence vitale.",
+      "TAMUDA INJAD organise le transport sanitaire à Tétouan : trajet en ambulance confirmé par téléphone. Pas de tarif publié ; urgence vitale : 15 ou 141.",
     card: "Un trajet en ambulance lorsque la personne doit être déplacée dans des conditions adaptées à sa mobilité, après confirmation de la demande.",
     image: "/photos/flotte-tamuda.jpg",
     imageAlt: "Plusieurs ambulances TAMUDA INJAD stationnées en file le long d’une rue, à Tétouan.",
@@ -198,7 +198,7 @@ export const services: Service[] = [
     title: "Intervention 24h/24 et 7j/7 à Tétouan",
     seoTitle: "Ambulance 24h/24 à Tétouan | TAMUDA INJAD",
     description:
-      "TAMUDA INJAD annonce une intervention 24h/24 et 7j/7 à Tétouan. Trois numéros pour appeler à toute heure. Le transport est confirmé lors de l’échange, sans délai publié.",
+      "Intervention 24h/24 et 7j/7 annoncée par TAMUDA INJAD à Tétouan. Trois numéros pour appeler à toute heure ; le transport est confirmé à l’échange, sans délai.",
     card: "Une ligne ouverte de jour comme de nuit. La réalisation d’un trajet précis est confirmée au moment de l’appel, sans délai d’arrivée affiché.",
     image: "/photos/intervention-tamuda.jpg",
     imageAlt: "Convoi d’ambulances TAMUDA INJAD circulant sur une avenue de Tétouan.",
@@ -302,7 +302,7 @@ export const services: Service[] = [
     title: "Accompagnement médical pendant le transport",
     seoTitle: "Accompagnement médical à Tétouan | TAMUDA INJAD",
     description:
-      "Accompagnement médical annoncé par TAMUDA INJAD à Tétouan : présence prévue pendant un transport sanitaire. Les modalités exactes sont confirmées par l’entreprise, sans protocole de soins sur ce site.",
+      "Accompagnement médical annoncé par TAMUDA INJAD à Tétouan : présence pendant le transport, modalités confirmées par l’entreprise, sans protocole de soins.",
     card: "Une présence prévue pendant le trajet, lorsque la demande le justifie. Les conditions exactes sont dites par l’entreprise, pas sur cette page.",
     image: "/photos/cabine-ambulance-interieur.jpg",
     imageAlt: "Membre d’équipe en tenue devant le moniteur patient, dans l’habitacle d’une ambulance TAMUDA INJAD.",
@@ -405,7 +405,7 @@ export const services: Service[] = [
     title: "Transfert hospitalier à Tétouan",
     seoTitle: "Transfert hospitalier à Tétouan | TAMUDA INJAD",
     description:
-      "Transfert hospitalier avec TAMUDA INJAD à Tétouan : trajet entre deux établissements ou vers une adresse, organisé après confirmation. Coordonnées, préparation et limites du service.",
+      "Transfert hospitalier avec TAMUDA INJAD à Tétouan : trajet entre deux établissements ou vers une adresse, organisé après confirmation. Coordonnées.",
     card: "Organiser un trajet entre deux établissements de santé, ou entre un établissement et une adresse, une fois la demande confirmée.",
     image: "/photos/ambulance-tamuda.jpg",
     imageAlt: "Ambulances TAMUDA INJAD stationnées en file dans une rue de Tétouan, avec des membres de l’équipe.",
@@ -513,7 +513,7 @@ export const services: Service[] = [
     title: "Urgences et secours : ce qu’il faut savoir",
     seoTitle: "Urgences et secours à Tétouan | TAMUDA INJAD",
     description:
-      "Urgences et secours : TAMUDA INJAD est une entreprise de transport à Tétouan, pas le SAMU. En urgence vitale, appelez le 15 ou le 141. Sinon, contactez l’entreprise pour un transport.",
+      "TAMUDA INJAD est une entreprise de transport sanitaire à Tétouan, pas le SAMU. Urgence vitale : appelez le 15 ou le 141. Sinon, contactez l’entreprise.",
     card: "Une prestation annoncée par l’entreprise, distincte des secours publics. En danger immédiat : 15 ou 141, avant tout autre appel.",
     image: "/photos/base-tamuda.jpg",
     imageAlt: "Vue aérienne des ambulances et des locaux de TAMUDA INJAD à Tétouan.",
