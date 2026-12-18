@@ -1,6 +1,6 @@
 # Suivi du projet TAMUDA INJAD — document central
 
-Dernière mise à jour : 18 décembre 2026 (13 h 40 UTC / 14 h 40 heure de Paris), PHASE 1.
+Dernière mise à jour : 18 décembre 2026 (13 h 50 UTC / 14 h 50 heure de Paris), PHASE 1 — LOT A exécuté.
 
 Ce document centralise l'état du projet, la feuille de route en 6 phases et les décisions validées. Il ne remplace pas les documents techniques détaillés (index en fin de fichier) mais donne la vue d'ensemble et les points de validation.
 
@@ -19,7 +19,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 | Phase | Contenu | Statut |
 | --- | --- | --- |
-| PHASE 1 | Finalisation technique et qualité du site | En cours — audit livré, corrections en attente de validation |
+| PHASE 1 | Finalisation technique et qualité du site | En cours — LOT A exécuté et vérifié ; LOT B en attente de validation |
 | PHASE 2 | Validation métier et SEO local | À venir après validation de la phase 1 |
 | PHASE 3 | Référencement, indexation et analytics | À venir |
 | PHASE 4 | Fonctionnalités, conversion et stratégie éditoriale | À venir |
@@ -32,7 +32,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 - **Production** : `https://ambulancetamuda.vercel.app`, déployée depuis `main`. `scripts/check-live.mjs` : **38/38**.
 - **URL** : sitemap 51 URL (29 FR + 22 AR), 132 balises `xhtml:link`, 51/51 en 200.
 - **Blog** : 11 articles FR + 11 AR (articles 1-6 et 8-12 du calendrier) ; article 7 en attente de la confirmation des villes (Phase 2).
-- **Outils** : `npm run typecheck` 0 erreur ; `npm run lint` 0 erreur, 1 avertissement ; `npm run build` OK ; tests lib 65/65 ; tests scripts 199/207 (8 échecs liés au gabarit, voir P1-1).
+- **Outils** (après LOT A) : `npm run typecheck` 0 erreur ; `npm run lint` 0 erreur, 0 avertissement ; `npm run build` OK ; tests lib 65/65 ; tests scripts 207 au total dont 199 réussis, 0 échec et 8 ignorés conditionnellement (consignes du gabarit `.grok` absentes du dépôt du site).
 - **Fonctionnalités réelles** : avis clients inactifs (message explicite, formulaire masqué ; base Postgres et jeton non configurés) ; GA4 inactif (aucune bannière, aucune requête Google) ; Search Console non vérifiée ; WhatsApp masqué ; domaine toujours sur `.vercel.app`. Tout cela est volontairement reporté aux phases suivantes ou à la phase 6.
 
 ## PHASE 1 — Audit technique et finalisation du site existant
@@ -52,8 +52,8 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 
 | ID | Priorité | Problème vérifié | Correction proposée | Fichiers / paramètres | Risque | Résultat attendu |
 | --- | --- | --- | --- | --- | --- | --- |
-| P1-1 | **P1** | `npm test` échoue : 8 tests sur 207 attendent des fichiers du gabarit absents du dépôt (`.grok/skills/og/SKILL.md`, `.grok/app-env.json`, sections d'AGENTS.md). Les 65 tests applicatifs passent. | Rendre ces 4 blocs de tests conditionnels (les ignorer proprement quand les fichiers gabarit n'existent pas) sans toucher aux tests de l'application. | `scripts/brand-check.test.mjs`, `scripts/check-auth-invariant.test.mjs`, `scripts/with-app-env.test.mjs`, `scripts/write-atomic.test.mjs` | Faible (tests uniquement, aucun runtime) | `npm test` vert : 207/207 + 65/65 ; les régressions réelles redeviennent visibles |
-| P1-2 | **P1** | 1 avertissement ESLint : `react-refresh/only-export-components` sur `src/components/reviews.tsx:16` (le fichier exporte un composant et des constantes/fonctions). | Déplacer les constantes/fonctions non composants dans un module dédié (ou désactiver la règle sur ce fichier avec justification) ; aucun changement de comportement. | `src/components/reviews.tsx`, `src/components/reviews-copy.ts` (nouveau) et imports | Très faible | `npm run lint` : 0 erreur, 0 avertissement |
+| P1-1 — **fait (LOT A)** | **P1** | `npm test` échouait : 8 tests sur 207 attendent des fichiers du gabarit absents du dépôt (`.grok/skills/og/SKILL.md`, `.grok/app-env.json`, sections d'AGENTS.md). | **Appliqué** : ces blocs sont ignorés conditionnellement quand les fichiers gabarit n'existent pas ; les 65 tests applicatifs et les autres tests de scripts restent actifs. | `scripts/brand-check.test.mjs`, `scripts/check-auth-invariant.test.mjs`, `scripts/with-app-env.test.mjs`, `scripts/write-atomic.test.mjs` | Faible (tests uniquement, aucun runtime) | ✅ `npm test` sort en 0 : 199 réussis, 0 échec, 8 ignorés (gabarit absent) + 65/65 lib |
+| P1-2 — **fait (LOT A)** | **P1** | 1 avertissement ESLint : `react-refresh/only-export-components` sur `src/components/reviews.tsx`. | **Appliqué** : `reviewCopy` sorti dans `src/components/reviews-copy.ts` ; imports mis à jour dans `reviews.tsx`, `_site/avis.tsx`, `_site/ar/avis.tsx`. Aucun changement de texte ni de rendu. | `src/components/reviews.tsx`, `src/components/reviews-copy.ts` (nouveau), `src/routes/_site/avis.tsx`, `src/routes/_site/ar/avis.tsx` | Très faible | ✅ `npm run lint` : 0 erreur, 0 avertissement |
 | P2-1 | **P2** | Erreur console sur les 51 pages : script plateforme `https://grok.com/grok-app-builder/extensions.js` bloqué par la CSP (aucun impact visiteur). | Poser `VITE_GROK_EXTENSIONS=0` dans les variables de build Vercel (Production + Preview) puis redéployer ; le code gère déjà ce cas (test existant). | Variable Vercel `VITE_GROK_EXTENSIONS` | Nul à faible (vérifier pages après) | Console propre sur les 51 pages |
 | P2-2 | **P2** | 14 meta descriptions dépassent 165 caractères (jusqu'à 214) et 1 title dépasse 65 (`/blog/organiser-transport-sanitaire-tetouan`, 74). Google tronque. | Réécrire les descriptions au-delà de 160 et raccourcir ce title en gardant le sens et le mot-clé ; propositions soumises avant application (contenus validés). | `src/lib/site.ts`, `src/routes/_site/ambulance-*.tsx`, `src/lib/blog.ts`, `src/lib/content-ar.ts` (textes FR/AR) | Faible (texte SEO validé à relire) | Balises dans les longueurs recommandées, sans perte de sens |
 | P2-3 | **P2** | Accueil : la vidéo représente l'essentiel du poids mobile (480p 3,3 Mo ; 720p 6,8 Mo). LCP mesuré 2,2 s sur profil 4G lente simulée. | Proposer un montage court en boucle (10-15 s) ou un chargement différé après l'affiche, sans changer les photos ni le rendu validé ; mesure avant/après. | `public/videos/*`, `src/routes/_site/index.tsx`, `media-source/`, `docs/performance.md` | Moyen (validation du rendu par l'entreprise) | Transfert mobile réduit, rendu validé conservé |
@@ -63,6 +63,13 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 | P3-2 | P3 | Pas de limitation de tentatives sur le login admin (`adminLogin`). | Ajouter une temporisation progressive / compteur d'échecs par instance (à défaut d'un store partagé), sans changer l'API. | `src/lib/reviews.server.ts`, test | Faible | Tentatives répétées ralenties ; fonctionnalité avis toujours inactive en attendant la Phase 4 |
 | P3-3 | P3 | Dossier `public/photos` à 12 Mo ; fichiers JPEG de repli 230-375 Ko ; au moins un fichier non référencé (`palais.jpg` à confirmer). | Compresser les JPEG de repli, retirer le fichier inutilisé après vérification ; conserver toutes les photos réelles servies. | `public/photos/*` | Faible | Moins de poids déployé, aucune photo supprimée sans vérification |
 | P3-4 | P3 | Documentation partiellement datée (`docs/mise-en-production.md` mentionne encore `e91fc1f`, 47 URL, 9 articles). | Ce document central devient la référence ; ajouter un renvoi en tête de `docs/mise-en-production.md` sans réécrire l'historique. | `docs/suivi-projet.md`, `docs/mise-en-production.md` | Nul | Point d'entrée unique de suivi |
+
+### LOT A — exécuté et vérifié le 18 décembre 2026
+
+- P1-1 et P1-2 appliqués (ci-dessus).
+- Vérifications après correction : `npm test` exit 0 (207 tests : 199 réussis, 0 échec, 8 ignorés gabarit ; 65/65 lib), `npm run lint` 0 erreur / 0 avertissement, `npm run typecheck` 0 erreur, `npm run build` OK.
+- Vérification fonctionnelle locale (Playwright 390 px) : `/avis`, `/ar/avis`, `/admin/avis`, `/`, `/blog/ambulance-nuit-tetouan` en 200, un seul H1, aucun débordement, aucune erreur console applicative ; `check-live` local 35/38 (les 3 contrôles restants sont les en-têtes propres à Vercel).
+- Aucun changement de contenu, de photo, de carrousel ni de design. Aucun DNS ni variable Vercel touchés.
 
 ### Déjà traités les jours précédents (pour mémoire, ne pas refaire)
 
@@ -83,6 +90,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 - 17-18 décembre 2026 — Articles 11 et 12 du blog rédigés en FR et AR, publiés en production (`main` `592de8c` → `dcd7ba1`), 51 URL, `check-live` 38/38.
 - 18 décembre 2026 — Réordonnancement du projet : le domaine `tamudainjad.com` devient la PHASE 6, après validation des phases 1 à 5. Le site reste sur `ambulancetamuda.vercel.app`.
 - 18 décembre 2026 — PHASE 1 : audit technique livré (ce document) ; aucune correction exécutée avant validation.
+- 18 décembre 2026 — LOT A validé et exécuté : P1-1 (tests du gabarit conditionnels) et P1-2 (`reviewCopy` isolé) ; tests, lint, typecheck et build verts ; production à revérifier après déploiement sur `main`.
 
 ## Index des documents
 
