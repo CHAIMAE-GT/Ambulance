@@ -26,14 +26,13 @@ Réserve de lecture : la mesure « avant » traverse Internet jusqu'à Vercel, l
 
 ## Ce qui a changé
 
-1. **Vidéo d'accueil** — source 1080p60 à 21,5 Mbit/s (141 Mo) remplacée par deux fichiers générés depuis la même source, même montage, même durée : `tamuda-injad-720.mp4` (6,8 Mo) pour les écrans ≥ 768 px et `tamuda-injad-480.mp4` (3,3 Mo) en dessous. Audio retiré (la vidéo est `muted`). `preload="none"` et affiche (`poster`) servie immédiatement : la vidéo ne bloque plus le premier rendu.
+1. **Vidéo d'accueil** — source 1080p60 à 21,5 Mbit/s (141 Mo) remplacée par deux fichiers générés depuis la même source, même montage : `tamuda-injad-720.mp4` pour les écrans ≥ 768 px et `tamuda-injad-480.mp4` en dessous. **Mise à jour du 18 décembre 2026 (accord de l'entreprise)** : boucle de 12 s (passage 0–12 s, sans recadrage) — 1,4 Mo en 720p et 678 Ko en 480p au lieu de 6,8 Mo et 3,3 Mo ; mesure locale mobile : transfert 3,29 → 0,71 Mo, LCP inchangé (2 240 → 2 252 ms). Audio retiré (la vidéo est `muted`). `preload="none"` et affiche (`poster`) servie immédiatement : la vidéo ne bloque plus le premier rendu.
 2. **Le fichier source n'est plus déployé** : déplacé dans `media-source/` (hors `public/`), avec la commande ffmpeg documentée.
 3. **Polices** — `@import` Google Fonts retiré de `src/styles.css`, chargement par `<link>` avec `preconnect` conservé : un aller-retour bloquant en moins.
 4. **Cache et en-têtes** — `vercel.json` : `immutable` un an sur `/assets`, 30 jours sur `/photos` et `/videos`, `Permissions-Policy` et `media-src` ajoutés à la CSP.
 
 ## Ce qui reste à faire, avec l'accord de l'entreprise
 
-- **Montage court (10–15 s en boucle)** : diviserait encore le poids par 3 à 5. Cela change le contenu de la vidéo, donc ce n'est pas fait sans validation.
 - **Captures plus légères** : les photos du dossier `public/photos` pèsent 5,4 Mo au total ; les convertir toutes en WebP ≤ 100 Ko et fixer `width`/`height` partout supprimerait les derniers décalages de mise en page.
 - **Préchargement de l'image LCP** : sur les pages service, l'image d'en-tête peut recevoir `fetchpriority="high"` de façon systématique (déjà le cas sur les pages villes et services via `ServiceBody`).
 
