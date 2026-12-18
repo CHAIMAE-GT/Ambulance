@@ -90,7 +90,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 - 17-18 décembre 2026 — Articles 11 et 12 du blog rédigés en FR et AR, publiés en production (`main` `592de8c` → `dcd7ba1`), 51 URL, `check-live` 38/38.
 - 18 décembre 2026 — Réordonnancement du projet : le domaine `tamudainjad.com` devient la PHASE 6, après validation des phases 1 à 5. Le site reste sur `ambulancetamuda.vercel.app`.
 - 18 décembre 2026 — PHASE 1 : audit technique livré (ce document) ; aucune correction exécutée avant validation.
-- 18 décembre 2026 — LOT A validé et exécuté : P1-1 (tests du gabarit conditionnels) et P1-2 (`reviewCopy` isolé) ; tests, lint, typecheck et build verts ; production à revérifier après déploiement sur `main`.
+- 18 décembre 2026 — LOT A validé et exécuté : P1-1 (tests du gabarit conditionnels) et P1-2 (`reviewCopy` isolé) ; tests, lint, typecheck et build verts ; déployé sur `main` (`917cb40`, suivi `c643ab0`), production revérifiée : `check-live` 38/38, `/avis`, `/ar/avis`, `/admin/avis` en 200 avec le message d'inactivité attendu, aucune erreur console applicative.
 
 ## Index des documents
 
