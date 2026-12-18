@@ -16,6 +16,10 @@ import { handOver, parseWriteAtomicArgs, stagingError } from "./write-atomic.mjs
 
 const TEMPLATE_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SCRIPT = join(TEMPLATE_ROOT, "scripts/write-atomic.mjs");
+// Les recettes de hand-over testées ici vivent dans .grok/skills/og du gabarit,
+// absent du dépôt du site : on ignore ce test quand ce dossier n'existe pas.
+const OG_SKILL_DIR = join(TEMPLATE_ROOT, ".grok/skills/og");
+const OG_SKILL_PRESENT = existsSync(OG_SKILL_DIR) && existsSync(join(OG_SKILL_DIR, "references"));
 
 function makeWorkspace() {
   const root = mkdtempSync(join(tmpdir(), "write-atomic-"));
@@ -164,7 +168,7 @@ test("cli: relative paths follow the script's root, not the caller's cwd", () =>
   assert.equal(existsSync(join(root, "public/og.jpg")), false);
 });
 
-test("every hand-over the og skill prints is one this script accepts", () => {
+test("every hand-over the og skill prints is one this script accepts", { skip: OG_SKILL_PRESENT ? false : "consignes du gabarit .grok/skills/og absentes du dépôt du site" }, () => {
   // The card and banner recipes live in the skill's references/, not SKILL.md.
   const skillDir = join(TEMPLATE_ROOT, ".grok/skills/og");
   const docs = [

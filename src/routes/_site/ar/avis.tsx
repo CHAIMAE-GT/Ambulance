@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArCtaBand } from "@/components/ar";
 import { JsonLd } from "@/components/blocks";
-import { ReviewCard, ReviewForm, reviewCopy } from "@/components/reviews";
+import { ReviewCard, ReviewForm } from "@/components/reviews";
+import { reviewCopy } from "@/components/reviews-copy";
 import { getApprovedReviews } from "@/lib/reviews-fns";
 import { businessJsonLd, pageMeta, webPageJsonLd } from "@/lib/site";
 
