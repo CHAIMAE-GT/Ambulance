@@ -107,3 +107,40 @@ Règles : uniquement des photos fournies par l'entreprise ; aucune image génér
 - Créer ou revendiquer la fiche, faire la vérification demandée par Google.
 - Valider les textes FR/AR, les photos et la zone.
 - Communiquer l'URL de la fiche pour l'ajout dans `sameAs`.
+
+---
+
+## 13. Mise à jour du 19 décembre 2026 — vérification publique et éléments de validation
+
+- Recherche publique Google Maps (sans connexion) le 19/12/2026 : « Impossible de trouver TAMUDA INJAD dans Google Maps » pour le nom ; idem pour le numéro `0667082907`. Aucune fiche publique trouvée. Un homonyme différent existe à Casablanca (« Ambulance casablanca injad », autre adresse, autre téléphone, site `marocinjad.com`) : **ne pas le revendiquer, ne pas le confondre**.
+- Aucune fiche créée ni revendiquée ; la vérification définitive se fait avec le compte Google de l'entreprise dans Google Maps / Business Profile.
+- Le champ « Site web » devra pointer vers `https://ambulancetamuda.vercel.app` aujourd'hui, puis `https://tamudainjad.com` après la migration (§ guide de migration).
+
+### 13.1 Questions fréquentes préparées (à saisir dans « Questions et réponses » après publication)
+
+**FR**
+1. *Quelles prestations propose TAMUDA INJAD ?* — Transport sanitaire, intervention 24h/24 – 7j/7, accompagnement médical, transfert hospitalier, urgences et secours.
+2. *Où se trouve l'entreprise ?* — Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan.
+3. *Quels numéros appeler ?* — 066 708 2907, 0539 96 23 23, 0539 96 56 56 ; tamuda.injad@gmail.com.
+4. *Intervenez-vous à Martil, M'diq ou Fnideq ?* — Ces demandes sont étudiées au cas par cas, sans zone garantie ; la zone principale est Tétouan.
+5. *Combien coûte un transport ?* — Aucun tarif n'est publié ; les conditions sont confirmées par téléphone avant le départ.
+6. *Que faire en cas d'urgence vitale ?* — Appelez d'abord le 15 (Protection civile) ou le 141 (SAMU). TAMUDA INJAD est une entreprise privée de transport sanitaire.
+
+**AR**
+1. *ما الخدمات التي تقدمها TAMUDA INJAD؟* — النقل الصحي، التدخل 24 ساعة/24 و7 أيام في الأسبوع، المرافقة الطبية، النقل بين المؤسسات الاستشفائية، الحالات الطارئة والإنقاذ.
+2. *أين مقر الشركة؟* — شارع الحسن الثاني، عمارة متلسي، رقم 2، حي رياض وشناك، تطوان.
+3. *ما الأرقام التي يمكن الاتصال بها؟* — 066 708 2907، 0539 96 23 23، 0539 96 56 56؛ tamuda.injad@gmail.com.
+4. *هل تتدخلون في مرتيل أو المضيق أو الفنيدق؟* — تُدرس هذه الطلبات حالة بحالة، دون منطقة مضمونة؛ المنطقة الرئيسية هي تطوان.
+5. *كم يكلف النقل؟* — لا تُنشر أي تعريفة؛ تُؤكَّد الشروط هاتفيًا قبل الانطلاق.
+6. *ماذا نفعل في حالة الخطر المباشر على الحياة؟* — اتصلوا أولًا بـ15 (الوقاية المدنية) أو 141 (المساعدة الطبية المستعجلة). TAMUDA INJAD شركة خاصة للنقل الصحي.
+
+### 13.2 Informations de validation requises (côté entreprise / directeur)
+
+- Compte Google de l'entreprise (aucun compte créé ici) ; accès à Google Maps / Business Profile.
+- Justificatif d'activité et coordonnées : nom exact `TAMUDA INJAD`, adresse complète, 3 numéros, e-mail, site.
+- Confirmation écrite des horaires (24h/24, 7j/7) avant saisie — le site les annonce déjà ; le formulaire GBP demande une confirmation explicite.
+- Confirmation de la zone : **Tétouan** uniquement ; Martil, M'diq et Fnideq non garanties.
+- Photos réelles fournies par l'entreprise (voir § 8) ; logo.
+- Position exacte de l'entrée de l'immeuble pour le repère (point de référence : 35.567056, -5.370667, boulevard Hassan II ; entrée non confirmée à distance).
+- Mode de vérification Google (vidéo, téléphone ou courrier) : étape sur place avec caméra et documents de l'entreprise ; impossible depuis le sandbox.
+- Aucun avis rédigé à la place d'un client ; les avis viendront de vrais clients après le service.

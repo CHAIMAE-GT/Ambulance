@@ -33,8 +33,8 @@ La CSP de `vercel.json` autorise déjà `https://www.googletagmanager.com` (scri
 
 ## Étapes côté Google (rappel)
 
-1. https://analytics.google.com → *Créer une propriété* : nom `TAMUDA INJAD`, fuseau **GMT+1 (Casablanca)**, devise **MAD**.
-2. Créer un **flux de données Web** avec l'URL du site (`https://tamudainjad.ma` ou l'URL actuelle).
+1. https://analytics.google.com → *Créer une propriété* : nom `TAMUDA INJAD`, fuseau **Casablanca (GMT+1)**, devise **MAD**.
+2. Créer un **flux de données Web** avec l'URL du site (`https://ambulancetamuda.vercel.app` aujourd'hui, puis `https://tamudainjad.com` après migration).
 3. Copier l'**identifiant de mesure** `G-…` dans la variable `VITE_GA_MEASUREMENT_ID`.
 4. Définir les événements clés (conversions) : les clics sur les liens `tel:` et le bouton « Appeler ».
 5. Après quelques jours de trafic, vérifier dans GA4 → Rapports → Temps réel que les visites arrivent, et l'absence de données avant acceptation dans un test privé.
@@ -75,3 +75,17 @@ Sans variable, aucune balise n'est rendue (`src/lib/site-verification.ts`). Les 
 
 - la présence de `<meta name="google-site-verification" content="…">` dans le `<head>` du HTML initial (SSR), une seule balise, format valide ; si `VITE_GOOGLE_SITE_VERIFICATION` est définie dans l'environnement de la commande, la valeur est comparée sans être affichée ;
 - `<meta name="msvalidate.01" content="…">` : unique et valide si présente, exigée et comparée si `VITE_BING_SITE_VERIFICATION` est définie.
+
+
+## État au 19 décembre 2026 — GA4 préparé, inactif
+
+- `VITE_GA_MEASUREMENT_ID` **non fournie** dans Vercel : aucun script `googletagmanager`/`gtag` n'est servi, aucune bannière n'apparaît, les événements ne partent pas. Ne pas inventer d'identifiant.
+- Code prêt et testé (`.test.ts` couvre la validation de l'identifiant et le stockage du consentement) ; événements définis dans `src/lib/analytics.ts` (`clic_telephone`, `clic_email`, `ouverture_mailto`, `clic_whatsapp` conditionnel — `whatsappPhone` vide dans `site.config.json`, donc aucun lien WhatsApp n'est affiché).
+- Procédure exacte (étape hamza) :
+  1. https://analytics.google.com → Administrateur → **Créer une propriété** : `TAMUDA INJAD`, fuseau **Casablanca**, devise **MAD**.
+  2. Créer un **flux de données Web** : URL `https://ambulancetamuda.vercel.app` (puis mettre à jour/mettre `https://tamudainjad.com` après migration) ; nom du flux `Site TAMUDA INJAD`.
+  3. Copier l'**identifiant de mesure** `G-…` (format public, ce n'est pas un secret).
+  4. Vercel → projet `ambulancetamuda` → Settings → Environment Variables → ajouter `VITE_GA_MEASUREMENT_ID` = `G-…` (Production et Preview) → redéployer.
+  5. Dans GA4 → Administrateur → Événements : déclarer comme événements clés `clic_telephone` et `ouverture_mailto` (puis `clic_whatsapp` si un numéro officiel est ajouté un jour).
+  6. Vérifier dans GA4 → Rapports → Temps réel : aucune donnée avant « Accepter » ; données présentes après acceptation uniquement (consentement préalable).
+- Aucune donnée GA4 n'est disponible à ce jour ; ne pas prétendre que la mesure fonctionne avant ces étapes et une vérification en direct.

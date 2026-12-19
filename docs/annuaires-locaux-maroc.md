@@ -55,3 +55,87 @@ Remarques :
 - Ajouter l'URL de la fiche dans `sameAs` uniquement si le profil est officiel et revendiqué (branche dédiée, tests, Preview).
 - Contrôler régulièrement que les fiches restent au même NAP (une fois par trimestre, ou au suivi mensuel PHASE 4).
 - Ne créer de nouvelles citations que sur des plateformes réelles et pertinentes, une à une.
+
+---
+
+## 7. Kit prêt à publier — mise à jour du 19 décembre 2026
+
+Vérification du 19/12/2026 : aucune fiche TAMUDA INJAD trouvée sur Telecontact, Kerix ni Kompass (recherche web `site:` et recherche plein texte). Aucune fiche, aucun compte créé ; aucune souscription.
+
+### 7.1 NAP exact à recopier partout
+
+- Nom / raison sociale : **TAMUDA INJAD** (jamais de mots-clés dans le nom)
+- Adresse : **Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak** ; ville **Tétouan** ; code postal **93030** (valeur publiée sur le site ; provenance officielle à confirmer — garder 93030 partout d'ici là) ; région **Tanger-Tétouan-Al Hoceïma** ; pays **Maroc**
+- Téléphones : **066 708 2907** (principal) ; **0539 96 23 23** ; **0539 96 56 56** (ou format `+212…` selon le formulaire)
+- E-mail : **tamuda.injad@gmail.com**
+- Site : **https://ambulancetamuda.vercel.app** (ou `https://tamudainjad.com` après migration du domaine)
+- Horaires : **ne rien saisir sans confirmation écrite** (le site annonce 24h/24, 7j/7)
+- Zone : **Tétouan** uniquement (Martil, M'diq, Fnideq : au cas par cas, jamais en zone garantie)
+- Catégorie : **Ambulances / Transport sanitaire / Ambulance service** selon la liste de l'annuaire ; ne jamais choisir Hôpital, Clinique, SAMU ou Protection civile
+- Services annoncés (les 5, rien de plus) : transport sanitaire ; intervention 24h/24 – 7j/7 ; accompagnement médical ; transfert hospitalier ; urgences et secours
+
+### 7.2 Textes prêts à coller
+
+**Description courte FR** :
+> TAMUDA INJAD, entreprise privée de transport sanitaire à Tétouan : transport sanitaire, intervention 24h/24 – 7j/7, accompagnement médical, transfert hospitalier, urgences et secours. Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan. Tél. : 066 708 2907 / 0539 96 23 23 / 0539 96 56 56. E-mail : tamuda.injad@gmail.com. En urgence vitale, appelez le 15 ou le 141.
+
+**Description longue FR** :
+> TAMUDA INJAD est une entreprise privée de transport sanitaire basée à Tétouan. Elle annonce cinq prestations : transport sanitaire, intervention 24h/24 et 7j/7, accompagnement médical, transfert hospitalier, urgences et secours. Son siège se trouve Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, à Tétouan. Trois numéros sont publiés : 066 708 2907, 0539 96 23 23 et 0539 96 56 56, ainsi que l'e-mail tamuda.injad@gmail.com. La zone principale est Tétouan ; les demandes pour Martil, M'diq ou Fnideq sont étudiées au cas par cas, sans zone garantie. Aucun tarif n'est publié : les conditions sont confirmées par téléphone avant le départ. TAMUDA INJAD est une entreprise privée, distincte des secours publics : en urgence vitale, appelez le 15 (Protection civile) ou le 141 (SAMU).
+
+**Description courte AR** :
+> TAMUDA INJAD شركة خاصة للنقل الصحي بتطوان: النقل الصحي، التدخل 24 ساعة/24 و7 أيام في الأسبوع، المرافقة الطبية، النقل بين المؤسسات الاستشفائية، الحالات الطارئة والإنقاذ. العنوان: شارع الحسن الثاني، عمارة متلسي، رقم 2، حي رياض وشناك، تطوان. الهاتف: 066 708 2907 / 0539 96 23 23 / 0539 96 56 56. البريد: tamuda.injad@gmail.com. في حالة الخطر المباشر على الحياة اتصلوا بـ15 أو 141.
+
+**Description longue AR** :
+> TAMUDA INJAD شركة خاصة للنقل الصحي مقرّها بتطوان. تعلن خمس خدمات: النقل الصحي، والتدخل 24 ساعة على 24 و7 أيام في الأسبوع، والمرافقة الطبية، والنقل بين المؤسسات الاستشفائية، والحالات الطارئة والإنقاذ. العنوان: شارع الحسن الثاني، عمارة متلسي، رقم 2، حي رياض وشناك، تطوان. ثلاثة أرقام: 066 708 2907، 0539 96 23 23، 0539 96 56 56، والبريد الإلكتروني tamuda.injad@gmail.com. المنطقة الرئيسية هي تطوان؛ أما الطلبات من مرتيل أو المضيق أو الفنيدق فتُدرس حالة بحالة، دون منطقة مضمونة. لا تُنشر أي تعريفة: تُؤكَّد الشروط هاتفيًا قبل الانطلاق. TAMUDA INJAD شركة خاصة تختلف عن خدمات الإنقاذ العمومية: في حالة طارئة تهدد الحياة اتصلوا بـ15 (الوقاية المدنية) أو 141 (المساعدة الطبية المستعجلة).
+
+**Photos réelles** (dossier `/photos/`) : `ambulance-devant-agence.jpg` (couverture), `agence-vue-aerienne.jpg`, `agence-aerienne-matin.jpg`, `cortege-ambulances-aerien.jpg`, `ambulances-file-rue.jpg`, `ambulance-marquage-arabe.jpg`, `equipe-et-ambulances.jpg`, `cabine-ambulance-interieur.jpg`, `brancard-ambulance.jpg`, `sac-urgences-ouvert.jpg` ; logo `/images/logo.png` (ou version HD fournie).
+
+### 7.3 Champs propres à chaque annuaire
+
+**Telecontact.ma** — formulaire `telecontact.ma/ajouter-entreprise` → « Une société » → `trouver/inscription_etablissement.php`, en 4 étapes :
+1. Informations de base : raison sociale, type « Siège », adresse, ville Tétouan, quartier Riad Ouchak, code postal 93030, téléphones, e-mail, site, position sur la carte (longitude -5.370667 / latitude 35.567056 — repère à vérifier sur place).
+2. Informations juridiques **(à fournir par l'entreprise, aucune invention)** : forme juridique, année de création, effectif, capital, ICE (15 chiffres), identifiant fiscal, patente, RC, ville du RC.
+3. Dirigeants : nom, prénom, fonction, téléphone, e-mail.
+4. Activités : rubrique « Ambulances / Transport sanitaire » selon la liste ; description courte ou longue ; photos/logo si proposés.
+Conditions tarifaires : inscription de base annoncée gratuite ; ne souscrire aucune option payante sans accord.
+
+**Kerix.net** — inscription de base 100 % gratuite d'après la FAQ du site ; chaque demande est examinée par l'équipe Kerix avant publication. Soumettre via le formulaire d'inscription ou par e-mail (adresse sur la FAQ) : raison sociale, activité « Transport sanitaire / Ambulances », adresse complète, 3 téléphones, e-mail, site, description courte ou longue, ville Tétouan. Refuser toute offre payante.
+
+**Kompass Maroc** (`ma.kompass.com`) — utiliser « Enregistrer votre entreprise / Ajouter votre entreprise » ; rechercher d'abord `TAMUDA INJAD` ; renseigner le NAP exact, la catégorie selon la liste, la description ; lire les conditions avant validation ; aucune option payante sans accord.
+
+### 7.4 Bing Places for Business (préparé, aucun compte)
+
+- Pertinence : moteur Bing / Copilot ; complément gratuit de la présence locale, utile après la fiche Google.
+- Procédure : https://www.bingplaces.com → connexion avec un compte Microsoft de l'entreprise (étape hamza/directeur) → rechercher `TAMUDA INJAD` → si absente, créer la fiche avec le NAP exact du § 7.1 ; sinon revendiquer/corriger. Alternative : importer la fiche depuis Google Business Profile une fois celle-ci validée. Vérifier `https://tamudainjad.com` (ou le domaine en cours) comme site web. Aucun compte créé depuis le sandbox.
+- Suivi : vérifier la fiche après validation, consigner l'URL dans le tableau § 7.5.
+
+### 7.5 Apple Business Connect (préparé, aucun compte)
+
+- Pertinence : Apple Maps / Siri / Plans ; à conditionner à la disponibilité du service pour le Maroc au moment de la création (non vérifiée ici) et à un compte Apple de l'entreprise.
+- Procédure : https://businessconnect.apple.com → créer le compte avec l'Apple ID de l'entreprise (étape hamza/directeur) → ajouter l'établissement `TAMUDA INJAD`, catégorie transport/ambulance, adresse, 3 téléphones, site, zone Tétouan, photos réelles ; ne jamais inventer ni option payante. Aucun compte créé.
+
+### 7.6 Checklist anti-doublon avant chaque dépôt
+
+- [ ] Rechercher `TAMUDA INJAD` **et** `0667082907` sur l'annuaire : aucune fiche existante (sinon revendiquer/corriger, pas de doublon).
+- [ ] NAP identique au § 7.1.
+- [ ] Aucun tarif, délai, équipement, certification, convention ou zone garantie.
+- [ ] Martil, M'diq, Fnideq : « étudiées au cas par cas ».
+- [ ] 15 / 141 et mention « entreprise privée ».
+- [ ] Horaires : rien sans confirmation écrite.
+- [ ] Aucune option payante / aucun abonnement sans accord de hamza.
+- [ ] Confirmation et URL de la fiche sauvegardées.
+
+### 7.7 Tableau de suivi des dépôts
+
+| Annuaire | URL de la fiche / formulaire | Date de dépôt | Compte utilisé | Statut (envoyé / en attente / publié / refusé) | Options payantes | Dernière vérification | Remarque |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Telecontact.ma |  |  |  |  | Aucune |  | |
+| Kerix.net |  |  |  |  | Aucune |  | |
+| Kompass |  |  |  |  | Aucune |  | |
+| Bing Places |  |  |  |  | Aucune |  | |
+| Apple Business Connect |  |  |  |  | Aucune |  | |
+
+### 7.8 Après publication
+
+- Ajouter les URL des fiches officielles dans `sameAs` du JSON-LD `LocalBusiness` FR et AR sur une branche dédiée, avec tests et Preview, puis validation avant fusion.
+- Reporter les URL et dates dans `docs/tableau-suivi-seo.md` et le tableau ci-dessus.

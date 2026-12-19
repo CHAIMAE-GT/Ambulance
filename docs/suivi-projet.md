@@ -1,6 +1,6 @@
 # Suivi du projet TAMUDA INJAD — document central
 
-Dernière mise à jour : 18 décembre 2026 (19 h 30 heure de Paris), PHASE 3 — balise `google-site-verification` en production, contrôle balise dans `check-live` (40/40), audit GSC/indexabilité livré, boucle `/blog/` corrigée et déployée (règle 301 `/blog/` → `/blog`, `check-live` 41/41). En attente : Bing, identifiant GA4 `G-…`. Voir `docs/phase3-demarrage.md`.
+Dernière mise à jour : 19 décembre 2026 — mission globale de finalisation : articles 15 et 16 FR/AR et sitemap 61 URL prêts sur `contenu-articles-15-16`, redirections 301 directes + documentation et dossier de passation sur `seo-technique-finalisation` (branches non fusionnées, production inchangée `main` = `bb18baa`). Voir `docs/plan-finalisation-lancement.md`, `docs/tableau-suivi-seo.md`, `docs/guide-migration-domaine.md`.
 
 Ce document centralise l'état du projet, la feuille de route en 6 phases et les décisions validées. Il ne remplace pas les documents techniques détaillés (index en fin de fichier) mais donne la vue d'ensemble et les points de validation.
 
@@ -158,6 +158,13 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 - 18 décembre 2026 — LOT B validé et exécuté : redirections directes, favicon, `lastmod` par page, frein de connexion admin, renvoi documentaire ; déployé sur `main` (`84e9d2b`), production revérifiée.
 - 18 décembre 2026 — LOT A validé et exécuté : P1-1 (tests du gabarit conditionnels) et P1-2 (`reviewCopy` isolé) ; tests, lint, typecheck et build verts ; déployé sur `main` (`917cb40`, suivi `c643ab0`), production revérifiée : `check-live` 38/38, `/avis`, `/ar/avis`, `/admin/avis` en 200 avec le message d'inactivité attendu, aucune erreur console applicative.
 
+## Mission globale de finalisation — 19 décembre 2026
+
+- **PHASE 0** : état réel vérifié — `main` = `bb18baa`, production 41/41, sitemap 57 URL / 150 alternates, 57/57 en 200, blog 14 articles FR/AR ; deux chaînes de redirection en 2 sauts (`/Temoignages`, `/Tarifs-Devis`) détectées ; `og:image` retiré sur `*.vercel.app` par la règle de plateforme (sera rendu sur domaine personnalisé) ; 266 `<img>` sans alt ni dimensions manquants.
+- **PHASE 1** (branche `contenu-articles-15-16`, commit `473253a`, poussée, non fusionnée) : article 15 « Transfert hospitalier à Tétouan » FR (1 169 mots) / AR (876 mots), article 16 « Transport de patients à Tétouan » FR (1 249 mots) / AR (971 mots), 7/8 FAQ, 2 photos réelles chacun ; liens croisés 13-16 ; sitemap 57 → **61 URL / 162 alternates** ; `docs/strategie-contenu.md` mis à jour. Preview : https://ambulancetamuda-git-contenu-articles-15-16-chama-f6af.vercel.app/ (SSO).
+- **PHASE 2** (branche `seo-technique-finalisation`, empilée, non fusionnée) : audit des 61 pages (0 anomalie canonique/hreflang/JSON-LD/titre/description/lang-dir/noindex, 111 liens internes sans 404), redirections 301 directes `/Temoignages` → `/avis` et `/Tarifs-Devis` → `/contact` (avant : 2 sauts) + `scripts/redirects.test.mjs`.
+- **PHASES 3 à 10** : GA4 préparé et documenté (inactif, `VITE_GA_MEASUREMENT_ID` absent) ; suivi Search Console consolidé (`docs/tableau-suivi-seo.md`) ; kit annuaires complété et vérifié absent des 3 annuaires + procédures Bing Places/Apple Business Connect ; GBP kit complété (FAQ, validation) et recherche Maps du 19/12 sans fiche ; présence numérique auditée ; tests UX mobile/tablette/desktop et CWV mobile locaux ; dossier de passation et audit final A/B/C dans `docs/plan-finalisation-lancement.md` ; plan de migration `tamudainjad.com` dans `docs/guide-migration-domaine.md` (61 correspondances URL). Aucune fusion, aucun déploiement, aucun changement DNS/Vercel.
+
 ## Index des documents
 
 | Document | Contenu |
@@ -179,4 +186,7 @@ Ce document centralise l'état du projet, la feuille de route en 6 phases et les
 | `docs/analytics.md` | GA4 et consentement |
 | `docs/lancement-domaine-google.md` | Plan domaine, Search Console, Google Business Profile |
 | `docs/mise-en-production.md` | Procédure de mise en production et retour arrière |
+| `docs/plan-finalisation-lancement.md` | Plan de finalisation, dossier de passation (14 points) et audit final A/B/C |
+| `docs/tableau-suivi-seo.md` | Tableau de suivi SEO consolidé (articles 13-16 FR/AR, sitemap, performances, plan 7 jours) |
+| `docs/guide-migration-domaine.md` | Plan complet de migration vers `tamudainjad.com` et correspondance des 61 URL |
 | Plan finalisation / indexation SEO (livré en conversation) | Plan priorisé antérieur au réordonnancement en 6 phases |

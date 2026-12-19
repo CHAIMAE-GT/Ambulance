@@ -43,12 +43,32 @@
       "statusCode": 301
     },
     {
+      "source": "/Temoignages",
+      "destination": "/avis",
+      "statusCode": 301
+    },
+    {
+      "source": "/Temoignages/",
+      "destination": "/avis",
+      "statusCode": 301
+    },
+    {
       "source": "/tarifs-devis/",
       "destination": "/contact",
       "statusCode": 301
     },
     {
       "source": "/tarifs-devis",
+      "destination": "/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/Tarifs-Devis",
+      "destination": "/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/Tarifs-Devis/",
       "destination": "/contact",
       "statusCode": 301
     },
