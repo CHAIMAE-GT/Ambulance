@@ -2,7 +2,7 @@
 
 Date de préparation : 19 décembre 2026 (UTC). **Aucune exécution effectuée** : aucun achat, aucun changement DNS, aucun changement Vercel, aucun déploiement. Ce guide est la phase 10 de la mission globale : il s'exécute en dernier, après validation des phases précédentes et achat du domaine par le directeur.
 
-Référence : site actuel `https://ambulancetamuda.vercel.app` (Vercel Hobby, projet `ambulancetamuda`), `main` = `bb18baa` ; branches préparées `contenu-articles-15-16` + `seo-technique-finalisation` (61 URL). Documents liés : `docs/lancement-domaine-google.md` (contexte achat/DNS), `docs/plan-finalisation-lancement.md`, `docs/tableau-suivi-seo.md`.
+Référence : site actuel `https://ambulancetamuda.vercel.app` (Vercel Hobby, projet `ambulancetamuda`), `main` = `8429068` (61 URL, 16 articles FR/AR). Documents liés : `docs/lancement-domaine-google.md` (contexte achat/DNS), `docs/plan-finalisation-lancement.md`, `docs/tableau-suivi-seo.md`.
 
 ---
 

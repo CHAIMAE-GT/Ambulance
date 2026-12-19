@@ -1,6 +1,6 @@
 # Tableau de suivi SEO — TAMUDA INJAD
 
-Dernière mise à jour : 19 décembre 2026 (UTC). Référence technique : production `main` = `bb18baa` (57 URL) ; branches préparées `contenu-articles-15-16` + `seo-technique-finalisation` (61 URL, 16 articles FR/AR, non fusionnées).
+Dernière mise à jour : 19 décembre 2026 (UTC). Référence technique : production `main` = `8429068` (**61 URL / 162 alternates**, 16 articles FR/AR, 19/12/2026) ; `contenu-articles-15-16` (`473253a`) et `seo-technique-finalisation` (`8429068`) fusionnées et déployées.
 
 **Règle** : aucune valeur Google n'est remplie sans lecture réelle dans Search Console. Une case vide = « non disponible », pas « zéro ». Les heures exactes des relevés GSC ne sont pas affichées par Google ; la date/heure de réception des captures est indiquée.
 
@@ -12,10 +12,10 @@ Dernière mise à jour : 19 décembre 2026 (UTC). Référence technique : produc
 | Article 13 AR `/ar/blog/ambulance-privee-tetouan` | Oui | 200 | Non communiqué | Non obtenu (capture 404) | Oui | Non | 19/12/2026 02:04 UTC | Idem |
 | Article 14 FR `/blog/transport-rendez-vous-medical-tetouan` | Oui | 200 | Inconnue de Google au 18/12 23:04 UTC | Non obtenu (capture 404) | Oui | Non | 19/12/2026 02:04 UTC | Inspecter + test en direct ; demander l'indexation une seule fois si éligible |
 | Article 14 AR `/ar/blog/transport-rendez-vous-medical-tetouan` | Oui | 200 | Inconnue de Google au 18/12 23:04 UTC | Non obtenu (capture 404) | Oui | Non | 19/12/2026 02:04 UTC | Idem |
-| Article 15 FR `/blog/transfert-hospitalier-tetouan` | Oui (lastmod 2026-12-19) | 200 | Non encore déployé (sur branche) | Non applicable en production | Oui (VÉRIFIÉ sur build local) | Non | 19/12/2026 (audit local) | Après fusion/déploiement : inspecter, demander l'indexation une fois |
-| Article 15 AR `/ar/blog/transfert-hospitalier-tetouan` | Oui (lastmod 2026-12-19) | 200 | Non encore déployé (sur branche) | Non applicable | Oui (VÉRIFIÉ) | Non | 19/12/2026 (audit local) | Idem |
-| Article 16 FR `/blog/transport-patients-tetouan` | Oui (lastmod 2026-12-19) | 200 | Non encore déployé (sur branche) | Non applicable | Oui (VÉRIFIÉ) | Non | 19/12/2026 (audit local) | Idem |
-| Article 16 AR `/ar/blog/transport-patients-tetouan` | Oui (lastmod 2026-12-19) | 200 | Non encore déployé (sur branche) | Non applicable | Oui (VÉRIFIÉ) | Non | 19/12/2026 (audit local) | Idem |
+| Article 15 FR `/blog/transfert-hospitalier-tetouan` | Oui (lastmod 2026-12-19) | 200 (production, 19/12/2026) | Non encore relevé dans GSC | Non obtenu (pas d'accès Google) | Oui (VÉRIFIÉ en production) | Non | 19/12/2026 (après déploiement) | Inspecter dans GSC + demander l'indexation une fois |
+| Article 15 AR `/ar/blog/transfert-hospitalier-tetouan` | Oui (lastmod 2026-12-19) | 200 (production, 19/12/2026) | Non encore relevé dans GSC | Non obtenu | Oui (VÉRIFIÉ en production) | Non | 19/12/2026 (après déploiement) | Idem |
+| Article 16 FR `/blog/transport-patients-tetouan` | Oui (lastmod 2026-12-19) | 200 (production, 19/12/2026) | Non encore relevé dans GSC | Non obtenu | Oui (VÉRIFIÉ en production) | Non | 19/12/2026 (après déploiement) | Idem |
+| Article 16 AR `/ar/blog/transport-patients-tetouan` | Oui (lastmod 2026-12-19) | 200 (production, 19/12/2026) | Non encore relevé dans GSC | Non obtenu | Oui (VÉRIFIÉ en production) | Non | 19/12/2026 (après déploiement) | Idem |
 
 ## 2. Sitemap
 

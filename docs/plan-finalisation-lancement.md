@@ -1,7 +1,7 @@
 # Plan de finalisation et dossier de passation — TAMUDA INJAD
 
 Date : 19 décembre 2026 (UTC). Auteur : Spark (exécution technique et SEO).
-Branches de travail : `contenu-articles-15-16` (contenu) et `seo-technique-finalisation` (corrections techniques et documentation, empilée sur la première). **Aucune fusion dans `main`, aucun push sur `main`, aucun déploiement en production.** La production reste `main` = `bb18baa`, `https://ambulancetamuda.vercel.app/`.
+Branches de travail : `contenu-articles-15-16` (contenu) et `seo-technique-finalisation` (corrections techniques et documentation, empilée sur la première). **Fusionnées dans `main` en fast-forward le 19 décembre 2026 (`main` = `8429068`) et déployées en production** sur `https://ambulancetamuda.vercel.app/` après validation de hamza ; contrôle post-déploiement : 61 URL au sitemap, check-live 41/41, redirections directes en 301.
 
 Ce document centralise l'état final, le dossier de passation et l'audit avant lancement. Documents liés : `docs/suivi-projet.md` (journal), `docs/tableau-suivi-seo.md` (suivi Search Console), `docs/guide-migration-domaine.md` (migration vers `tamudainjad.com`), `docs/analytics.md`, `docs/annuaires-locaux-maroc.md`, `docs/google-business-profile-kit.md`, `docs/strategie-contenu.md`.
 
@@ -13,7 +13,7 @@ Ce document centralise l'état final, le dossier de passation et l'audit avant l
 
 | Élément | Valeur |
 | --- | --- |
-| Branche principale | `main` = `bb18baa` (poussé) |
+| Branche principale | `main` = `8429068` (poussé, déployé en production le 19/12/2026) |
 | URL | https://ambulancetamuda.vercel.app |
 | `check-live` production | 41/41 |
 | Sitemap production | 57 URL / 150 alternates, 57/57 en 200 |
@@ -22,12 +22,12 @@ Ce document centralise l'état final, le dossier de passation et l'audit avant l
 | GA4 | inactif (aucun `VITE_GA_MEASUREMENT_ID` ; aucun script `googletagmanager` servi) |
 | Domaine | toujours `ambulancetamuda.vercel.app` |
 
-### 1.2 Branches préparées, non fusionnées
+### 1.2 Branches préparées (fusionnées le 19 décembre 2026)
 
 | Branche | Commit | Contenu |
 | --- | --- | --- |
 | `contenu-articles-15-16` | `473253a` | Articles 15 et 16 FR/AR, liens croisés 13→16, `seo-pages.json` + `public/sitemap.xml` (57 → **61 URL**, 162 alternates), `docs/strategie-contenu.md` |
-| `seo-technique-finalisation` | à suivre | Redirections 301 directes `/Temoignages` → `/avis` et `/Tarifs-Devis` → `/contact`, test `scripts/redirects.test.mjs`, mise à jour documentation, audit final |
+| `seo-technique-finalisation` | `8429068` | Redirections 301 directes `/Temoignages` → `/avis` et `/Tarifs-Devis` → `/contact`, test `scripts/redirects.test.mjs`, mise à jour documentation, audit final |
 
 Tests de la branche de contenu au moment du commit `473253a` : typecheck 0, lint 0, tests 200 réussis / 8 ignorés (208) + 73/73 lib, build OK ; 61/61 URL en 200 sur le build local, 1 H1 chacune, canonical et hreflang OK, 111 liens internes distincts sans aucun non-200 ; nouveau article 15 FR/AR et article 16 FR/AR vérifiés en desktop 1280, tablette 820 et mobile 390 : aucun débordement, 0 image cassée, 0 erreur console.
 
@@ -118,7 +118,7 @@ Voir `docs/guide-migration-domaine.md` : achat de `tamudainjad.com`, DNS, Vercel
 
 ### 3.1 État final du site
 
-- Production actuelle : `https://ambulancetamuda.vercel.app/` (Vercel Hobby), `main` = `bb18baa`.
+- Production actuelle : `https://ambulancetamuda.vercel.app/` (Vercel Hobby), `main` = `8429068`.
 - Branches prêtes à valider : `contenu-articles-15-16` puis `seo-technique-finalisation` (61 URL, 16 articles FR/AR, redirections corrigées, documentation).
 - 61/61 pages en 200 sur le build local ; production 57/57 en 200 ; `check-live` 41/41 en production.
 

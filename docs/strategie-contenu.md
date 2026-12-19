@@ -44,7 +44,7 @@ Requêtes secondaires à intégrer naturellement dans les articles : « comment 
 | 15 | Transfert hospitalier à Tétouan : comment organiser le transport d'un patient ? | `/blog/transfert-hospitalier-tetouan` | `/ar/blog/transfert-hospitalier-tetouan` | 19 décembre 2026 |
 | 16 | Transport de patients à Tétouan : informations pratiques et organisation | `/blog/transport-patients-tetouan` | `/ar/blog/transport-patients-tetouan` | 19 décembre 2026 |
 
-Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les 12 articles du calendrier sont publiés : l'article 7 est sorti le 18 décembre 2026 après la confirmation que les demandes pour Martil, M'diq et Fnideq sont étudiées au cas par cas, sans zone garantie. Les articles 13 et 14 (hors calendrier initial, plan de suivi 30 jours) sont publiés le 18 décembre 2026 ; les articles 15 et 16 sont rédigés le 19 décembre 2026 sur la branche `contenu-articles-15-16`, en attente de validation.
+Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les 12 articles du calendrier sont publiés : l'article 7 est sorti le 18 décembre 2026 après la confirmation que les demandes pour Martil, M'diq et Fnideq sont étudiées au cas par cas, sans zone garantie. Les articles 13 et 14 (hors calendrier initial, plan de suivi 30 jours) sont publiés le 18 décembre 2026 ; les articles 15 et 16 sont publiés le 19 décembre 2026 (fusion `main` = `8429068`, sitemap 61 URL).
 
 ## 3. Calendrier éditorial — 12 articles
 
@@ -193,7 +193,7 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/services/transport-sanitaire`, `/services/accompagnement-medical`, `/services/urgences-secours`, `/blog/ambulance-privee-tetouan`, `/blog/ambulance-privee-ou-samu`, `/contact`
 - **Arabe** : `النقل الصحي لحضور موعد طبي في تطوان: كيف تنظمون التنقل؟`
 
-### Article 15 — Transfert hospitalier à Tétouan : comment organiser le transport d'un patient ? — **rédigé**
+### Article 15 — Transfert hospitalier à Tétouan : comment organiser le transport d'un patient ? — **publié**
 
 - **Mot-clé principal** : transfert hospitalier Tétouan
 - **Intention** : organisationnelle (coordonner un transfert entre deux établissements ou vers une adresse)
@@ -203,7 +203,7 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Liens internes** : `/services/transfert-hospitalier`, `/services/transport-sanitaire`, `/services/urgences-secours`, `/blog/transport-rendez-vous-medical-tetouan`, `/blog/sortie-hopital-tetouan`, `/blog/ambulance-privee-tetouan`, `/blog/transport-patients-tetouan`, `/contact`
 - **Arabe** : `النقل بين المؤسسات الاستشفائية بتطوان: كيف يتم تنظيم نقل المريض؟`
 
-### Article 16 — Transport de patients à Tétouan : informations pratiques et organisation — **rédigé**
+### Article 16 — Transport de patients à Tétouan : informations pratiques et organisation — **publié**
 
 - **Mot-clé principal** : transport de patients Tétouan
 - **Intention** : informationnelle (vue d'ensemble pratique et orientation vers les bons articles)
