@@ -9,17 +9,18 @@ Ce document centralise l'état final, le dossier de passation et l'audit avant l
 
 ## 1. État final du site
 
-### 1.1 Production inchangée (VÉRIFIÉ le 19/12/2026)
+### 1.1 Production (VÉRIFIÉ le 19/12/2026, après fusion et audit de clôture)
 
 | Élément | Valeur |
 | --- | --- |
-| Branche principale | `main` = `8429068` (poussé, déployé en production le 19/12/2026) |
+| Branche principale | `main` = `157416f` (contenu applicatif `8429068` ; `157416f` = docs uniquement) |
 | URL | https://ambulancetamuda.vercel.app |
 | `check-live` production | 41/41 |
-| Sitemap production | 57 URL / 150 alternates, 57/57 en 200 |
-| Blog production | 14 articles FR + 14 AR (jusqu'à l'article 14) |
-| Search Console | propriété vérifiée (balise dans le `<head>` SSR) ; sitemap lu le 18/12 avec **53 pages découvertes** ; 57 non encore atteint — voir `docs/tableau-suivi-seo.md` |
+| Sitemap production | **61 URL / 162 alternates**, 61/61 en 200 |
+| Blog production | **16 articles FR + 16 AR** (jusqu'à l'article 16) |
+| Search Console | propriété vérifiée (balise dans le `<head>` SSR) ; dernier relevé : sitemap lu le 18/12 avec 53 pages découvertes, avant ajout des articles 13 à 16 — resoumission à faire par hamza, voir `docs/tableau-suivi-seo.md` |
 | GA4 | inactif (aucun `VITE_GA_MEASUREMENT_ID` ; aucun script `googletagmanager` servi) |
+| Bing Webmaster Tools | balise `msvalidate.01` supportée par le code, variable `VITE_BING_SITE_VERIFICATION` non fournie |
 | Domaine | toujours `ambulancetamuda.vercel.app` |
 
 ### 1.2 Branches préparées (fusionnées le 19 décembre 2026)
@@ -31,9 +32,9 @@ Ce document centralise l'état final, le dossier de passation et l'audit avant l
 
 Tests de la branche de contenu au moment du commit `473253a` : typecheck 0, lint 0, tests 200 réussis / 8 ignorés (208) + 73/73 lib, build OK ; 61/61 URL en 200 sur le build local, 1 H1 chacune, canonical et hreflang OK, 111 liens internes distincts sans aucun non-200 ; nouveau article 15 FR/AR et article 16 FR/AR vérifiés en desktop 1280, tablette 820 et mobile 390 : aucun débordement, 0 image cassée, 0 erreur console.
 
-### 1.3 Articles du blog (branche)
+### 1.3 Articles du blog (production)
 
-16 articles FR + 16 AR, soit 32 pages d'articles. Les 4 nouveaux : `/blog/transfert-hospitalier-tetouan`, `/ar/blog/transfert-hospitalier-tetouan`, `/blog/transport-patients-tetouan`, `/ar/blog/transport-patients-tetouan`. Les 61 URL et leurs paires sont dans `seo-pages.json` (source unique du sitemap et du hreflang).
+16 articles FR + 16 AR, soit 32 pages d'articles. Les 4 derniers déployés : `/blog/transfert-hospitalier-tetouan`, `/ar/blog/transfert-hospitalier-tetouan`, `/blog/transport-patients-tetouan`, `/ar/blog/transport-patients-tetouan`. Les 61 URL et leurs paires sont dans `seo-pages.json` (source unique du sitemap et du hreflang).
 
 ---
 
@@ -199,18 +200,18 @@ Voir `docs/guide-migration-domaine.md` (§ 1 à § 16 demandés + correspondance
 
 ### A. Bloquant avant lancement
 
-**Aucun** — sur le périmètre technique et contenu préparé. Le seul blocage pour le lancement sur domaine personnalisé est l'achat du domaine, qui dépend du directeur (hors technique).
+**Aucun** — sur le périmètre technique et contenu. Articles 15-16 et redirections 301 directes fusionnés et déployés le 19/12/2026 (`main` = `8429068`, docs `157416f`). Le seul blocage pour le lancement sur domaine personnalisé est l'achat du domaine, qui dépend du directeur (hors technique).
 
 ### B. Important mais non bloquant
 
-1. **Articles 15-16 et redirections non fusionnés** : nécessitent la validation de hamza puis fusion/déploiement.
-2. **Search Console** : sitemap lu avec 53 pages (ancienne version) au 19/12 02:04 UTC ; après déploiement à 61 URL, resoumission unique puis contrôle des 8 URLs articles 13-16. Aucune inspection valide fournie (captures en 404).
-3. **GA4 inactif** : `VITE_GA_MEASUREMENT_ID` manquant — la mesure des clics téléphone/e-mail ne fonctionne pas encore.
-4. **Bing** : `VITE_BING_SITE_VERIFICATION` manquant ; Bing Places non créé.
-5. **Google Business Profile** : aucune fiche publique trouvée (19/12), à créer/revendiquer par le directeur.
-6. **Annuaires** : aucune citation (Telecontact, Kerix, Kompass), kit prêt.
-7. **Domaine** : plan prêt, non exécuté (dernière étape).
-8. **`og:image` absent sur `*.vercel.app`** : règle de la plateforme, sera résolu par le domaine personnalisé ; aucune action technique possible ici.
+1. **Search Console** : sitemap lu avec 53 pages (ancienne version) au 19/12 02:04 UTC ; après déploiement à 61 URL, resoumission unique puis contrôle des 8 URLs articles 13-16. Aucune inspection valide fournie (captures en 404).
+2. **GA4 inactif** : `VITE_GA_MEASUREMENT_ID` manquant — la mesure des clics téléphone/e-mail ne fonctionne pas encore.
+3. **Bing** : `VITE_BING_SITE_VERIFICATION` manquant ; Bing Places non créé.
+4. **Google Business Profile** : aucune fiche publique trouvée (19/12), à créer/revendiquer par le directeur.
+5. **Annuaires** : aucune citation (Telecontact, Kerix, Kompass), kit prêt.
+6. **Domaine** : plan prêt, non exécuté (dernière étape).
+7. **`og:image` absent sur `*.vercel.app`** : règle de la plateforme, sera résolu par le domaine personnalisé ; aucune action technique possible ici.
+8. **Erreur console `grok.com/.../extensions.js` bloquée par la CSP** : script de plateforme injecté par le plugin, bloqué par la CSP stricte ; sans effet visible pour le visiteur. À supprimer par `VITE_GROK_EXTENSIONS=0` dans Vercel (variable d'environnement, étape hamza).
 
 ### C. Amélioration ultérieure
 
@@ -239,3 +240,69 @@ Voir `docs/guide-migration-domaine.md` (§ 1 à § 16 demandés + correspondance
 - `docs/suivi-projet.md`, `docs/annuaires-locaux-maroc.md`, `docs/google-business-profile-kit.md`, `docs/analytics.md` (mises à jour)
 
 **Tests finaux sur `seo-technique-finalisation` (exécutés le 19/12/2026)** : `npm run typecheck` 0 erreur ; `npm run lint` 0 erreur ; `npm test` 202 réussis / 8 ignorés (210 tests scripts, dont les 2 nouveaux tests de redirection) + 73/73 tests lib ; `npm run build` OK ; `public/sitemap.xml` 61 URL / 162 alternates ; 61/61 pages en 200 sur le build local ; audits UX mobile 390 / tablette 820 / desktop 1280 sur 10 pages clés : 0 débordement, 0 `alt` manquant, 0 erreur console ; CWV mobile locaux : accueil LCP 2 152 ms / CLS 0,017, article 15 LCP 1 148 ms / CLS 0,002. Les redirections ajoutées sont vérifiées par test unitaire ; le contrôle en production attend le déploiement (production toujours `main` = `bb18baa`, 41/41).
+
+
+---
+
+## 8. Audit de clôture pré-domaine (19 décembre 2026, soir)
+
+Audit en lecture seule sur la production `https://ambulancetamuda.vercel.app` (aucune modification du site, aucun compte créé), puis mise à jour documentaire sur la branche `audit-cloture-pre-domaine`.
+
+### 8.1 Vérification de production — résultats
+
+| Contrôle | Résultat |
+| --- | --- |
+| URL du sitemap | **61/61 en 200** ; sitemap 61 URL / 162 alternates ; `robots.txt` 200 (Sitemap déclaré, `/admin` et `/api/` exclus) ; `llms.txt` 200 |
+| Canonicals | 61/61 auto-référentes (canonical = URL du sitemap) |
+| Hreflang | 54 paires FR/AR (27 paires × 2 langues) + 7 pages FR seules ; réciprocité et x-default vérifiés : **0 anomalie** ; attribut `lang` et `dir` cohérents (FR ltr / AR rtl) |
+| JSON-LD | 0 bloc invalide sur les 61 pages (LocalBusiness/EmergencyService, WebPage, Article, FAQPage, Service, BreadcrumbList) |
+| Titres / descriptions | 0 vide, 0 doublon sur les 61 pages ; une seule balise `<title>` et `<meta name="description">` par page |
+| `noindex` | aucun (hors pages 404, en `noindex`) |
+| H1 | un seul H1 par page sur les 61 URL |
+| Images | 0 `alt` manquant sur les 61 pages |
+| Liens internes | 111 liens internes distincts vérifiés : 0 cassé, 0 redirection |
+| Redirections | `/Temoignages` → `/avis`, `/Tarifs-Devis` → `/contact` en **301 direct** ; variantes avec slash, minuscules et `/AR/` en 301 vers l'URL finale ; `/services/` → `/services`, `/blog/` → `/blog`, `/blog/<slug>/` → `/blog/<slug>` en 301 |
+| 404 | `/blog/article-inexistant` et `/nimportequoi-xyz` : 404 avec `noindex` |
+| Articles 13 à 16 | FR et AR en 200, 1 H1, JSON-LD WebPage + FAQPage + Article, images réelles, 3 ou 4 balises hreflang |
+| Responsive | 10 pages clés (accueil FR/AR + articles 13-16 FR/AR) en 390×844 et 1280×900 : 200, aucun débordement horizontal, aucune image cassée |
+| `check-live` | **41/41** |
+| Commit déployé | la production sert les éléments de `8429068` (sitemap 61 URL, articles 15-16, redirections directes) et `157416f` ne touche que `docs/` : le build déployé correspond à `main` |
+
+Anomalie unique relevée : erreur console (CSP) sur `https://grok.com/grok-app-builder/extensions.js`, script de plateforme sans incidence pour le visiteur ; correction par variable Vercel `VITE_GROK_EXTENSIONS=0` (étape hamza) ou, si le badge plateforme est souhaité, ajout de `https://grok.com` à `script-src` dans `vercel.json` (non modifié ici).
+
+### 8.2 GA4 — état vérifié
+
+- Implémentation présente et couverte par tests : `src/lib/analytics.ts` (validation `G-…`, consentement dans `localStorage`, chargement idempotent de `gtag.js` après « Accepter », `anonymize_ip`), bannière `src/components/analytics-consent.tsx` montée dans `chrome.tsx`, lien « Gérer les cookies » dans le pied de page.
+- Événements de conversion définis et branchés : `clic_telephone`, `clic_email`, `ouverture_mailto`, `clic_whatsapp` (conditionnel — `whatsappPhone` vide, aucun lien WhatsApp affiché). Écoute installée au montage (`installConversionTracking`).
+- CSP de `vercel.json` autorise `googletagmanager.com` (script), `google-analytics.com` et `*.analytics.google.com` (requêtes) : rien à modifier.
+- Production : aucun `googletagmanager`, aucun `G-…` dans le HTML servi, aucune bannière tant que l'identifiant manque.
+- Action attendue (hamza) : créer la propriété GA4, copier `G-…`, ajouter `VITE_GA_MEASUREMENT_ID` dans Vercel (Production et Preview), redéployer, déclarer `clic_telephone` et `ouverture_mailto` comme événements clés. Détail : `docs/analytics.md`.
+
+### 8.3 Bing Webmaster Tools — état vérifié
+
+- `src/lib/site-verification.ts` gère `VITE_BING_SITE_VERIFICATION` (`<meta name="msvalidate.01">`, format contrôlé, jamais inventé) ; testé dans `src/lib/site-verification.test.ts` ; `check-live` vérifie l'unicité et le format de la balise si présente.
+- Production : balise Google présente, aucune balise `msvalidate.01` (variable non fournie).
+- Procédure : soit importer le site depuis Google Search Console dans Bing Webmaster Tools (compte Microsoft de l'entreprise), soit ajouter `VITE_BING_SITE_VERIFICATION` = jeton `msvalidate.01` dans Vercel puis redéployer et cliquer « Vérifier » dans Bing ; soumettre ensuite `https://ambulancetamuda.vercel.app/sitemap.xml`. Aucun compte créé ici.
+
+### 8.4 Référencement local — kits vérifiés le 19/12/2026
+
+- **Telecontact / Kerix / Kompass** : kit complet dans `docs/annuaires-locaux-maroc.md` §7 (NAP exact, descriptions FR/AR, champs par annuaire, checklist anti-doublon, tableau de suivi). Aucune fiche, aucun compte, aucune souscription.
+- **Google Business Profile** : kit dans `docs/google-business-profile-kit.md` (catégorie, description FR/AR, services, photos, procédure). Aucune fiche publique trouvée au 19/12.
+- **Bing Places for Business** et **Apple Business Connect** : procédures préparées dans `docs/annuaires-locaux-maroc.md` §7.4 et §7.5 (aucun compte créé ; disponibilité Apple Business Connect au Maroc à vérifier au moment de la création).
+- **NAP** : identique dans le JSON-LD de production (FR et AR : TAMUDA INJAD ; Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak ; Tétouan 93030 ; +212 667 082 907 / +212 539 962 323 / +212 539 965 656 ; tamuda.injad@gmail.com ; zone Tétouan), le `llms.txt`, les kits annuaires et le kit GBP. Seule réserve déjà notée : code postal 93030 à confirmer par une source officielle.
+
+### 8.5 Actions restantes avant migration du domaine
+
+Côté hamza / directeur (accès externes) :
+
+1. Search Console : resoumettre `https://ambulancetamuda.vercel.app/sitemap.xml`, inspecter les 8 URL articles 13-16 et demander leur indexation une fois.
+2. GA4 : fournir `VITE_GA_MEASUREMENT_ID` (variable Vercel).
+3. Bing Webmaster Tools : fournir `VITE_BING_SITE_VERIFICATION` ou importer depuis Search Console.
+4. Vercel : ajouter `VITE_GROK_EXTENSIONS=0` (supprime l'erreur console CSP).
+5. Google Business Profile : créer/revendiquer la fiche à Tétouan.
+6. Annuaires : créer les fiches Telecontact, Kerix, Kompass, Bing Places, Apple Business Connect à partir des kits.
+7. Confirmer le code postal 93030 par source officielle et le repère GPS de l'entrée (35.567056, -5.370667).
+8. Confirmer le nom exact du domaine `.com` et les DNS (Namecheap) ; puis exécuter `docs/guide-migration-domaine.md` et mettre à jour `siteUrl` / balises de vérification / profils locaux vers `https://tamudainjad.com`.
+9. Optionnel : fournir `DATABASE_URL` et `REVIEWS_ADMIN_TOKEN` pour activer les avis modérés.
+
+Réservé au directeur : achat du domaine, modification des DNS, comptes Vercel / Google / Bing / Apple / annuaires, publication des fiches, fusion et déploiement de cette mise à jour documentaire (`audit-cloture-pre-domaine`).

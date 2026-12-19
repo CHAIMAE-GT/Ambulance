@@ -2,7 +2,7 @@
 
 Date de préparation : 19 décembre 2026 (UTC). **Aucune exécution effectuée** : aucun achat, aucun changement DNS, aucun changement Vercel, aucun déploiement. Ce guide est la phase 10 de la mission globale : il s'exécute en dernier, après validation des phases précédentes et achat du domaine par le directeur.
 
-Référence : site actuel `https://ambulancetamuda.vercel.app` (Vercel Hobby, projet `ambulancetamuda`), `main` = `8429068` (61 URL, 16 articles FR/AR). Documents liés : `docs/lancement-domaine-google.md` (contexte achat/DNS), `docs/plan-finalisation-lancement.md`, `docs/tableau-suivi-seo.md`.
+Référence : site actuel `https://ambulancetamuda.vercel.app` (Vercel Hobby, projet `ambulancetamuda`), `main` = `157416f` (contenu applicatif `8429068` ; 61 URL, 16 articles FR/AR). Audit de clôture pré-domaine du 19/12/2026 : production 61/61 en 200, `check-live` 41/41, hreflang réciproques sans anomalie — voir `docs/plan-finalisation-lancement.md` §8. Documents liés : `docs/lancement-domaine-google.md` (contexte achat/DNS), `docs/plan-finalisation-lancement.md`, `docs/tableau-suivi-seo.md`.
 
 ---
 
@@ -177,4 +177,20 @@ Règle générale : `https://ambulancetamuda.vercel.app<chemin>` → `https://ta
 | `/politique-confidentialite` | `https://ambulancetamuda.vercel.app/politique-confidentialite` | `https://tamudainjad.com/politique-confidentialite` |
 | `/zone-intervention` | `https://ambulancetamuda.vercel.app/zone-intervention` | `https://tamudainjad.com/zone-intervention` |
 
-**Note** : les 4 URL articles 15 et 16 (`/blog/transfert-hospitalier-tetouan`, `/ar/blog/transfert-hospitalier-tetouan`, `/blog/transport-patients-tetouan`, `/ar/blog/transport-patients-tetouan`) n'existent que sur les branches préparées ; elles seront incluses dans le sitemap de 61 URL après fusion. Si la migration vers `tamudainjad.com` est réalisée avant la fusion des articles 15/16, la correspondance s'applique à 57 URL et les 4 nouvelles seront ajoutées ensuite avec le même préfixe.
+**Note** : les 4 URL articles 15 et 16 (`/blog/transfert-hospitalier-tetouan`, `/ar/blog/transfert-hospitalier-tetouan`, `/blog/transport-patients-tetouan`, `/ar/blog/transport-patients-tetouan`) sont en production depuis la fusion du 19/12/2026 (`main` = `8429068`) ; la correspondance ci-dessus couvre les 61 URL du sitemap actuel.
+
+## 17. Checklist pré-migration — état au 19 décembre 2026 (audit de clôture)
+
+À faire côté directeur avant de lancer la migration (détail : `docs/plan-finalisation-lancement.md` §8.5) :
+
+- [ ] Acheter `tamudainjad.com` (registrar au nom de l'entreprise) et donner accès DNS/Vercel au moment prévu.
+- [ ] Search Console : resoumettre `https://ambulancetamuda.vercel.app/sitemap.xml` (61 URL) et inspecter les 8 URL articles 13 à 16 ; le faire aussi après migration pour le nouveau domaine (§14).
+- [ ] GA4 : fournir `VITE_GA_MEASUREMENT_ID` (variable Vercel) ; le flux devra ensuite pointer vers `https://tamudainjad.com` (§15).
+- [ ] Bing Webmaster Tools : fournir `VITE_BING_SITE_VERIFICATION` ou importer depuis Search Console ; ajouter le nouveau domaine et son sitemap après migration.
+- [ ] Vercel : ajouter `VITE_GROK_EXTENSIONS=0` (supprime l'erreur console CSP du script de plateforme).
+- [ ] Google Business Profile : créer/revendiquer la fiche à Tétouan (`docs/google-business-profile-kit.md`) ; mettre le site à jour vers `https://tamudainjad.com` après migration.
+- [ ] Annuaires : créer les fiches Telecontact, Kerix, Kompass, Bing Places, Apple Business Connect avec le NAP exact (`docs/annuaires-locaux-maroc.md` §7).
+- [ ] Confirmer le code postal 93030 (source officielle) et le repère GPS de l'entrée.
+- [ ] Mettre à jour `siteUrl` / `VITE_PUBLIC_HOSTNAME` et les balises de vérification vers le domaine (étape technique après DNS, §3 à §16).
+
+**Aucune action technique de migration n'est possible tant que les accès DNS, Vercel et le domaine ne sont pas fournis** : rien n'a été modifié sur le compte Vercel ni sur les DNS.

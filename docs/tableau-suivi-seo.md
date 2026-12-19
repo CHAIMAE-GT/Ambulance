@@ -1,6 +1,6 @@
 # Tableau de suivi SEO — TAMUDA INJAD
 
-Dernière mise à jour : 19 décembre 2026 (UTC). Référence technique : production `main` = `8429068` (**61 URL / 162 alternates**, 16 articles FR/AR, 19/12/2026) ; `contenu-articles-15-16` (`473253a`) et `seo-technique-finalisation` (`8429068`) fusionnées et déployées.
+Dernière mise à jour : 19 décembre 2026, soir (UTC). Référence technique : production `main` = `157416f` (contenu applicatif `8429068`, docs uniquement ensuite) ; **61 URL / 162 alternates** en production, 16 articles FR/AR ; audit de clôture pré-domaine : 61/61 en 200, `check-live` 41/41, hreflang réciproques 0 anomalie (détail `docs/plan-finalisation-lancement.md` §8).
 
 **Règle** : aucune valeur Google n'est remplie sans lecture réelle dans Search Console. Une case vide = « non disponible », pas « zéro ». Les heures exactes des relevés GSC ne sont pas affichées par Google ; la date/heure de réception des captures est indiquée.
 
@@ -60,3 +60,28 @@ Note : position 0 affichée par GSC en l'absence d'impression. Aucune analyse de
 - `check-live` production (avant fusion) : 41/41 ; sur la branche après build local, contrôles HTTP/SEO équivalents décrits dans `docs/plan-finalisation-lancement.md`.
 - Tableau détaillé historique des 53 URL (pages, indicateurs, requêtes, erreurs) : `docs/phase3-tableau-suivi.md`.
 - Plan GA4 et événements : `docs/analytics.md`.
+
+
+## 7. Audit de clôture pré-domaine — 19 décembre 2026 (soir)
+
+| Contrôle (production) | Résultat |
+| --- | --- |
+| 61 URL du sitemap | 61/61 en 200 ; 61 URL / 162 alternates |
+| `robots.txt` / `llms.txt` | 200 ; `robots.txt` déclare le sitemap, exclut `/admin` et `/api/` |
+| Canonicals | 61/61 auto-référentes |
+| Hreflang | 54 paires FR/AR + 7 pages FR seules ; réciprocité et x-default : 0 anomalie |
+| JSON-LD | 0 bloc invalide sur 61 pages |
+| Titres / descriptions | 0 vide, 0 doublon |
+| H1 | 1 par page sur les 61 URL |
+| Images sans `alt` | 0 |
+| Liens internes | 111 distincts, 0 cassé, 0 redirection |
+| Redirections | `/Temoignages` → `/avis` et `/Tarifs-Devis` → `/contact` en 301 direct ; variantes 301 vers l'URL finale |
+| 404 | `/blog/article-inexistant` : 404 avec `noindex` |
+| Articles 13-16 FR/AR | 200, 1 H1, JSON-LD WebPage + FAQPage + Article, 3-4 hreflang |
+| Responsive (10 pages clés, 390 et 1280 px) | 200, 0 débordement, 0 image cassée |
+| `check-live` | 41/41 |
+| Commit déployé | correspond à `main` (`8429068` + docs `157416f`) |
+
+Anomalie unique : erreur console CSP sur `https://grok.com/grok-app-builder/extensions.js` (script de plateforme, sans effet visiteur) — à supprimer via `VITE_GROK_EXTENSIONS=0` dans Vercel.
+
+GA4 : inactif (pas de `VITE_GA_MEASUREMENT_ID`) ; code, consentement et événements vérifiés — action hamza : créer la propriété, ajouter la variable, redéployer. Bing : balise `msvalidate.01` supportée et testée, variable non fournie. Référencement local : kits Telecontact/Kerix/Kompass et GBP vérifiés, NAP identique partout, procédures Bing Places et Apple Business Connect préparées ; aucune fiche créée.
