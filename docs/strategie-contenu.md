@@ -41,8 +41,10 @@ Requêtes secondaires à intégrer naturellement dans les articles : « comment 
 | 7 | Ambulance depuis Martil, M'diq ou Fnideq : comment demander | `/blog/ambulance-martil-mdiq-fnideq` | `/ar/blog/ambulance-martil-mdiq-fnideq` | 18 décembre 2026 |
 | 13 | Ambulance privée à Tétouan : comment demander un transport sanitaire | `/blog/ambulance-privee-tetouan` | `/ar/blog/ambulance-privee-tetouan` | 18 décembre 2026 |
 | 14 | Transport sanitaire pour un rendez-vous médical à Tétouan : comment organiser le déplacement ? | `/blog/transport-rendez-vous-medical-tetouan` | `/ar/blog/transport-rendez-vous-medical-tetouan` | 18 décembre 2026 |
+| 15 | Transfert hospitalier à Tétouan : comment organiser le transport d'un patient ? | `/blog/transfert-hospitalier-tetouan` | `/ar/blog/transfert-hospitalier-tetouan` | 19 décembre 2026 |
+| 16 | Transport de patients à Tétouan : informations pratiques et organisation | `/blog/transport-patients-tetouan` | `/ar/blog/transport-patients-tetouan` | 19 décembre 2026 |
 
-Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les 12 articles du calendrier sont publiés : l'article 7 est sorti le 18 décembre 2026 après la confirmation que les demandes pour Martil, M'diq et Fnideq sont étudiées au cas par cas, sans zone garantie. Les articles 13 et 14 (hors calendrier initial, plan de suivi 30 jours) sont publiés le 18 décembre 2026.
+Le blog existe maintenant en deux langues (`/blog` et `/ar/blog`), chaque article étant lié à sa traduction par hreflang. Les 12 articles du calendrier sont publiés : l'article 7 est sorti le 18 décembre 2026 après la confirmation que les demandes pour Martil, M'diq et Fnideq sont étudiées au cas par cas, sans zone garantie. Les articles 13 et 14 (hors calendrier initial, plan de suivi 30 jours) sont publiés le 18 décembre 2026 ; les articles 15 et 16 sont rédigés le 19 décembre 2026 sur la branche `contenu-articles-15-16`, en attente de validation.
 
 ## 3. Calendrier éditorial — 12 articles
 
@@ -190,6 +192,26 @@ Cadence proposée : un article toutes les deux semaines, version arabe publiée 
 - **Structure** : H2 « Dans quels cas organiser un transport sanitaire pour un rendez-vous médical ? » ; H2 « Avant tout : urgence ou rendez-vous ? » ; H2 « Comment préparer un déplacement vers un établissement de santé ? » ; H2 « Quelles informations communiquer lors de la demande ? » ; H2 « Comment anticiper les contraintes liées au rendez-vous ? » ; H2 « Transport sanitaire et accompagnement médical : comprendre la différence selon les prestations réellement proposées » ; H2 « Comment contacter TAMUDA INJAD à Tétouan ? » ; H2 « En résumé : un rendez-vous se prépare aussi côté trajet ».
 - **Liens internes** : `/services/transport-sanitaire`, `/services/accompagnement-medical`, `/services/urgences-secours`, `/blog/ambulance-privee-tetouan`, `/blog/ambulance-privee-ou-samu`, `/contact`
 - **Arabe** : `النقل الصحي لحضور موعد طبي في تطوان: كيف تنظمون التنقل؟`
+
+### Article 15 — Transfert hospitalier à Tétouan : comment organiser le transport d'un patient ? — **rédigé**
+
+- **Mot-clé principal** : transfert hospitalier Tétouan
+- **Intention** : organisationnelle (coordonner un transfert entre deux établissements ou vers une adresse)
+- **Title SEO** : Transfert hospitalier à Tétouan : organiser le transport
+- **Meta** : Transfert hospitalier à Tétouan : préparer les deux établissements, les informations à donner à l'appel et ce qui reste du ressort des soignants.
+- **Structure** : H2 « Qu'appelle-t-on transfert hospitalier ? » ; H2 « Ce que TAMUDA INJAD annonce — et ce qu'elle ne décide pas » ; H2 « Préparer le transfert : les deux bouts à coordonner » ; H2 « Les informations à réunir avant l'appel » ; H2 « Le jour du transfert : ce qui peut changer » ; H2 « Transfert hospitalier, sortie d'hôpital, examen : ne pas confondre » ; H2 « Comment contacter TAMUDA INJAD à Tétouan ? » ; H2 « En résumé ».
+- **Liens internes** : `/services/transfert-hospitalier`, `/services/transport-sanitaire`, `/services/urgences-secours`, `/blog/transport-rendez-vous-medical-tetouan`, `/blog/sortie-hopital-tetouan`, `/blog/ambulance-privee-tetouan`, `/blog/transport-patients-tetouan`, `/contact`
+- **Arabe** : `النقل بين المؤسسات الاستشفائية بتطوان: كيف يتم تنظيم نقل المريض؟`
+
+### Article 16 — Transport de patients à Tétouan : informations pratiques et organisation — **rédigé**
+
+- **Mot-clé principal** : transport de patients Tétouan
+- **Intention** : informationnelle (vue d'ensemble pratique et orientation vers les bons articles)
+- **Title SEO** : Transport de patients à Tétouan : informations pratiques
+- **Meta** : Transport de patients à Tétouan : les cinq prestations annoncées, les informations à préparer, le déroulé d'une demande et ce que l'entreprise ne publie pas.
+- **Structure** : H2 « Qu'entend-on par transport de patients ? » ; H2 « Les cinq prestations annoncées par TAMUDA INJAD » ; H2 « Situations courantes : quel article lire ? » ; H2 « Préparer sa demande : les informations pratiques » ; H2 « Accompagnant, documents et questions pratiques » ; H2 « Le jour du transport : déroulé et imprévus » ; H2 « Tarifs, délais, zones : ce qui est publié — et ce qui ne l'est pas » ; H2 « Comment contacter TAMUDA INJAD à Tétouan ? » ; H2 « En résumé ».
+- **Liens internes** : `/services`, `/services/transport-sanitaire`, `/services/accompagnement-medical`, `/services/transfert-hospitalier`, `/services/urgences-secours`, `/blog/ambulance-privee-tetouan`, `/blog/transport-rendez-vous-medical-tetouan`, `/blog/transfert-hospitalier-tetouan`, `/blog/sortie-hopital-tetouan`, `/blog/transport-dialyse-tetouan`, `/blog/personne-alitee-fauteuil-roulant`, `/blog/ambulance-nuit-tetouan`, `/contact`
+- **Arabe** : `نقل المرضى في تطوان: معلومات عملية وتنظيم عملية النقل`
 
 ## 4. Règles de rédaction (non négociables)
 

@@ -2529,6 +2529,8 @@ const ambulancePriveeTetouanFr: BlogContent = {
         { to: "/services/transport-sanitaire", label: "Transport sanitaire à Tétouan : la prestation" },
         { to: "/services/accompagnement-medical", label: "Accompagnement médical : ce qui est proposé" },
         { to: "/blog/transport-rendez-vous-medical-tetouan", label: "Transport sanitaire pour un rendez-vous médical à Tétouan" },
+        { to: "/blog/transfert-hospitalier-tetouan", label: "Transfert hospitalier à Tétouan : organiser le transport d’un patient" },
+        { to: "/blog/transport-patients-tetouan", label: "Transport de patients à Tétouan : informations pratiques et organisation" },
         { to: "/contact", label: "Contacter TAMUDA INJAD" },
       ],
     },
@@ -2695,6 +2697,8 @@ const ambulancePriveeTetouanAr: BlogContent = {
         { to: "/ar/services/transport-sanitaire", label: "النقل الصحي بتطوان: الخدمة" },
         { to: "/ar/services/accompagnement-medical", label: "المرافقة الطبية: ما هو مقترح" },
         { to: "/ar/blog/transport-rendez-vous-medical-tetouan", label: "النقل الصحي لحضور موعد طبي في تطوان" },
+        { to: "/ar/blog/transfert-hospitalier-tetouan", label: "النقل بين المؤسسات الاستشفائية بتطوان: تنظيم نقل المريض" },
+        { to: "/ar/blog/transport-patients-tetouan", label: "نقل المرضى في تطوان: معلومات عملية وتنظيم النقل" },
         { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
       ],
     },
@@ -2871,6 +2875,8 @@ const transportRendezVousMedicalFr: BlogContent = {
       items: [
         { to: "/services/transport-sanitaire", label: "Transport sanitaire à Tétouan : la prestation" },
         { to: "/services/accompagnement-medical", label: "Accompagnement médical : ce qui est proposé" },
+        { to: "/blog/transfert-hospitalier-tetouan", label: "Transfert hospitalier à Tétouan : organiser le transport d’un patient" },
+        { to: "/blog/transport-patients-tetouan", label: "Transport de patients à Tétouan : informations pratiques et organisation" },
         { to: "/contact", label: "Contacter TAMUDA INJAD" },
       ],
     },
@@ -3064,6 +3070,8 @@ const transportRendezVousMedicalAr: BlogContent = {
       items: [
         { to: "/ar/services/transport-sanitaire", label: "النقل الصحي بتطوان: الخدمة" },
         { to: "/ar/services/accompagnement-medical", label: "المرافقة الطبية: ما هو مقترح" },
+        { to: "/ar/blog/transfert-hospitalier-tetouan", label: "النقل بين المؤسسات الاستشفائية بتطوان: تنظيم نقل المريض" },
+        { to: "/ar/blog/transport-patients-tetouan", label: "نقل المرضى في تطوان: معلومات عملية وتنظيم النقل" },
         { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
       ],
     },
@@ -3106,6 +3114,654 @@ const transportRendezVousMedicalAr: BlogContent = {
     {
       q: "ماذا لو كانت الحالة مستعجلة؟",
       a: "في حالة الخطر المباشر على الحياة اتصلوا أولًا بـ15 أو 141. TAMUDA INJAD شركة خاصة للنقل الصحي وليست خدمة طوارئ عمومية.",
+    },
+  ],
+};
+
+const transfertHospitalierFr: BlogContent = {
+  title: "Transfert hospitalier à Tétouan : comment organiser le transport d’un patient ?",
+  seoTitle: "Transfert hospitalier à Tétouan : organiser le transport",
+  description:
+    "Transfert hospitalier à Tétouan : préparer les deux établissements, les informations à donner à l’appel et ce qui reste du ressort des soignants.",
+  publishedAt: "2026-12-19",
+  updatedAt: "2026-12-19",
+  breadcrumb: "Transfert hospitalier à Tétouan",
+  lead: [
+    "Un transfert hospitalier déplace une personne d’un établissement de santé vers un autre, ou d’un établissement vers une adresse convenue, souvent le domicile. À Tétouan, ce trajet se prépare à deux bouts : celui qui libère le patient et celui qui l’accueille.",
+    "Voici comment organiser la demande auprès de TAMUDA INJAD, les informations à réunir et les points qui ne dépendent pas de l’entreprise.",
+  ],
+  blocks: [
+    { type: "h2", text: "Qu’appelle-t-on transfert hospitalier ?" },
+    {
+      type: "p",
+      text: "Le transfert hospitalier est le déplacement d’une personne entre deux établissements de santé, ou entre un établissement et une adresse. Il peut s’agir d’un changement entre deux hôpitaux ou cliniques, d’un retour vers le domicile lorsqu’une ambulance est demandée, ou d’un trajet vers un établissement qui reçoit la personne.",
+    },
+    {
+      type: "p",
+      text: "Il se distingue d’un simple rendez-vous : le départ n’est pas seulement une adresse, mais un service qui libère un patient, avec une heure de sortie parfois approximative. L’arrivée est elle aussi un lieu précis, avec un interlocuteur qui attend. Pour un rendez-vous classique, l’article consacré au transport pour rendez-vous médical détaille l’organisation côté patient.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services/transfert-hospitalier", label: "Transfert hospitalier à Tétouan : la prestation" },
+        { to: "/blog/transport-rendez-vous-medical-tetouan", label: "Transport sanitaire pour un rendez-vous médical à Tétouan" },
+      ],
+    },
+
+    { type: "h2", text: "Ce que TAMUDA INJAD annonce — et ce qu’elle ne décide pas" },
+    {
+      type: "p",
+      text: "TAMUDA INJAD annonce cinq prestations : transport sanitaire, intervention 24h/24 – 7j/7, accompagnement médical, transfert hospitalier, urgences et secours. Le transfert hospitalier est l’une de ces prestations. L’entreprise organise le trajet demandé après avoir confirmé qu’il peut être assuré.",
+    },
+    {
+      type: "p",
+      text: "En revanche, la décision de transférer ou de faire sortir une personne, le mode de transport indiqué par l’équipe soignante et les documents qu’elle remet ne relèvent pas de l’entreprise de transport. Le site ne publie pas de liste d’équipements, de qualification du personnel, de présence d’un soignant ni de convention avec les établissements : tous les transports ne sont pas médicalisés, et ces points se demandent à l’appel selon la situation.",
+    },
+    {
+      type: "p",
+      text: "En cas d’aggravation brutale avant le départ, ce sont les secours publics qui priment : 15 (Protection civile) ou 141 (SAMU). TAMUDA INJAD est une entreprise privée de transport sanitaire, pas un service public d’urgence.",
+    },
+
+    { type: "h2", text: "Préparer le transfert : les deux bouts à coordonner" },
+    {
+      type: "p",
+      text: "Un transfert se prépare auprès de l’établissement de départ et de celui d’arrivée. Demandez à l’établissement qui libère la personne : le nom exact du service, l’heure de sortie annoncée, même approximative, et le nom d’un interlocuteur. Demandez à l’établissement d’arrivée : le service, l’entrée à utiliser et la personne qui accueillera le patient.",
+    },
+    {
+      type: "p",
+      text: "Si ces informations ne sont pas encore connues au moment de l’appel, dites-le : mieux vaut une demande claire avec une heure approximative qu’un dossier incomplet. Une personne joignable au départ et une autre à l’arrivée simplifient le passage des équipes.",
+    },
+
+    { type: "h2", text: "Les informations à réunir avant l’appel" },
+    {
+      type: "ul",
+      items: [
+        "nom et adresse de l’établissement de départ, service si connu ;",
+        "heure de sortie ou créneau annoncé par l’établissement ;",
+        "nom et adresse de l’établissement d’arrivée, entrée et service ;",
+        "position de la personne pendant le trajet : assise ou allongée ;",
+        "accès à l’arrivée : étage, ascenseur, escalier, code, place devant l’immeuble ;",
+        "deux numéros joignables : une personne au départ, une à l’arrivée ;",
+        "si un accompagnement est souhaité, pour le demander à l’appel.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Ne transmettez ni diagnostic, ni résultat d’examen, ni traitement : ces informations ne sont pas utiles à l’organisation du trajet et n’ont pas à être confiées par téléphone ou formulaire.",
+    },
+
+    img(galleryPhotos.brancard, "fr"),
+    { type: "h2", text: "Le jour du transfert : ce qui peut changer" },
+    {
+      type: "p",
+      text: "Une sortie d’établissement comporte une part d’imprévu : attente dans le service, transport interne, formalités de sortie, horaire décalé. TAMUDA INJAD ne publie aucun délai d’intervention ni aucun tarif : la possibilité du trajet et les conditions sont confirmées par téléphone avant le départ.",
+    },
+    {
+      type: "p",
+      text: "Si l’heure de sortie change, prévenez l’entreprise dès que possible. Gardez le téléphone à portée de main pendant les formalités. Une heure non confirmée ne réserve pas de véhicule : la confirmation vaut pour le trajet et le créneau indiqués.",
+    },
+
+    img(galleryPhotos.agenceAerienne, "fr"),
+    { type: "h2", text: "Transfert hospitalier, sortie d’hôpital, examen : ne pas confondre" },
+    {
+      type: "p",
+      text: "Un transfert entre deux établissements n’est pas une sortie d’hôpital vers le domicile, ni un aller-retour pour un examen. Les informations à préparer se ressemblent, mais le départ et l’arrivée changent. Pour un retour au domicile, consultez l’article sur la sortie d’hôpital ; pour un rendez-vous, l’article sur le transport pour rendez-vous médical.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/blog/sortie-hopital-tetouan", label: "Sortie d’hôpital à Tétouan : préparer le transport du retour" },
+        { to: "/blog/transport-rendez-vous-medical-tetouan", label: "Transport sanitaire pour un rendez-vous médical à Tétouan" },
+      ],
+    },
+
+    { type: "h2", text: "Comment contacter TAMUDA INJAD à Tétouan ?" },
+    {
+      type: "p",
+      text: "TAMUDA INJAD est une entreprise privée de transport sanitaire à Tétouan. Trois numéros : 066 708 2907, 0539 96 23 23 et 0539 96 56 56. Adresse : Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030 ; e-mail : tamuda.injad@gmail.com. L’entreprise annonce une présence téléphonique 24h/24 et 7j/7, week-ends et jours fériés compris. Le formulaire de contact prépare un e-mail et ne réserve aucun trajet.",
+    },
+    {
+      type: "p",
+      text: "Pour un transfert entre deux établissements, appelez avec les deux adresses et le créneau annoncé. Pour une demande au départ ou à destination de Martil, M’diq ou Fnideq, la réponse est donnée au cas par cas, sans zone garantie.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services/transfert-hospitalier", label: "Transfert hospitalier à Tétouan : la prestation" },
+        { to: "/services/transport-sanitaire", label: "Transport sanitaire à Tétouan : la prestation" },
+        { to: "/blog/ambulance-privee-tetouan", label: "Ambulance privée à Tétouan : comment demander un transport sanitaire" },
+        { to: "/blog/transport-patients-tetouan", label: "Transport de patients à Tétouan : informations pratiques et organisation" },
+        { to: "/contact", label: "Contacter TAMUDA INJAD" },
+      ],
+    },
+
+    { type: "h2", text: "En résumé" },
+    {
+      type: "p",
+      text: "Un transfert hospitalier réussi se prépare à deux bouts : un service qui libère la personne et un lieu qui l’accueille. Avec le nom des établissements, une heure approximative, l’accès et un numéro joignable à chaque extrémité, l’appel est court et la réponse claire. En cas de changement, prévenez l’entreprise ; en cas d’aggravation, appelez le 15 ou le 141.",
+    },
+  ],
+  faqs: [
+    {
+      q: "Qui décide d’un transfert entre deux établissements ?",
+      a: "L’équipe soignante et les établissements concernés décident du transfert et du mode de transport. TAMUDA INJAD organise le trajet qui lui est demandé, après confirmation.",
+    },
+    {
+      q: "Combien coûte un transfert hospitalier ?",
+      a: "Aucun tarif n’est publié. Le prix ou les conditions sont confirmés par téléphone avant le départ, pour le trajet précis.",
+    },
+    {
+      q: "Quel est le délai d’intervention ?",
+      a: "Aucun délai n’est publié. La disponibilité est dite au téléphone, pour le créneau demandé.",
+    },
+    {
+      q: "Faut-il fournir le dossier médical ou l’ordonnance ?",
+      a: "Non. Donnez les informations pratiques (lieux, heure, accès, position). Les documents relèvent de l’établissement.",
+    },
+    {
+      q: "Peut-on demander un accompagnement médical ?",
+      a: "C’est l’une des cinq prestations annoncées. Les conditions exactes (qui accompagne, selon quel besoin) sont précisées par l’entreprise pendant l’échange.",
+    },
+    {
+      q: "Le transfert peut-il se faire depuis Martil, M’diq ou Fnideq ?",
+      a: "Ces demandes sont étudiées au cas par cas, sans zone garantie. Posez la question à l’appel avec les adresses exactes.",
+    },
+    {
+      q: "Que faire si l’état de la personne s’aggrave avant le départ ?",
+      a: "Appelez le 15 (Protection civile) ou le 141 (SAMU). TAMUDA INJAD est une entreprise privée de transport sanitaire, pas un service public d’urgence.",
+    },
+  ],
+};
+
+const transfertHospitalierAr: BlogContent = {
+  title: "النقل بين المؤسسات الاستشفائية بتطوان: كيف يتم تنظيم نقل المريض؟",
+  seoTitle: "النقل بين المؤسسات الاستشفائية بتطوان: تنظيم نقل المريض",
+  description:
+    "النقل بين المؤسسات الاستشفائية بتطوان: تحضير الطرفين، المعلومات التي تُعطى في المكالمة، وما يبقى من اختصاص الفريق الطبي.",
+  publishedAt: "2026-12-19",
+  updatedAt: "2026-12-19",
+  breadcrumb: "النقل بين المؤسسات الاستشفائية بتطوان",
+  lead: [
+    "النقل بين المؤسسات الاستشفائية يعني نقل شخص من مؤسسة صحية إلى أخرى، أو من مؤسسة إلى عنوان متفق عليه، غالبًا المنزل. في تطوان، تُحضَّر هذه الرحلة من طرفين: الجهة التي تُخرج المريض والجهة التي تستقبله.",
+    "هذا الدليل يشرح كيف تنظّم الطلب لدى TAMUDA INJAD، وما المعلومات التي تُجمع قبل المكالمة، وما لا يتوقف على شركة النقل.",
+  ],
+  blocks: [
+    { type: "h2", text: "ما المقصود بالنقل بين المؤسسات الاستشفائية؟" },
+    {
+      type: "p",
+      text: "هو انتقال شخص بين مؤسستين صحيتين، أو بين مؤسسة وعنوان محدد. قد يتعلق الأمر بتغيير بين مستشفى وعيادة، أو بعودة إلى المنزل عندما تُطلب سيارة إسعاف، أو بالذهاب إلى مؤسسة تستقبل المريض.",
+    },
+    {
+      type: "p",
+      text: "ويختلف عن الموعد الطبي العادي: الانطلاق ليس عنوانًا فقط، بل مصلحة تُخرج مريضًا في وقت قد يكون تقريبيًا. والوصول كذلك مكان محدد فيه شخص يستقبل. ولموعد عادي، يمكن الرجوع إلى المقال المخصص للنقل الصحي لحضور موعد طبي.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/transfert-hospitalier", label: "النقل بين المؤسسات الاستشفائية بتطوان: الخدمة" },
+        { to: "/ar/blog/transport-rendez-vous-medical-tetouan", label: "النقل الصحي لحضور موعد طبي في تطوان" },
+      ],
+    },
+
+    { type: "h2", text: "ما تعلنه TAMUDA INJAD وما لا تقرره" },
+    {
+      type: "p",
+      text: "تعلن TAMUDA INJAD خمس خدمات: النقل الصحي، التدخل 24 ساعة/24 و7 أيام في الأسبوع، المرافقة الطبية، النقل بين المؤسسات الاستشفائية، الحالات الطارئة والإنقاذ. النقل بين المؤسسات إحدى هذه الخدمات، وتنظّم الشركة الرحلة المطلوبة بعد تأكيد إمكانيتها.",
+    },
+    {
+      type: "p",
+      text: "أما قرار النقل أو خروج المريض، وطريقة النقل التي يحددها الفريق المعالج، والوثائق التي يسلّمها فهي ليست من اختصاص شركة النقل. الموقع لا ينشر قائمة تجهيزات ولا مؤهلات الفريق ولا وجود طاقم تمريضي ولا اتفاقيات مع المؤسسات: ليست كل الرحلات مجهّزة طبيًا، وهذه النقاط تُطرَح في المكالمة حسب الحالة.",
+    },
+    {
+      type: "p",
+      text: "وفي حال تدهور مفاجئ قبل الانطلاق، تُقدَّم خدمات الإنقاذ العمومية: 15 (الوقاية المدنية) أو 141 (المساعدة الطبية المستعجلة). TAMUDA INJAD شركة خاصة للنقل الصحي وليست خدمة عمومية للطوارئ.",
+    },
+
+    { type: "h2", text: "تحضير النقل: تنسيق الطرفين" },
+    {
+      type: "p",
+      text: "يُحضَّر النقل مع مؤسسة الانطلاق ومؤسسة الوصول. اسألوا المؤسسة التي تُخرج المريض عن: اسم المصلحة بدقة، وساعة الخروج المعلنة ولو تقريبية، واسم شخص يمكن التواصل معه. واسألوا مؤسسة الوصول عن: المصلحة، والمدخل الذي يُستعمل، والشخص الذي سيستقبل المريض.",
+    },
+    {
+      type: "p",
+      text: "إذا لم تكن هذه المعلومات متوفرة وقت المكالمة، قولوا ذلك: طلب واضح بوقت تقريبي أفضل من ملف ناقص. ووجود شخص يمكن الاتصال به عند الانطلاق وآخر عند الوصول يسهّل عمل الفريق.",
+    },
+
+    { type: "h2", text: "المعلومات التي تُجمع قبل المكالمة" },
+    {
+      type: "ul",
+      items: [
+        "اسم وعنوان مؤسسة الانطلاق، والمصلحة إن عُرفت؛",
+        "ساعة الخروج أو الفترة التي أعلنتها المؤسسة؛",
+        "اسم وعنوان مؤسسة الوصول، والمدخل والمصلحة؛",
+        "وضعية الشخص خلال الطريق: جالس أم مستلقٍ؛",
+        "الولوج عند الوصول: الطابق، مصعد، درج، رمز، مكان أمام العمارة؛",
+        "رقمان للتواصل: شخص عند الانطلاق وآخر عند الوصول؛",
+        "إن كانت المرافقة مطلوبة، تُطلب في المكالمة.",
+      ],
+    },
+    {
+      type: "p",
+      text: "لا ترسلوا تشخيصًا ولا نتيجة فحص ولا دواء: هذه المعلومات لا تفيد في تنظيم الرحلة ولا حاجة إلى ذكرها في الهاتف أو الاستمارة.",
+    },
+
+    img(galleryPhotos.brancard, "ar"),
+    { type: "h2", text: "يوم النقل: ما قد يتغير" },
+    {
+      type: "p",
+      text: "في خروج المريض جزء من عدم اليقين: انتظار في المصلحة، نقل داخلي، إجراءات خروج، وقت يتأخر. لا تنشر TAMUDA INJAD أي مدة للتدخل ولا أي تعريفة: إمكانية الرحلة والشروط تُؤكَّدان هاتفيًا قبل الانطلاق.",
+    },
+    {
+      type: "p",
+      text: "إذا تغير وقت الخروج، أبلغوا الشركة في أقرب وقت. أبقوا الهاتف قريبًا خلال الإجراءات. الساعة غير المؤكَّدة لا تحجز سيارة: التأكيد يخصّ الرحلة والفترة المذكورتين.",
+    },
+
+    img(galleryPhotos.agenceAerienne, "ar"),
+    { type: "h2", text: "النقل بين المؤسسات، الخروج من المستشفى، الفحص: لا تخلطوا بينها" },
+    {
+      type: "p",
+      text: "النقل بين مؤسستين ليس خروجًا من المستشفى نحو المنزل، ولا ذهابًا وإيابًا لفحص. تتشابه المعلومات المطلوبة، لكن الانطلاق والوصول يختلفان. للعودة إلى المنزل راجعوا مقال الخروج من المستشفى، ولموعد طبي راجعوا مقال النقل الصحي لحضور موعد طبي.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/blog/sortie-hopital-tetouan", label: "الخروج من المستشفى بتطوان: تحضير النقل إلى المنزل" },
+        { to: "/ar/blog/transport-rendez-vous-medical-tetouan", label: "النقل الصحي لحضور موعد طبي في تطوان" },
+      ],
+    },
+
+    { type: "h2", text: "كيف تتصلون بـ TAMUDA INJAD في تطوان؟" },
+    {
+      type: "p",
+      text: "TAMUDA INJAD شركة خاصة للنقل الصحي بتطوان. ثلاثة أرقام: 066 708 2907، 0539 96 23 23، 0539 96 56 56. العنوان: شارع الحسن الثاني، عمارة متلسي، رقم 2، حي رياض وشناك، تطوان 93030؛ البريد: tamuda.injad@gmail.com. تعلن الشركة استقبالًا هاتفيًا 24 ساعة/24 و7 أيام في الأسبوع، بما في ذلك نهاية الأسبوع وأيام العطل. استمارة الاتصال تُعدّ بريدًا إلكترونيًا ولا تحجز أي رحلة.",
+    },
+    {
+      type: "p",
+      text: "للنقل بين مؤسستين اتصلوا مع العنوانين والفترة المعلنة. وللطلبات من مرتيل أو المضيق أو الفنيدق أو إليها يُجاب حالة بحالة، دون منطقة مضمونة.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/transfert-hospitalier", label: "النقل بين المؤسسات الاستشفائية بتطوان: الخدمة" },
+        { to: "/ar/services/transport-sanitaire", label: "النقل الصحي بتطوان: الخدمة" },
+        { to: "/ar/blog/ambulance-privee-tetouan", label: "سيارة إسعاف خاصة بتطوان: كيف تطلبون النقل الصحي؟" },
+        { to: "/ar/blog/transport-patients-tetouan", label: "نقل المرضى في تطوان: معلومات عملية وتنظيم النقل" },
+        { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+      ],
+    },
+
+    { type: "h2", text: "خلاصة" },
+    {
+      type: "p",
+      text: "النقل بين المؤسسات الاستشفائية يُحضَّر من الطرفين: مصلحة تُخرج المريض ومكان يستقبله. بمعرفة اسمي المؤسستين ووقت تقريبي والولوج ورقم هاتف في كل طرف، تصبح المكالمة قصيرة والجواب واضحًا. عند أي تغيير أبلغوا الشركة؛ وفي حال تدهور الحالة اتصلوا بـ15 أو 141.",
+    },
+  ],
+  faqs: [
+    {
+      q: "من يقرر النقل بين مؤسستين استشفائيتين؟",
+      a: "الفريق المعالج والمؤسستان المعنيتان يقرران النقل وطريقته. TAMUDA INJAD تنظّم الرحلة المطلوبة بعد تأكيد إمكانيتها.",
+    },
+    {
+      q: "كم يكلف النقل بين المؤسسات؟",
+      a: "لا تُنشر أي تعريفة. الثمن أو الشروط يُؤكَّدان هاتفيًا قبل الانطلاق، للرحلة المحددة.",
+    },
+    {
+      q: "ما هي مدة التدخل؟",
+      a: "لا تُنشر أي مدة. التوفر يُقال في الهاتف، للفترة المطلوبة.",
+    },
+    {
+      q: "هل يجب تقديم الملف الطبي أو الوصفة؟",
+      a: "لا. أعطوا المعلومات العملية (الأماكن، الوقت، الولوج، الوضعية). الوثائق من مسؤولية المؤسسة.",
+    },
+    {
+      q: "هل يمكن طلب مرافقة طبية؟",
+      a: "هي إحدى الخدمات الخمس المعلَنة. الشروط الدقيقة (من يرافق، وحسب أي حاجة) توضّحها الشركة أثناء التواصل.",
+    },
+    {
+      q: "هل يمكن النقل من مرتيل أو المضيق أو الفنيدق؟",
+      a: "تُدرس هذه الطلبات حالة بحالة، دون منطقة مضمونة. اطرحوا السؤال في المكالمة مع العنوانين بدقة.",
+    },
+    {
+      q: "ماذا نفعل إذا تدهورت حالة الشخص قبل الانطلاق؟",
+      a: "اتصلوا بـ15 (الوقاية المدنية) أو 141 (المساعدة الطبية المستعجلة). TAMUDA INJAD شركة خاصة للنقل الصحي وليست خدمة عمومية للطوارئ.",
+    },
+  ],
+};
+
+const transportPatientsFr: BlogContent = {
+  title: "Transport de patients à Tétouan : informations pratiques et organisation",
+  seoTitle: "Transport de patients à Tétouan : informations pratiques",
+  description:
+    "Transport de patients à Tétouan : les cinq prestations annoncées, les informations à préparer, le déroulé d’une demande et ce que l’entreprise ne publie pas.",
+  publishedAt: "2026-12-19",
+  updatedAt: "2026-12-19",
+  breadcrumb: "Transport de patients à Tétouan",
+  lead: [
+    "Le transport de patients à Tétouan recouvre des situations différentes : un rendez-vous, une sortie d’hôpital, une séance régulière ou un transfert entre deux établissements. Cette page rassemble les informations pratiques pour préparer la demande et savoir à quoi s’attendre.",
+    "TAMUDA INJAD est une entreprise privée de transport sanitaire établie à Tétouan ; voici ce qu’elle annonce, ce qu’elle demande pour organiser un trajet et ce qui reste à confirmer au téléphone.",
+  ],
+  blocks: [
+    { type: "h2", text: "Qu’entend-on par transport de patients ?" },
+    {
+      type: "p",
+      text: "Le transport de patients désigne le déplacement d’une personne qui ne peut pas se rendre à un soin ou rentrer chez elle par les moyens habituels : taxi, voiture d’un proche, transports en commun. Selon les cas, la personne voyage assise ou allongée ; l’entreprise ne publie pas de liste de véhicules ni d’équipements, et tous les transports ne sont pas médicalisés.",
+    },
+    {
+      type: "p",
+      text: "Il ne s’agit pas de soins : le transport organise le trajet. Toute décision médicale, tout mode de transport indiqué par un soignant ou tout document remis relève des professionnels de santé, pas de l’entreprise de transport.",
+    },
+
+    { type: "h2", text: "Les cinq prestations annoncées par TAMUDA INJAD" },
+    {
+      type: "ul",
+      items: [
+        "Transport sanitaire : le déplacement d’une personne en ambulance lorsque le trajet demande un véhicule adapté ;",
+        "Intervention 24h/24 – 7j/7 : une présence téléphonique annoncée jour et nuit, week-ends et jours fériés compris ;",
+        "Accompagnement médical : une prestation distincte, dont le contenu exact n’est pas détaillé sur le site ;",
+        "Transfert hospitalier : un trajet entre deux établissements de santé, ou entre un établissement et une adresse ;",
+        "Urgences et secours : une prestation annoncée par l’entreprise, qui reste privée et distincte des secours publics.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Ces cinq intitulés sont les seuls présentés comme des offres confirmées. Aucun tarif, aucun délai, aucune certification, aucun équipement ni convention hospitalière n’est publié. Pour l’accompagnement médical, les conditions exactes (qui accompagne, selon quel besoin) sont précisées pendant l’échange téléphonique.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services/transport-sanitaire", label: "Transport sanitaire à Tétouan : la prestation" },
+        { to: "/services/accompagnement-medical", label: "Accompagnement médical : ce qui est proposé" },
+        { to: "/services/transfert-hospitalier", label: "Transfert hospitalier à Tétouan : la prestation" },
+      ],
+    },
+
+    { type: "h2", text: "Situations courantes : quel article lire ?" },
+    {
+      type: "p",
+      text: "Chaque situation a ses points propres. Pour aller plus loin, les articles du blog détaillent l’organisation selon le cas :",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/blog/ambulance-privee-tetouan", label: "Ambulance privée à Tétouan : comment demander un transport sanitaire" },
+        { to: "/blog/transport-rendez-vous-medical-tetouan", label: "Transport sanitaire pour un rendez-vous médical à Tétouan" },
+        { to: "/blog/transfert-hospitalier-tetouan", label: "Transfert hospitalier à Tétouan : organiser le transport d’un patient" },
+        { to: "/blog/sortie-hopital-tetouan", label: "Sortie d’hôpital à Tétouan : préparer le transport du retour" },
+        { to: "/blog/transport-dialyse-tetouan", label: "Transport pour dialyse à Tétouan : organiser les allers-retours" },
+        { to: "/blog/personne-alitee-fauteuil-roulant", label: "Personne alitée ou en fauteuil : quel transport demander à Tétouan ?" },
+        { to: "/blog/ambulance-nuit-tetouan", label: "Ambulance de nuit à Tétouan : comment joindre l’entreprise" },
+      ],
+    },
+
+    { type: "h2", text: "Préparer sa demande : les informations pratiques" },
+    {
+      type: "p",
+      text: "Pour organiser un transport, l’entreprise a besoin d’éléments pratiques. Ils se préparent en quelques minutes :",
+    },
+    {
+      type: "ul",
+      items: [
+        "le motif général du déplacement (rendez-vous, sortie d’hôpital, transfert, séance), sans détail médical ;",
+        "l’adresse exacte de départ et celle d’arrivée, avec étage, ascenseur ou escalier ;",
+        "le jour et l’heure souhaités, ou le créneau annoncé par l’établissement ;",
+        "la position de la personne pendant le trajet : assise ou allongée ;",
+        "un numéro joignable le jour du trajet et le nom de la personne qui accueillera le véhicule ;",
+        "si un accompagnement est souhaité.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Vous pouvez appeler l’un des trois numéros publiés ou utiliser le formulaire de contact. Le formulaire prépare un e-mail vers l’entreprise : il n’enregistre rien sur le site, n’est pas relevé en temps réel et ne réserve aucun trajet. Le téléphone reste le canal prévu pour une demande qui ne peut pas attendre.",
+    },
+
+    img(galleryPhotos.conducteur, "fr"),
+    { type: "h2", text: "Accompagnant, documents et questions pratiques" },
+    {
+      type: "p",
+      text: "La présence d’un proche pendant le trajet dépend des conditions du transport et de la place disponible : demandez-le à l’appel plutôt que de le supposer. Les documents utiles au rendez-vous ou à l’admission se préparent avec l’établissement ou le médecin ; l’entreprise de transport ne les choisit pas. Ne transmettez ni diagnostic, ni résultat d’examen, ni traitement par téléphone ou formulaire.",
+    },
+    {
+      type: "p",
+      text: "Pour les demandes au départ ou à destination de Martil, M’diq ou Fnideq, la réponse est donnée au cas par cas, sans zone garantie. La zone principale annoncée est Tétouan.",
+    },
+
+    { type: "h2", text: "Le jour du transport : déroulé et imprévus" },
+    {
+      type: "p",
+      text: "Préparez l’accès au logement et assurez-vous qu’une personne peut ouvrir ou guider l’équipe. Gardez votre téléphone à portée de main : un changement d’heure ou d’adresse se signale dès qu’il est connu. Une heure non confirmée par l’entreprise ne réserve rien ; la confirmation vaut pour le trajet et le créneau indiqués.",
+    },
+    {
+      type: "p",
+      text: "Le jour même, un retard de l’établissement, une formalité plus longue ou un examen qui se prolonge peuvent décaler le départ. L’entreprise ne publie pas de délai d’intervention : la disponibilité et les conditions sont dites au téléphone.",
+    },
+
+    { type: "h2", text: "Tarifs, délais, zones : ce qui est publié — et ce qui ne l’est pas" },
+    {
+      type: "p",
+      text: "Aucun tarif n’est publié : le prix ou les conditions sont confirmés par téléphone avant le départ, pour le trajet demandé. Aucun délai d’intervention n’est publié. L’entreprise annonce une présence téléphonique 24h/24 et 7j/7, week-ends et jours fériés compris, et une zone principale à Tétouan. Pour une urgence vitale, TAMUDA INJAD n’est pas un service public : appelez le 15 (Protection civile) ou le 141 (SAMU).",
+    },
+
+    { type: "h2", text: "Comment contacter TAMUDA INJAD à Tétouan ?" },
+    {
+      type: "p",
+      text: "TAMUDA INJAD est une entreprise privée de transport sanitaire à Tétouan. Trois numéros : 066 708 2907, 0539 96 23 23 et 0539 96 56 56. Adresse : Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030 ; e-mail : tamuda.injad@gmail.com. L’entreprise annonce une présence téléphonique 24h/24 et 7j/7, week-ends et jours fériés compris.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/services", label: "Les cinq services de TAMUDA INJAD" },
+        { to: "/services/urgences-secours", label: "Urgences et secours : le cadre d’intervention" },
+        { to: "/contact", label: "Contacter TAMUDA INJAD" },
+      ],
+    },
+
+    { type: "h2", text: "En résumé" },
+    {
+      type: "p",
+      text: "Un transport de patients se prépare avec des informations simples : qui se déplace, d’où vers où, quand, dans quelle position et avec quel numéro joignable. Appelez pour confirmer la disponibilité et les conditions ; en cas d’urgence vitale, appelez d’abord le 15 ou le 141.",
+    },
+  ],
+  faqs: [
+    {
+      q: "Quelle différence entre transport sanitaire et ambulance privée ?",
+      a: "Dans ce site, « ambulance privée » désigne l’entreprise privée de transport sanitaire, par opposition aux secours publics (SAMU, Protection civile). La prestation annoncée s’appelle « transport sanitaire ».",
+    },
+    {
+      q: "Faut-il un document médical pour demander un transport ?",
+      a: "Aucun document médical n’est demandé par l’entreprise pour organiser le trajet. Les documents d’admission ou d’examen se préparent avec l’établissement.",
+    },
+    {
+      q: "Un proche peut-il accompagner le patient ?",
+      a: "Demandez-le à l’appel : les conditions dépendent du transport et de la place disponible ; le site ne publie pas de règle générale.",
+    },
+    {
+      q: "Combien coûte le transport ?",
+      a: "Aucun tarif n’est publié : le prix ou les conditions sont confirmés par téléphone avant le départ, pour le trajet demandé.",
+    },
+    {
+      q: "Quels sont les délais d’intervention ?",
+      a: "Aucun délai n’est publié. La disponibilité est dite au téléphone, pour le créneau demandé.",
+    },
+    {
+      q: "Peut-on organiser un transport la nuit ou le week-end ?",
+      a: "L’entreprise annonce une présence téléphonique 24h/24 et 7j/7, week-ends et jours fériés compris. La disponibilité est confirmée à l’appel.",
+    },
+    {
+      q: "Et à Martil, M’diq ou Fnideq ?",
+      a: "Ces demandes sont étudiées au cas par cas, sans zone garantie. Posez la question à l’appel avec l’adresse exacte.",
+    },
+    {
+      q: "Que faire en cas d’urgence vitale ?",
+      a: "Appelez le 15 (Protection civile) ou le 141 (SAMU). TAMUDA INJAD est une entreprise privée de transport sanitaire, pas un service public d’urgence.",
+    },
+  ],
+};
+
+const transportPatientsAr: BlogContent = {
+  title: "نقل المرضى في تطوان: معلومات عملية وتنظيم عملية النقل",
+  seoTitle: "نقل المرضى في تطوان: معلومات عملية وتنظيم النقل",
+  description:
+    "نقل المرضى في تطوان: الخدمات الخمس المعلَنة، والمعلومات التي تُحضَّر قبل الطلب، وسير الطلب، وما لا تنشره الشركة من أسعار أو مدد.",
+  publishedAt: "2026-12-19",
+  updatedAt: "2026-12-19",
+  breadcrumb: "نقل المرضى في تطوان",
+  lead: [
+    "نقل المرضى في تطوان يشمل حالات مختلفة: موعدًا طبيًا، أو خروجًا من المستشفى، أو حصة منتظمة، أو نقلًا بين مؤسستين استشفائيتين. تجمع هذه الصفحة المعلومات العملية لتحضير الطلب ومعرفة ما ينبغي توقعه.",
+    "TAMUDA INJAD شركة خاصة للنقل الصحي مقرّها بتطوان؛ وهذا ما تعلنه، وما تطلبه لتنظيم الرحلة، وما يبقى للتأكيد في المكالمة.",
+  ],
+  blocks: [
+    { type: "h2", text: "ما المقصود بنقل المرضى؟" },
+    {
+      type: "p",
+      text: "نقل المرضى يعني نقل شخص لا يستطيع الوصول إلى العلاج أو العودة إلى منزله بالوسائل المعتادة: سيارة أجرة، أو سيارة قريب، أو النقل العمومي. حسب الحالة، يجلس الشخص أو يستلقي خلال الطريق؛ والشركة لا تنشر قائمة سيارات ولا تجهيزات، وليست كل الرحلات مجهّزة طبيًا.",
+    },
+    {
+      type: "p",
+      text: "الأمر لا يتعلق بالعلاج: النقل ينظّم الرحلة فقط. أي قرار طبي، أو طريقة نقل يحددها الفريق المعالج، أو وثيقة يسلّمها، تبقى من مسؤولية المهنيين الصحيين لا من مسؤولية شركة النقل.",
+    },
+
+    { type: "h2", text: "الخدمات الخمس التي تعلنها TAMUDA INJAD" },
+    {
+      type: "ul",
+      items: [
+        "النقل الصحي: نقل شخص بسيارة إسعاف عندما تتطلب الرحلة سيارة مهيأة؛",
+        "التدخل 24 ساعة/24 و7 أيام في الأسبوع: استقبال هاتفي معلَن ليلًا ونهارًا، بما في ذلك نهاية الأسبوع وأيام العطل؛",
+        "المرافقة الطبية: خدمة منفصلة لا يُفصّل الموقع مضمونها الدقيق؛",
+        "النقل بين المؤسسات الاستشفائية: رحلة بين مؤسستين صحيتين، أو بين مؤسسة وعنوان محدد؛",
+        "الحالات الطارئة والإنقاذ: خدمة تعلنها الشركة، وهي شركة خاصة تختلف عن خدمات الإنقاذ العمومية.",
+      ],
+    },
+    {
+      type: "p",
+      text: "هذه الأسماء الخمسة هي الوحيدة المعروضة كخدمات مؤكدة. لا تُنشر أي تعريفة، ولا أي مدة، ولا أي شهادة، ولا تجهيزات، ولا اتفاقيات مع المؤسسات. وفي ما يخص المرافقة الطبية، تُوضَّح الشروط الدقيقة (من يرافق، وحسب أي حاجة) أثناء التواصل الهاتفي.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services/transport-sanitaire", label: "النقل الصحي بتطوان: الخدمة" },
+        { to: "/ar/services/accompagnement-medical", label: "المرافقة الطبية: ما هو مقترح" },
+        { to: "/ar/services/transfert-hospitalier", label: "النقل بين المؤسسات الاستشفائية بتطوان: الخدمة" },
+      ],
+    },
+
+    { type: "h2", text: "حالات شائعة: أي مقال تقرأون؟" },
+    {
+      type: "p",
+      text: "لكل حالة تفاصيلها. ولمعرفة المزيد، تتناول مقالات المدونة تنظيم النقل حسب الحالة:",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/blog/ambulance-privee-tetouan", label: "سيارة إسعاف خاصة بتطوان: كيف تطلبون النقل الصحي؟" },
+        { to: "/ar/blog/transport-rendez-vous-medical-tetouan", label: "النقل الصحي لحضور موعد طبي في تطوان" },
+        { to: "/ar/blog/transfert-hospitalier-tetouan", label: "النقل بين المؤسسات الاستشفائية بتطوان: تنظيم نقل المريض" },
+        { to: "/ar/blog/sortie-hopital-tetouan", label: "الخروج من المستشفى بتطوان: تحضير النقل إلى المنزل" },
+        { to: "/ar/blog/transport-dialyse-tetouan", label: "النقل لتصفية الكلى بتطوان: تنظيم الذهاب والإياب" },
+        { to: "/ar/blog/personne-alitee-fauteuil-roulant", label: "شخص طريح الفراش أو على كرسي متحرك: أي نقل تطلبون؟" },
+        { to: "/ar/blog/ambulance-nuit-tetouan", label: "سيارة إسعاف ليلًا بتطوان: كيف تتصلون بالشركة؟" },
+      ],
+    },
+
+    { type: "h2", text: "تحضير الطلب: المعلومات العملية" },
+    {
+      type: "p",
+      text: "لتنظيم النقل تحتاج الشركة إلى عناصر عملية، تُحضَّر في دقائق:",
+    },
+    {
+      type: "ul",
+      items: [
+        "السبب العام للتنقل (موعد، خروج من المستشفى، نقل بين مؤسستين، حصة علاج)، دون تفاصيل طبية؛",
+        "العنوان الدقيق للانطلاق والعنوان للوصول، مع الطابق والمصعد أو الدرج؛",
+        "اليوم والساعة المطلوبتان، أو الفترة التي أعلنتها المؤسسة؛",
+        "وضعية الشخص خلال الطريق: جالس أم مستلقٍ؛",
+        "رقم هاتف يمكن الاتصال به يوم الرحلة، واسم الشخص الذي سيستقبل السيارة؛",
+        "إن كانت المرافقة مطلوبة.",
+      ],
+    },
+    {
+      type: "p",
+      text: "يمكن الاتصال بأحد الأرقام الثلاثة المنشورة أو استعمال استمارة الاتصال. الاستمارة تُعدّ بريدًا إلكترونيًا نحو الشركة: لا تسجّل شيئًا في الموقع، ولا تُقرأ في الوقت الحقيقي، ولا تحجز أي رحلة. والهاتف هو القناة المخصصة للطلب الذي لا يحتمل الانتظار.",
+    },
+
+    img(galleryPhotos.conducteur, "ar"),
+    { type: "h2", text: "المرافق والوثائق وأسئلة عملية" },
+    {
+      type: "p",
+      text: "وجود قريب خلال الرحلة يتوقف على شروط النقل والمكان المتوفر: اسألوا عن ذلك في المكالمة بدل افتراضه. أما الوثائق المفيدة للموعد أو القبول فتُحضَّر مع المؤسسة أو الطبيب؛ وشركة النقل لا تختارها. لا ترسلوا تشخيصًا ولا نتيجة فحص ولا دواء في الهاتف أو الاستمارة.",
+    },
+    {
+      type: "p",
+      text: "أما الطلبات من مرتيل أو المضيق أو الفنيدق أو إليها فيُجاب عنها حالة بحالة، دون منطقة مضمونة. والمنطقة الرئيسية المعلَنة هي تطوان.",
+    },
+
+    { type: "h2", text: "يوم النقل: السير والمفاجآت" },
+    {
+      type: "p",
+      text: "حضّروا الولوج إلى المنزل وتأكدوا من وجود شخص يستطيع فتح الباب أو إرشاد الفريق. أبقوا الهاتف قريبًا: أي تغيير في الساعة أو العنوان يُبلَّغ بمجرد معرفته. الساعة التي لم تؤكّدها الشركة لا تحجز شيئًا؛ والتأكيد يخصّ الرحلة والفترة المذكورتين.",
+    },
+    {
+      type: "p",
+      text: "في يوم الرحلة، قد يتأخر موعد المؤسسة، أو تطول إجراءات، أو يمتد فحص، فيتأخر الانطلاق. لا تنشر الشركة أي مدة للتدخل: التوفر والشروط يُقالان في الهاتف.",
+    },
+
+    { type: "h2", text: "الأسعار والمدد والمنطقة: ما يُنشر وما لا يُنشر" },
+    {
+      type: "p",
+      text: "لا تُنشر أي تعريفة: الثمن أو الشروط يُؤكَّدان هاتفيًا قبل الانطلاق، للرحلة المطلوبة. ولا تُنشر أي مدة للتدخل. وتعلن الشركة استقبالًا هاتفيًا 24 ساعة/24 و7 أيام في الأسبوع، بما في ذلك نهاية الأسبوع وأيام العطل، ومنطقة رئيسية هي تطوان. وفي حالة الخطر المباشر على الحياة، TAMUDA INJAD ليست خدمة عمومية: اتصلوا بـ15 (الوقاية المدنية) أو 141 (المساعدة الطبية المستعجلة).",
+    },
+
+    { type: "h2", text: "كيف تتصلون بـ TAMUDA INJAD في تطوان؟" },
+    {
+      type: "p",
+      text: "TAMUDA INJAD شركة خاصة للنقل الصحي بتطوان. ثلاثة أرقام: 066 708 2907، 0539 96 23 23، 0539 96 56 56. العنوان: شارع الحسن الثاني، عمارة متلسي، رقم 2، حي رياض وشناك، تطوان 93030؛ البريد: tamuda.injad@gmail.com. وتعلن الشركة استقبالًا هاتفيًا 24 ساعة/24 و7 أيام في الأسبوع، بما في ذلك نهاية الأسبوع وأيام العطل.",
+    },
+    {
+      type: "related",
+      items: [
+        { to: "/ar/services", label: "خدمات TAMUDA INJAD الخمس" },
+        { to: "/ar/services/urgences-secours", label: "الحالات الطارئة والإنقاذ: إطار التدخل" },
+        { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+      ],
+    },
+
+    { type: "h2", text: "خلاصة" },
+    {
+      type: "p",
+      text: "نقل المرضى يُحضَّر بمعلومات بسيطة: من ينتقل، ومن أين إلى أين، ومتى، وفي أي وضعية، وبأي رقم يمكن الاتصال به. اتصلوا لتأكيد التوفر والشروط؛ وفي حالة الخطر المباشر على الحياة اتصلوا أولًا بـ15 أو 141.",
+    },
+  ],
+  faqs: [
+    {
+      q: "ما الفرق بين النقل الصحي وسيارة الإسعاف الخاصة؟",
+      a: "في هذا الموقع، «سيارة إسعاف خاصة» تعني الشركة الخاصة للنقل الصحي، مقابل خدمات الإنقاذ العمومية (SAMU والوقاية المدنية). والخدمة المعلَنة تسمى «النقل الصحي».",
+    },
+    {
+      q: "هل تُطلب وثيقة طبية لطلب النقل؟",
+      a: "لا تطلب الشركة أي وثيقة طبية لتنظيم الرحلة. أما وثائق القبول أو الفحص فتُحضَّر مع المؤسسة.",
+    },
+    {
+      q: "هل يمكن لقريب مرافقة المريض؟",
+      a: "اسألوا في المكالمة: الشروط تتوقف على نوع النقل والمكان المتوفر؛ والموقع لا ينشر قاعدة عامة.",
+    },
+    {
+      q: "كم يكلف النقل؟",
+      a: "لا تُنشر أي تعريفة: الثمن أو الشروط يُؤكَّدان هاتفيًا قبل الانطلاق، للرحلة المطلوبة.",
+    },
+    {
+      q: "ما هي مدة التدخل؟",
+      a: "لا تُنشر أي مدة. التوفر يُقال في الهاتف، للفترة المطلوبة.",
+    },
+    {
+      q: "هل يمكن تنظيم نقل ليلًا أو في نهاية الأسبوع؟",
+      a: "تعلن الشركة استقبالًا هاتفيًا 24 ساعة/24 و7 أيام في الأسبوع، بما في ذلك نهاية الأسبوع وأيام العطل. التوفر يُؤكَّد في المكالمة.",
+    },
+    {
+      q: "وماذا عن مرتيل أو المضيق أو الفنيدق؟",
+      a: "تُدرس هذه الطلبات حالة بحالة، دون منطقة مضمونة. اطرحوا السؤال في المكالمة مع العنوان الدقيق.",
+    },
+    {
+      q: "ماذا نفعل في حالة الخطر المباشر على الحياة؟",
+      a: "اتصلوا بـ15 (الوقاية المدنية) أو 141 (المساعدة الطبية المستعجلة). TAMUDA INJAD شركة خاصة للنقل الصحي وليست خدمة عمومية للطوارئ.",
     },
   ],
 };
@@ -3193,6 +3849,16 @@ export const blogArticles: BlogArticle[] = [
     slug: "transport-rendez-vous-medical-tetouan",
     fr: transportRendezVousMedicalFr,
     ar: transportRendezVousMedicalAr,
+  },
+  {
+    slug: "transfert-hospitalier-tetouan",
+    fr: transfertHospitalierFr,
+    ar: transfertHospitalierAr,
+  },
+  {
+    slug: "transport-patients-tetouan",
+    fr: transportPatientsFr,
+    ar: transportPatientsAr,
   },
 ];
 
