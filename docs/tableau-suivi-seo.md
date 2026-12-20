@@ -1,6 +1,6 @@
 # Tableau de suivi SEO — TAMUDA INJAD
 
-Dernière mise à jour : 19 décembre 2026, soir (UTC). Référence technique : production `main` = `157416f` (contenu applicatif `8429068`, docs uniquement ensuite) ; **61 URL / 162 alternates** en production, 16 articles FR/AR ; audit de clôture pré-domaine : 61/61 en 200, `check-live` 41/41, hreflang réciproques 0 anomalie (détail `docs/plan-finalisation-lancement.md` §8).
+Dernière mise à jour : 20 décembre 2026 (UTC). Référence technique : production `main` = `f189aa5` (contenu applicatif `8429068`, docs uniquement ensuite), déploiement Vercel `8KTZXsMVG` avec `VITE_GROK_EXTENSIONS=0` et GA4 actif ; **61 URL / 162 alternates**, 16 articles FR/AR ; audit post-redéploiement : 61/61 en 200, `check-live` 41/41, hreflang réciproques 0 anomalie, 0 erreur console (détail `docs/plan-finalisation-lancement.md` §8 et §9).
 
 **Règle** : aucune valeur Google n'est remplie sans lecture réelle dans Search Console. Une case vide = « non disponible », pas « zéro ». Les heures exactes des relevés GSC ne sont pas affichées par Google ; la date/heure de réception des captures est indiquée.
 
@@ -85,3 +85,13 @@ Note : position 0 affichée par GSC en l'absence d'impression. Aucune analyse de
 Anomalie unique : erreur console CSP sur `https://grok.com/grok-app-builder/extensions.js` (script de plateforme, sans effet visiteur) — à supprimer via `VITE_GROK_EXTENSIONS=0` dans Vercel.
 
 GA4 : inactif (pas de `VITE_GA_MEASUREMENT_ID`) ; code, consentement et événements vérifiés — action hamza : créer la propriété, ajouter la variable, redéployer. Bing : balise `msvalidate.01` supportée et testée, variable non fournie. Référencement local : kits Telecontact/Kerix/Kompass et GBP vérifiés, NAP identique partout, procédures Bing Places et Apple Business Connect préparées ; aucune fiche créée.
+
+## 8. Clôture technique — 20 décembre 2026
+
+- **Grok/CSP** : terminé — `VITE_GROK_EXTENSIONS=0` dans Vercel (Production et Preview), script `grok.com/.../extensions.js` absent, 0 erreur console.
+- **GA4 et consentement** : terminé — `VITE_GA_MEASUREMENT_ID` = `G-CK0M7ZKTQ4` configurée dans Vercel (Production et Preview), bannière opérationnelle, 0 chargement Google avant acceptation, refus respecté, `anonymize_ip: true`, événements `clic_telephone`, `clic_email`, `ouverture_mailto` opérationnels ; `clic_whatsapp` conditionnel et inactif (aucun numéro WhatsApp officiel). Collecte réelle à suivre dans GA4 (détail `docs/analytics.md`).
+- **Bing Webmaster Tools** : terminé — site importé depuis Search Console, sitemap connu (61 URL découvertes, 0 erreur, 0 avertissement, statut Processing).
+- **Audit technique post-redéploiement** : terminé — 61/61 en 200, canonicals 61/61, hreflang 0 anomalie, JSON-LD valide, 111 liens internes sans casse, 301 directs, 404 en `noindex`, articles 13-16 FR/AR OK, responsive 20/20, `check-live` 41/41.
+- **Fusion `audit-cloture-pre-domaine`** : terminée — fast-forward dans `main` (`f189aa5`), diff limité aux 4 fichiers `docs/`.
+
+**Tâches restantes** : suivi des performances Google Search Console et Bing ; création et gestion de Google Business Profile ; publication des annuaires locaux ; confirmation des informations postales et GPS ; configuration de `DATABASE_URL` et `REVIEWS_ADMIN_TOKEN` si la fonctionnalité d'avis doit être activée ; achat et migration vers le domaine `.com`.

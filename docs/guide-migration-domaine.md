@@ -185,9 +185,9 @@ Règle générale : `https://ambulancetamuda.vercel.app<chemin>` → `https://ta
 
 - [ ] Acheter `tamudainjad.com` (registrar au nom de l'entreprise) et donner accès DNS/Vercel au moment prévu.
 - [ ] Search Console : resoumettre `https://ambulancetamuda.vercel.app/sitemap.xml` (61 URL) et inspecter les 8 URL articles 13 à 16 ; le faire aussi après migration pour le nouveau domaine (§14).
-- [ ] GA4 : fournir `VITE_GA_MEASUREMENT_ID` (variable Vercel) ; le flux devra ensuite pointer vers `https://tamudainjad.com` (§15).
-- [ ] Bing Webmaster Tools : fournir `VITE_BING_SITE_VERIFICATION` ou importer depuis Search Console ; ajouter le nouveau domaine et son sitemap après migration.
-- [ ] Vercel : ajouter `VITE_GROK_EXTENSIONS=0` (supprime l'erreur console CSP du script de plateforme).
+- [x] GA4 : `VITE_GA_MEASUREMENT_ID` configurée dans Vercel (Production et Preview) le 20/12/2026 ; le flux Web devra pointer vers `https://tamudainjad.com` après migration (§15).
+- [x] Bing Webmaster Tools : site importé depuis Search Console le 20/12/2026 (61 URL, 0 erreur) ; ajouter le nouveau domaine et son sitemap après migration.
+- [x] Vercel : `VITE_GROK_EXTENSIONS=0` ajouté le 20/12/2026 (script de plateforme absent, plus d'erreur console CSP).
 - [ ] Google Business Profile : créer/revendiquer la fiche à Tétouan (`docs/google-business-profile-kit.md`) ; mettre le site à jour vers `https://tamudainjad.com` après migration.
 - [ ] Annuaires : créer les fiches Telecontact, Kerix, Kompass, Bing Places, Apple Business Connect avec le NAP exact (`docs/annuaires-locaux-maroc.md` §7).
 - [ ] Confirmer le code postal 93030 (source officielle) et le repère GPS de l'entrée.

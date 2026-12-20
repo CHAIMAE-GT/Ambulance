@@ -76,16 +76,30 @@ Sans variable, aucune balise n'est rendue (`src/lib/site-verification.ts`). Les 
 - la présence de `<meta name="google-site-verification" content="…">` dans le `<head>` du HTML initial (SSR), une seule balise, format valide ; si `VITE_GOOGLE_SITE_VERIFICATION` est définie dans l'environnement de la commande, la valeur est comparée sans être affichée ;
 - `<meta name="msvalidate.01" content="…">` : unique et valide si présente, exigée et comparée si `VITE_BING_SITE_VERIFICATION` est définie.
 
+**État Bing au 20 décembre 2026** : Bing Webmaster Tools a **importé le site depuis Google Search Console** (aucune balise `msvalidate.01` nécessaire, `VITE_BING_SITE_VERIFICATION` non fournie) ; le sitemap y est connu : **61 URL découvertes, 0 erreur, 0 avertissement**, statut Processing.
 
-## État au 19 décembre 2026 — GA4 préparé, inactif
 
-- `VITE_GA_MEASUREMENT_ID` **non fournie** dans Vercel : aucun script `googletagmanager`/`gtag` n'est servi, aucune bannière n'apparaît, les événements ne partent pas. Ne pas inventer d'identifiant.
-- Code prêt et testé (`.test.ts` couvre la validation de l'identifiant et le stockage du consentement) ; événements définis dans `src/lib/analytics.ts` (`clic_telephone`, `clic_email`, `ouverture_mailto`, `clic_whatsapp` conditionnel — `whatsappPhone` vide dans `site.config.json`, donc aucun lien WhatsApp n'est affiché).
-- Procédure exacte (étape hamza) :
-  1. https://analytics.google.com → Administrateur → **Créer une propriété** : `TAMUDA INJAD`, fuseau **Casablanca**, devise **MAD**.
-  2. Créer un **flux de données Web** : URL `https://ambulancetamuda.vercel.app` (puis mettre à jour/mettre `https://tamudainjad.com` après migration) ; nom du flux `Site TAMUDA INJAD`.
-  3. Copier l'**identifiant de mesure** `G-…` (format public, ce n'est pas un secret).
-  4. Vercel → projet `ambulancetamuda` → Settings → Environment Variables → ajouter `VITE_GA_MEASUREMENT_ID` = `G-…` (Production et Preview) → redéployer.
-  5. Dans GA4 → Administrateur → Événements : déclarer comme événements clés `clic_telephone` et `ouverture_mailto` (puis `clic_whatsapp` si un numéro officiel est ajouté un jour).
-  6. Vérifier dans GA4 → Rapports → Temps réel : aucune donnée avant « Accepter » ; données présentes après acceptation uniquement (consentement préalable).
-- Aucune donnée GA4 n'est disponible à ce jour ; ne pas prétendre que la mesure fonctionne avant ces étapes et une vérification en direct.
+## État au 20 décembre 2026 — GA4 configuré et actif
+
+**Configuration**
+- `VITE_GA_MEASUREMENT_ID` configurée dans Vercel (**Production et Preview**), identifiant de mesure **`G-CK0M7ZKTQ4`** (identifiant public, ce n'est pas un secret).
+- Déploiement Vercel de production `8KTZXsMVG` (Ready / Current), puis rebuild après fusion `main` = `f189aa5` ; `VITE_GROK_EXTENSIONS=0` actif (script `grok.com/.../extensions.js` absent, plus d'erreur console CSP).
+- `VITE_GOOGLE_SITE_VERIFICATION` présente (balise `google-site-verification` dans le `<head>` SSR).
+
+**Comportement vérifié en production (20 décembre 2026)**
+- Bannière de consentement bilingue **opérationnelle** sur un visiteur neuf.
+- **Aucun chargement Google avant acceptation** : 0 requête vers `googletagmanager.com` / `google-analytics.com` avant le clic « Accepter » ; `gtag` absent.
+- Après « Accepter » : `gtag/js` chargé, `gtag` présent, `dataLayer` contient `config` avec `anonymize_ip: true`.
+- **Refus respecté** : après « Refuser », 0 requête Google, `gtag` absent, choix `denied` enregistré ; le lien « Gérer les cookies » du pied de page reste disponible.
+- **Événements opérationnels** (vérifiés dans `dataLayer` en production) :
+  - `clic_telephone` — clic sur un lien `tel:` ;
+  - `clic_email` — clic sur un lien `mailto:` ;
+  - `ouverture_mailto` — validation du formulaire de contact (ouverture du client e-mail).
+- `clic_whatsapp` : **conditionnel et actuellement inactif** — aucun numéro WhatsApp officiel n'est configuré (`whatsappPhone` vide dans `site.config.json`), donc aucun lien `wa.me` n'est affiché et l'événement ne peut pas se déclencher.
+- Aucune erreur console sur les pages testées (10 pages clés, mobile 390 et desktop 1280).
+
+**Limite à garder en tête** : ces tests valident le déclenchement technique côté navigateur. La **collecte réelle des statistiques** (sessions, sources, événements dans les rapports) doit encore être suivie dans GA4 → Rapports → Temps réel puis dans les rapports standards après quelques jours de trafic ; aucune conclusion sur les volumes n'est possible à ce jour.
+
+**À faire côté GA4 (étape hamza)** : déclarer comme événements clés `clic_telephone` et `ouverture_mailto` (puis `clic_whatsapp` si un numéro officiel est ajouté un jour) ; vérifier dans GA4 → Temps réel que les données arrivent uniquement après acceptation. Après migration vers `tamudainjad.com`, mettre à jour l'URL du flux de données Web.
+
+**Rappel de la procédure de création (déjà effectuée)** : propriété `TAMUDA INJAD`, fuseau **Casablanca**, devise **MAD**, flux Web `Site TAMUDA INJAD` sur `https://ambulancetamuda.vercel.app`.
