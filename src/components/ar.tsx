@@ -54,7 +54,7 @@ export function ArMapBlock() {
     <div className="grid items-stretch gap-6 lg:grid-cols-12">
       <div className="card overflow-hidden lg:col-span-7">
         <iframe
-          title="الخريطة: TAMUDA INJAD، شارع الحسن الثاني، حي رياض وشناك، تطوان"
+          title="الخريطة: TAMUDA INJAD، شارع الحسن الثاني، حي رياض العشاق، تطوان"
           src={mapEmbedUrl}
           className="h-80 w-full border-0 lg:h-full lg:min-h-96"
           loading="lazy"
@@ -64,16 +64,16 @@ export function ArMapBlock() {
       <div className="card flex flex-col justify-between p-7 lg:col-span-5">
         <div>
           <p className="eyebrow">الموقع والوصول</p>
-          <h2 className="display mt-3 text-4xl text-navy">تطوان، حي رياض وشناك</h2>
+          <h2 className="display mt-3 text-4xl text-navy">تطوان، حي رياض العشاق</h2>
           <address className="mt-4 text-ink not-italic">
             {company.name}
             <br />
-            شارع الحسن الثاني، عمارة متلسي، رقم 2، حي رياض وشناك
+            شارع الحسن الثاني، عمارة متلسي، رقم 2، حي رياض العشاق
             <br />
             تطوان، المغرب
           </address>
           <p className="mt-4 text-sm text-muted">
-            يتبع المؤشر العنوان الرسمي، شارع الحسن الثاني، حي رياض وشناك. العمارة متلسي لا تظهر كمبنى منفصل في الخرائط
+            يتبع المؤشر العنوان الرسمي، شارع الحسن الثاني، حي رياض العشاق. العمارة متلسي لا تظهر كمبنى منفصل في الخرائط
             العمومية: فتفتح الاتجاهات مع ذلك العنوان الكامل.
           </p>
         </div>

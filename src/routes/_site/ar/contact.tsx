@@ -9,7 +9,7 @@ export const Route = createFileRoute("/_site/ar/contact")({
   head: () =>
     pageMeta(
       "الاتصال بسيارة إسعاف بتطوان | TAMUDA INJAD",
-      "اتصل بـ TAMUDA INJAD على ‎+212 667 082 907 أو ‎+212 539 962 323 أو ‎+212 539 965 656، أو اكتب إلى tamuda.injad@gmail.com. شارع الحسن الثاني، حي رياض وشناك، تطوان.",
+      "اتصل بـ TAMUDA INJAD على ‎+212 667 082 907 أو ‎+212 539 962 323 أو ‎+212 539 965 656، أو اكتب إلى tamuda.injad@gmail.com. شارع الحسن الثاني، حي رياض العشاق، تطوان.",
       "/ar/contact",
       [],
       "/photos/ambulance-marquage-arabe.jpg",
@@ -20,7 +20,7 @@ export const Route = createFileRoute("/_site/ar/contact")({
 function ContactPageAr() {
   return (
     <main id="contenu">
-      <JsonLd data={webPageJsonLd({ path: "/ar/contact", name: "الاتصال بسيارة إسعاف بتطوان | TAMUDA INJAD", description: "اتصل بـ TAMUDA INJAD على ‎+212 667 082 907 أو ‎+212 539 962 323 أو ‎+212 539 965 656، أو اكتب إلى tamuda.injad@gmail.com. شارع الحسن الثاني، حي رياض وشناك، تطوان." })} />
+      <JsonLd data={webPageJsonLd({ path: "/ar/contact", name: "الاتصال بسيارة إسعاف بتطوان | TAMUDA INJAD", description: "اتصل بـ TAMUDA INJAD على ‎+212 667 082 907 أو ‎+212 539 962 323 أو ‎+212 539 965 656، أو اكتب إلى tamuda.injad@gmail.com. شارع الحسن الثاني، حي رياض العشاق، تطوان." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "الرئيسية", url: `${siteUrl}/ar` },
