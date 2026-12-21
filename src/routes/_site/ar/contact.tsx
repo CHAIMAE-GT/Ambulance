@@ -1,7 +1,7 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArContactForm } from "@/components/ar";
 import { JsonLd, Phones, SmartImg } from "@/components/blocks";
-import { businessJsonLdAr, contactAr } from "@/lib/content-ar";
+import { businessJsonLdAr, companyAr, contactAr } from "@/lib/content-ar";
 import { galleryPhotos } from "@/lib/gallery";
 import { breadcrumbJsonLd, company, pageMeta, siteUrl, webPageJsonLd } from "@/lib/site";
 
@@ -60,9 +60,9 @@ function ContactPageAr() {
             </a>
             <h2 className="mt-6 text-lg font-semibold text-navy">{contactAr.address}</h2>
             <p className="mt-2">
-              {company.street}
+              {companyAr.street}
               <br />
-              {company.city}, {company.country}
+              {companyAr.city}، {companyAr.country}
             </p>
             <p className="mt-6 text-sm text-muted">
               {contactAr.urgent} <a href="tel:15">15</a> أو <a href="tel:141">141</a>
@@ -74,6 +74,31 @@ function ContactPageAr() {
           <ArContactForm />
         </div>
       </div>
+      <section className="wrap pb-20" aria-labelledby="ar-contact-guide">
+        <div className="card p-7">
+          <h2 id="ar-contact-guide" className="display text-3xl text-navy">
+            {contactAr.guideTitle}
+          </h2>
+          <p className="mt-4 text-ink">{contactAr.guideIntro}</p>
+          <ul className="mt-4 list-disc space-y-2 pl-5 text-ink">
+            {contactAr.guidePoints.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+          <p className="mt-4 text-ink">{contactAr.guideNote}</p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link to="/ar/services" className="btn btn-line magnetic">
+              {contactAr.guideServices}
+            </Link>
+            <Link to="/ar/faq" className="btn btn-line magnetic">
+              {contactAr.guideFaq}
+            </Link>
+            <Link to="/ar/blog/$slug" params={{ slug: "transport-rendez-vous-medical-tetouan" }} className="btn btn-line magnetic">
+              {contactAr.guideArticle}
+            </Link>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }

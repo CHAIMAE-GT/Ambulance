@@ -15,6 +15,28 @@ export const Route = createFileRoute("/_site/services/$slug")({
   component: Page,
 });
 
+
+const guideLinks: Record<string, { to: string; label: string }[]> = {
+  "transport-sanitaire": [
+    { to: "/blog/transport-patients-tetouan", label: "Blog : transport de patients à Tétouan" },
+    { to: "/blog/transport-rendez-vous-medical-tetouan", label: "Blog : transport pour un rendez-vous médical" },
+    { to: "/ambulance-mdiq", label: "Ambulance à M'diq : préparer sa demande" },
+  ],
+  "intervention-24h": [
+    { to: "/blog/ambulance-privee-tetouan", label: "Blog : ambulance privée à Tétouan" },
+    { to: "/blog/ambulance-nuit-tetouan", label: "Blog : ambulance de nuit à Tétouan" },
+  ],
+  "accompagnement-medical": [
+    { to: "/blog/transport-rendez-vous-medical-tetouan", label: "Blog : transport pour un rendez-vous médical" },
+  ],
+  "transfert-hospitalier": [
+    { to: "/blog/transfert-hospitalier-tetouan", label: "Blog : organiser un transfert hospitalier" },
+  ],
+  "urgences-secours": [
+    { to: "/blog/ambulance-privee-tetouan", label: "Blog : ambulance privée à Tétouan" },
+  ],
+};
+
 function Page() {
   const service = Route.useLoaderData();
   return (
@@ -64,6 +86,16 @@ function Page() {
               </Link>
             </li>
           ) : null}
+          {(guideLinks[service.slug] ?? []).map((item) => (
+            <li key={item.to}>
+              <Link
+                to={item.to}
+                className="font-semibold underline decoration-red underline-offset-4"
+              >
+                {item.label}
+              </Link>
+            </li>
+          ))}
         </ul>
       </section>
     </main>
