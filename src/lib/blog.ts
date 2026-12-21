@@ -139,6 +139,9 @@ const transportSanitaireFr: BlogContent = {
         { to: "/services/transport-sanitaire", label: "Transport sanitaire : ce que couvre la prestation" },
         { to: "/contact", label: "Contacter TAMUDA INJAD" },
         { to: "/blog/ambulance-privee-ou-samu", label: "Ambulance privée ou SAMU : qui appeler, quand ?" },
+        { to: "/blog/transport-patients-tetouan", label: "Transport de patients à Tétouan : informations pratiques et organisation" },
+        { to: "/blog/transport-rendez-vous-medical-tetouan", label: "Transport sanitaire pour un rendez-vous médical à Tétouan" },
+        { to: "/ambulance-mdiq", label: "Ambulance à M'diq : préparer sa demande" },
       ],
     },
   ],
@@ -249,6 +252,8 @@ const transportSanitaireAr: BlogContent = {
         { to: "/ar/services/transport-sanitaire", label: "النقل الصحي: ما تشمله الخدمة" },
         { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
         { to: "/ar/blog/ambulance-privee-ou-samu", label: "سيارة إسعاف خاصة أم SAMU: من تتصلون به؟" },
+        { to: "/ar/blog/transport-patients-tetouan", label: "نقل المرضى في تطوان: معلومات عملية وتنظيم النقل" },
+        { to: "/ar/blog/transport-rendez-vous-medical-tetouan", label: "النقل الصحي لحضور موعد طبي في تطوان" },
       ],
     },
   ],
@@ -326,6 +331,8 @@ const sortieHopitalFr: BlogContent = {
       items: [
         { to: "/services/transfert-hospitalier", label: "Transfert hospitalier" },
         { to: "/services/accompagnement-medical", label: "Accompagnement médical" },
+        { to: "/blog/transfert-hospitalier-tetouan", label: "Transfert hospitalier à Tétouan : organiser le transport d’un patient" },
+        { to: "/blog/ambulance-privee-tetouan", label: "Ambulance privée à Tétouan : comment demander un transport sanitaire" },
       ],
     },
 
@@ -415,6 +422,8 @@ const sortieHopitalAr: BlogContent = {
       items: [
         { to: "/ar/services/transfert-hospitalier", label: "النقل الاستشفائي" },
         { to: "/ar/services/accompagnement-medical", label: "المرافقة الطبية" },
+        { to: "/ar/blog/transfert-hospitalier-tetouan", label: "النقل بين المؤسسات الاستشفائية بتطوان: تنظيم نقل المريض" },
+        { to: "/ar/blog/ambulance-privee-tetouan", label: "سيارة إسعاف خاصة بتطوان: كيف تطلبون النقل الصحي؟" },
       ],
     },
 
@@ -630,6 +639,7 @@ const dialyseFr: BlogContent = {
         { to: "/services/transport-sanitaire", label: "Transport sanitaire : ce que couvre la prestation" },
         { to: "/services/intervention-24h", label: "Intervention 24h/24" },
         { to: "/contact", label: "Contacter TAMUDA INJAD" },
+        { to: "/blog/transport-rendez-vous-medical-tetouan", label: "Transport sanitaire pour un rendez-vous médical à Tétouan" },
       ],
     },
   ],
@@ -724,6 +734,7 @@ const dialyseAr: BlogContent = {
         { to: "/ar/services/transport-sanitaire", label: "النقل الصحي: ما تشمله الخدمة" },
         { to: "/ar/services/intervention-24h", label: "التدخل 24 ساعة" },
         { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+        { to: "/ar/blog/transport-rendez-vous-medical-tetouan", label: "النقل الصحي لحضور موعد طبي في تطوان" },
       ],
     },
   ],
@@ -808,6 +819,8 @@ const personneAliteeFr: BlogContent = {
         { to: "/services/transport-sanitaire", label: "Transport sanitaire" },
         { to: "/zone-intervention", label: "Zone d’intervention" },
         { to: "/contact", label: "Contacter TAMUDA INJAD" },
+        { to: "/blog/transport-patients-tetouan", label: "Transport de patients à Tétouan : informations pratiques et organisation" },
+        { to: "/blog/ambulance-privee-tetouan", label: "Ambulance privée à Tétouan : comment demander un transport sanitaire" },
       ],
     },
   ],
@@ -892,6 +905,8 @@ const personneAliteeAr: BlogContent = {
         { to: "/ar/services/transport-sanitaire", label: "النقل الصحي" },
         { to: "/ar/services", label: "الخدمات" },
         { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+        { to: "/ar/blog/transport-patients-tetouan", label: "نقل المرضى في تطوان: معلومات عملية وتنظيم النقل" },
+        { to: "/ar/blog/ambulance-privee-tetouan", label: "سيارة إسعاف خاصة بتطوان: كيف تطلبون النقل الصحي؟" },
       ],
     },
   ],
@@ -1130,6 +1145,7 @@ const trajetsIntervillesFr: BlogContent = {
         { to: "/zone-intervention", label: "Zone d’intervention" },
         { to: "/services/transport-sanitaire", label: "Transport sanitaire" },
         { to: "/contact", label: "Contacter TAMUDA INJAD" },
+        { to: "/ambulance-mdiq", label: "Ambulance à M'diq : préparer sa demande" },
       ],
     },
   ],
@@ -1680,6 +1696,8 @@ const personneAgeeFr: BlogContent = {
         { to: "/services/transport-sanitaire", label: "Transport sanitaire : ce que couvre la prestation" },
         { to: "/services/accompagnement-medical", label: "Accompagnement médical pendant le transport" },
         { to: "/contact", label: "Contacter TAMUDA INJAD" },
+        { to: "/blog/transport-rendez-vous-medical-tetouan", label: "Transport sanitaire pour un rendez-vous médical à Tétouan" },
+        { to: "/blog/ambulance-privee-tetouan", label: "Ambulance privée à Tétouan : comment demander un transport sanitaire" },
       ],
     },
   ],
@@ -1803,6 +1821,8 @@ const personneAgeeAr: BlogContent = {
         { to: "/ar/services/transport-sanitaire", label: "النقل الصحي: ما تشمله الخدمة" },
         { to: "/ar/services/accompagnement-medical", label: "المرافقة الطبية خلال النقل" },
         { to: "/ar/contact", label: "الاتصال بـ TAMUDA INJAD" },
+        { to: "/ar/blog/transport-rendez-vous-medical-tetouan", label: "النقل الصحي لحضور موعد طبي في تطوان" },
+        { to: "/ar/blog/ambulance-privee-tetouan", label: "سيارة إسعاف خاصة بتطوان: كيف تطلبون النقل الصحي؟" },
       ],
     },
   ],
@@ -1917,6 +1937,7 @@ const ambulanceNuitFr: BlogContent = {
         { to: "/services/urgences-secours", label: "Urgences et secours : le cadre d’intervention" },
         { to: "/blog/ambulance-privee-ou-samu", label: "Ambulance privée ou SAMU : qui appeler, quand ?" },
         { to: "/blog/numeros-urgence-maroc", label: "15, 141, 19, 177 : qui fait quoi au Maroc" },
+        { to: "/blog/ambulance-privee-tetouan", label: "Ambulance privée à Tétouan : comment demander un transport sanitaire" },
       ],
     },
 
@@ -2052,6 +2073,7 @@ const ambulanceNuitAr: BlogContent = {
         { to: "/ar/services/urgences-secours", label: "الطوارئ والإنقاذ: إطار التدخل" },
         { to: "/ar/blog/ambulance-privee-ou-samu", label: "سيارة إسعاف خاصة أم SAMU: من تتصلون به؟" },
         { to: "/ar/blog/numeros-urgence-maroc", label: "أرقام الطوارئ في المغرب: 15، 141، 19، 177" },
+        { to: "/ar/blog/ambulance-privee-tetouan", label: "سيارة إسعاف خاصة بتطوان: كيف تطلبون النقل الصحي؟" },
       ],
     },
 
@@ -2405,7 +2427,7 @@ const ambulancePriveeTetouanFr: BlogContent = {
   description:
     "Ambulance privée à Tétouan : ce que recouvre le terme, quand appeler le 15 ou le 141, et les informations à préparer pour demander un transport sanitaire.",
   publishedAt: "2026-12-18",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-21",
   breadcrumb: "Ambulance privée à Tétouan",
   lead: [
     "Vous cherchez une ambulance privée à Tétouan pour sortir un proche de l’hôpital, préparer un transfert entre deux établissements ou assurer un rendez-vous médical. Le mot « privé » ne dit pas tout : il faut d’abord savoir à quel circuit on a affaire, puis préparer une demande claire.",
@@ -2541,20 +2563,12 @@ const ambulancePriveeTetouanFr: BlogContent = {
       a: "L’entreprise annonce des numéros joignables 24h/24 et 7j/7, week-ends et jours fériés compris. En pratique, appelez l’un des trois numéros : la disponibilité pour ce trajet précis est dite au téléphone. Aucun délai n’est garanti sur le site.",
     },
     {
-      q: "Combien coûte une ambulance privée à Tétouan ?",
-      a: "Le site ne publie aucun tarif. Les conditions sont confirmées par téléphone avant le départ, pour le trajet demandé.",
+      q: "Quelle est la différence entre ambulance privée, SAMU et Protection civile ?",
+      a: "Le 15 (Protection civile) et le 141 (SAMU) régulent l’urgence vitale. Une ambulance privée organise un transport : sortie d’hôpital, transfert entre établissements, rendez-vous. En cas de danger immédiat, appelez d’abord le 15 ou le 141.",
     },
     {
-      q: "Quelle est la différence avec le SAMU ?",
-      a: "Le 15 (Protection civile) et le 141 (SAMU) régulent l’urgence vitale. Une ambulance privée organise un transport : sortie d’hôpital, transfert, rendez-vous. En cas de danger immédiat, appelez d’abord le 15 ou le 141.",
-    },
-    {
-      q: "L’entreprise se déplace-t-elle à Martil, M’diq ou Fnideq ?",
-      a: "Les demandes au départ ou à destination de ces communes sont étudiées au cas par cas, sans zone garantie. Posez la question à l’appel.",
-    },
-    {
-      q: "Faut-il transmettre un diagnostic ou une ordonnance ?",
-      a: "Non. Décrivez seulement la contrainte de transport (assise, allongée, fauteuil, accès). Ne transmettez ni diagnostic, ni résultat, ni traitement.",
+      q: "Une ambulance privée peut-elle transporter une personne alitée ou en fauteuil roulant ?",
+      a: "Décrivez la situation à l’appel : la position pendant le trajet (assise, allongée, fauteuil) et l’accès au logement. L’entreprise dit ce qu’elle peut organiser pour ce trajet précis.",
     },
     {
       q: "Comment réserver un transport pour une sortie d’hôpital ?",
@@ -2563,6 +2577,10 @@ const ambulancePriveeTetouanFr: BlogContent = {
     {
       q: "Le formulaire de contact réserve-t-il un trajet ?",
       a: "Non. Il prépare un e-mail vers tamuda.injad@gmail.com ; il n’est pas relevé en temps réel et ne réserve rien. Pour une demande urgente ou le jour même, appelez.",
+    },
+    {
+      q: "Comment se passe une demande au départ de Martil, M’diq ou Fnideq ?",
+      a: "Les demandes au départ ou à destination de ces communes sont étudiées au cas par cas, sans zone garantie. Posez la question à l’appel.",
     },
   ],
 };
@@ -2573,7 +2591,7 @@ const ambulancePriveeTetouanAr: BlogContent = {
   description:
     "سيارة إسعاف خاصة بتطوان: ما يعنيه المصطلح، ومتى تتصلون بالرقم 15 أو 141، والمعلومات التي تُحضّرونها لطلب نقل صحي.",
   publishedAt: "2026-12-18",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-21",
   breadcrumb: "سيارة إسعاف خاصة بتطوان",
   lead: [
     "تبحثون عن سيارة إسعاف خاصة بتطوان لنقل قريب لكم من المستشفى، أو لتنظيم نقل بين مؤسستين، أو لموعد طبي. كلمة «خاصة» لا تكفي وحدها: من المفيد أولًا أن نعرف إلى أي مسار يتعلق الأمر، ثم نُحضّر طلبًا واضحًا.",
@@ -2709,20 +2727,12 @@ const ambulancePriveeTetouanAr: BlogContent = {
       a: "تعلن الشركة أرقامًا يمكن الاتصال بها 24 ساعة على 24 و7 أيام في الأسبوع، بما في ذلك نهاية الأسبوع وأيام العطل. عمليًا، اتصلوا بأحد الأرقام الثلاثة: توفر السيارة لهذه الرحلة يُقال في الهاتف. ولا تُنشر أي مدة مضمونة.",
     },
     {
-      q: "كم يكلف إسعاف خاص في تطوان؟",
-      a: "الموقع لا ينشر أي تعريفة. الشروط تُؤكَّد هاتفيًا قبل الانطلاق، للرحلة المطلوبة.",
-    },
-    {
-      q: "ما الفرق مع SAMU؟",
+      q: "ما الفرق بين سيارة إسعاف خاصة وSAMU والوقاية المدنية؟",
       a: "15 (الوقاية المدنية) و141 (المساعدة الطبية المستعجلة) ينظّمان الاستعجال على الحياة. سيارة الإسعاف الخاصة تنظّم النقل: الخروج من المستشفى، النقل بين مؤسستين، المواعيد. وفي حالة الخطر المباشر اتصلوا أولًا بـ15 أو 141.",
     },
     {
-      q: "هل تتحرك الشركة إلى مرتيل أو المضيق أو الفنيدق؟",
-      a: "الطلبات من هذه الجماعات أو إليها تُدرس حالة بحالة، دون منطقة مضمونة. اطرحوا السؤال في المكالمة.",
-    },
-    {
-      q: "هل يجب إرسال تشخيص أو وصفة؟",
-      a: "لا. صفوا فقط قيد النقل (جالس، مستلقٍ، كرسي متحرك، الولوج). لا ترسلوا تشخيصًا ولا نتيجة ولا دواء.",
+      q: "هل يمكن نقل شخص طريح الفراش أو على كرسي متحرك؟",
+      a: "صفوا الحالة في المكالمة: وضعية الشخص خلال الطريق (جالسًا أو مستلقيًا أو على كرسي متحرك) والولوج إلى المنزل. الشركة تقول ما يمكن تنظيمه لهذه الرحلة بالتحديد.",
     },
     {
       q: "كيف نحجز نقلًا للخروج من المستشفى؟",
@@ -2731,6 +2741,10 @@ const ambulancePriveeTetouanAr: BlogContent = {
     {
       q: "هل تحجز الاستمارة رحلة؟",
       a: "لا. تُعدّ بريدًا إلكترونيًا نحو tamuda.injad@gmail.com، ولا تُقرأ في الوقت الحقيقي ولا تحجز شيئًا. للطلب العاجل أو لنفس اليوم، اتصلوا هاتفيًا.",
+    },
+    {
+      q: "كيف تُقدَّم الطلبات من مرتيل أو المضيق أو الفنيدق؟",
+      a: "تُدرس الطلبات من هذه الجماعات أو إليها حالة بحالة، دون منطقة مضمونة. اطرحوا السؤال في المكالمة مع العنوان الدقيق.",
     },
   ],
 };
@@ -2741,7 +2755,7 @@ const transportRendezVousMedicalFr: BlogContent = {
   description:
     "Transport sanitaire pour un rendez-vous médical à Tétouan : préparer le trajet, les informations à donner à l’appel et la gestion des imprévus.",
   publishedAt: "2026-12-18",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-21",
   breadcrumb: "Transport sanitaire et rendez-vous médical à Tétouan",
   lead: [
     "Un rendez-vous médical à Tétouan — consultation, examen, contrôle ou séance régulière — se prépare aussi côté déplacement. Quand la personne ne peut plus prendre un taxi ou voyager assise dans une voiture ordinaire, il faut organiser le trajet à l’avance et donner à l’entreprise les informations qui comptent.",
@@ -2825,7 +2839,7 @@ const transportRendezVousMedicalFr: BlogContent = {
     },
     {
       type: "p",
-      text: "Ne transmettez ni diagnostic, ni résultat d’examen, ni traitement : ces informations ne sont pas utiles au transport et n’ont pas à être confiées par téléphone ou par formulaire.",
+      text: "Pour le trajet, rien de médical n’est demandé : seules les contraintes pratiques (adresse, rendez-vous, entrée, accès, position) sont utiles à l’entreprise.",
     },
 
     { type: "h2", text: "Comment anticiper les contraintes liées au rendez-vous ?" },
@@ -2858,17 +2872,17 @@ const transportRendezVousMedicalFr: BlogContent = {
     },
     {
       type: "p",
-      text: "Aucun tarif n’est publié : le prix ou les conditions sont indiqués au téléphone avant le départ. Les demandes au départ ou à destination de Martil, M’diq ou Fnideq sont étudiées au cas par cas, sans zone garantie.",
+      text: "Le site ne donne aucun tarif : le prix éventuel et les conditions sont confirmés par téléphone avant le départ. Pour une commune hors de Tétouan — Martil, M’diq, Fnideq —, la demande s’étudie au cas par cas, sans engagement de zone.",
     },
 
     { type: "h2", text: "Comment contacter TAMUDA INJAD à Tétouan ?" },
     {
       type: "p",
-      text: "TAMUDA INJAD est une entreprise privée de transport sanitaire à Tétouan. Trois numéros : +212 667 082 907, +212 539 962 323 et +212 539 965 656. Adresse : Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030 ; e-mail : tamuda.injad@gmail.com.",
+      text: "Pour joindre l’entreprise au sujet d’un rendez-vous médical, appelez le +212 667 082 907, le +212 539 962 323 ou le +212 539 965 656. L’adresse publiée est Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030 ; l’e-mail tamuda.injad@gmail.com peut servir pour une question qui attend.",
     },
     {
       type: "p",
-      text: "L’entreprise annonce une présence téléphonique 24h/24 et 7j/7, week-ends et jours fériés compris : en dehors des horaires d’un secrétariat, le téléphone reste le canal prévu.",
+      text: "Les trois lignes sont annoncées accessibles 24h/24 et 7j/7, week-ends et jours fériés compris : en dehors des horaires d’un secrétariat, le téléphone reste le canal prévu.",
     },
     {
       type: "related",
@@ -2893,28 +2907,24 @@ const transportRendezVousMedicalFr: BlogContent = {
       a: "Oui, quand le déplacement est difficile : demandez un transport sanitaire pour l’aller et, si besoin, le retour. La disponibilité et les conditions sont confirmées à l’appel, pour le trajet précis.",
     },
     {
-      q: "Combien coûte le trajet vers un rendez-vous médical ?",
-      a: "Aucun tarif n’est publié. Le prix ou les conditions sont confirmés par téléphone avant le départ, pour le trajet demandé.",
+      q: "Comment organiser le retour après un rendez-vous médical ?",
+      a: "Précisez à l’appel si vous voulez un aller simple, un aller-retour ou seulement le retour. Un rendez-vous finit rarement à l’heure prévue : demandez si le retour se prend au même appel ou s’il faut rappeler en fin de consultation.",
     },
     {
-      q: "Faut-il transmettre un diagnostic ou une ordonnance ?",
-      a: "Non. Décrivez seulement la contrainte de transport (assise, allongée, fauteuil, accès). Ne transmettez ni diagnostic, ni résultat, ni traitement.",
+      q: "Que faire si le rendez-vous se prolonge ou change d’heure ?",
+      a: "Prévenez l’entreprise par téléphone dès que le changement est connu. Une heure non confirmée ne réserve rien : la confirmation vaut pour le trajet et le créneau indiqués.",
     },
     {
-      q: "Le retour après le rendez-vous est-il compris ?",
-      a: "Demandez-le à l’appel : un aller simple et un aller-retour ne se préparent pas de la même façon. Si le retour est pris le jour même, gardez le numéro de l’entreprise à portée de main.",
+      q: "Le secrétariat doit-il transmettre un document à l’entreprise de transport ?",
+      a: "Non. Le dossier médical et les documents d’examen restent avec l’établissement. Pour le trajet, seules comptent les informations pratiques : lieux, heure, accès et position de la personne.",
     },
     {
       q: "Quelle différence entre transport sanitaire et accompagnement médical ?",
       a: "Ce sont deux prestations distinctes annoncées par l’entreprise. Le contenu exact de l’accompagnement médical n’est pas détaillé sur le site : demandez-le à l’appel.",
     },
     {
-      q: "L’entreprise prend-elle en charge un rendez-vous à Martil, M’diq ou Fnideq ?",
-      a: "Ces demandes sont étudiées au cas par cas, sans zone garantie. Posez la question à l’appel.",
-    },
-    {
-      q: "Et en cas d’urgence vitale ?",
-      a: "Appelez d’abord le 15 (Protection civile) ou le 141 (SAMU). TAMUDA INJAD est une entreprise privée de transport sanitaire, pas un service public d’urgence.",
+      q: "Comment préparer un transport pour des séances régulières, comme la dialyse ?",
+      a: "Indiquez le rythme des séances et le créneau annoncé par l’établissement, puis demandez pour chaque trajet ce qui est confirmé. Le site ne publie ni tarif ni délai : les conditions sont dites à l’appel.",
     },
   ],
 };
@@ -2925,7 +2935,7 @@ const transportRendezVousMedicalAr: BlogContent = {
   description:
     "النقل الصحي لحضور موعد طبي في تطوان: كيف تحضّرون الرحلة، وما المعلومات التي تعطونها في المكالمة، وكيف تتعاملون مع تغيّر الموعد.",
   publishedAt: "2026-12-18",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-21",
   breadcrumb: "النقل الصحي لحضور موعد طبي في تطوان",
   lead: [
     "الموعد الطبي في تطوان لا يحتاج فقط إلى تحضير الملف: الرحلة نفسها قد تحتاج تنظيمًا مسبقًا، خاصة حين لا يعود الشخص قادرًا على أخذ سيارة أجرة أو الجلوس في سيارة عادية. من المفيد إذن تحضير المعلومات التي تجعل الطلب واضحًا من أول مكالمة.",
@@ -3088,32 +3098,24 @@ const transportRendezVousMedicalAr: BlogContent = {
       a: "نعم، إذا كان التنقل صعبًا يمكن طلب النقل الصحي للذهاب إلى الموعد، وللإياب إن لزم. التوفر والشروط يُؤكَّدان في المكالمة للرحلة المحددة.",
     },
     {
-      q: "هل يجب الحجز مسبقًا بوقت طويل؟",
-      a: "لا ينشر الموقع أي مدة للحجز. اتصلوا بمجرد معرفة تاريخ الموعد: التوفر يُقال في الهاتف.",
+      q: "كيف تنظّمون الإياب بعد انتهاء الموعد الطبي؟",
+      a: "وضّحوا في المكالمة ما إذا كنتم تطلبون الذهاب فقط أو الذهاب والإياب أو الإياب فقط. قليلًا ما ينتهي الموعد في الساعة المحددة: اسألوا هل يُحجز الإياب في نفس المكالمة أم يُتصل بالشركة عند انتهاء الاستشارة.",
     },
     {
-      q: "كم يكلف النقل إلى موعد طبي؟",
-      a: "لا تُنشر أي تعريفة. الثمن أو الشروط يُؤكَّدان هاتفيًا قبل الانطلاق، للرحلة المطلوبة.",
+      q: "ماذا تفعلون إذا امتد الموعد أو تغيّرت ساعته؟",
+      a: "أبلغوا الشركة هاتفيًا بمجرد معرفة التغيير. الساعة التي لم تؤكّدها الشركة لا تحجز شيئًا: التأكيد يخصّ الرحلة والفترة المذكورتين.",
     },
     {
-      q: "هل يجب إرسال التشخيص أو الوصفة؟",
-      a: "لا. صفوا فقط قيد النقل (جالس، مستلقٍ، كرسي متحرك، الولوج). لا ترسلوا تشخيصًا ولا نتيجة ولا دواء.",
-    },
-    {
-      q: "هل الإياب بعد الموعد مشمول؟",
-      a: "اسألوا في المكالمة: الذهاب وحده لا يُحضَّر مثل الذهاب والإياب. وإذا تُرك الإياب ليوم الموعد، احفظوا رقم الشركة في الهاتف.",
+      q: "هل على السكرتارية إرسال أي وثيقة إلى شركة النقل؟",
+      a: "لا. الملف الطبي ووثائق الفحص تبقى لدى المؤسسة. لتنظيم الرحلة تهمّ المعلومات العملية فقط: الأماكن، الساعة، الولوج ووضعية الشخص.",
     },
     {
       q: "ما الفرق بين النقل الصحي والمرافقة الطبية؟",
       a: "خدمتان مختلفتان تعلنهما الشركة. مضمون المرافقة الطبية غير مفصّل في الموقع: اسألوا عنه في المكالمة.",
     },
     {
-      q: "هل تتحرك الشركة إلى مرتيل أو المضيق أو الفنيدق؟",
-      a: "هذه الطلبات تُدرس حالة بحالة، دون منطقة مضمونة. اطرحوا السؤال في المكالمة مع العنوان الدقيق.",
-    },
-    {
-      q: "ماذا لو كانت الحالة مستعجلة؟",
-      a: "في حالة الخطر المباشر على الحياة اتصلوا أولًا بـ15 أو 141. TAMUDA INJAD شركة خاصة للنقل الصحي وليست خدمة طوارئ عمومية.",
+      q: "كيف تحضّرون نقلًا لحصص منتظمة مثل غسيل الكلى؟",
+      a: "اذكروا إيقاع الحصص والفترة التي حدّدتها المؤسسة، ثم اسألوا لكل رحلة عمّا تم تأكيده. الموقع لا ينشر تعريفة ولا مدة: الشروط تُقال في المكالمة.",
     },
   ],
 };
@@ -3124,7 +3126,7 @@ const transfertHospitalierFr: BlogContent = {
   description:
     "Transfert hospitalier à Tétouan : préparer les deux établissements, les informations à donner à l’appel et ce qui reste du ressort des soignants.",
   publishedAt: "2026-12-19",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-21",
   breadcrumb: "Transfert hospitalier à Tétouan",
   lead: [
     "Un transfert hospitalier déplace une personne d’un établissement de santé vers un autre, ou d’un établissement vers une adresse convenue, souvent le domicile. À Tétouan, ce trajet se prépare à deux bouts : celui qui libère le patient et celui qui l’accueille.",
@@ -3187,7 +3189,7 @@ const transfertHospitalierFr: BlogContent = {
     },
     {
       type: "p",
-      text: "Ne transmettez ni diagnostic, ni résultat d’examen, ni traitement : ces informations ne sont pas utiles à l’organisation du trajet et n’ont pas à être confiées par téléphone ou formulaire.",
+      text: "Aucun diagnostic, résultat d’examen ou traitement n’a besoin d’être communiqué pour un transfert : les lieux, l’heure, l’accès et la position de la personne suffisent à l’organisation.",
     },
 
     img(galleryPhotos.brancard, "fr"),
@@ -3218,7 +3220,7 @@ const transfertHospitalierFr: BlogContent = {
     { type: "h2", text: "Comment contacter TAMUDA INJAD à Tétouan ?" },
     {
       type: "p",
-      text: "TAMUDA INJAD est une entreprise privée de transport sanitaire à Tétouan. Trois numéros : 066 708 2907, 0539 96 23 23 et 0539 96 56 56. Adresse : Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030 ; e-mail : tamuda.injad@gmail.com. L’entreprise annonce une présence téléphonique 24h/24 et 7j/7, week-ends et jours fériés compris. Le formulaire de contact prépare un e-mail et ne réserve aucun trajet.",
+      text: "Pour un transfert entre deux établissements, TAMUDA INJAD publie trois numéros — 066 708 2907, 0539 96 23 23 et 0539 96 56 56 —, l’adresse Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030, et l’e-mail tamuda.injad@gmail.com. La présence téléphonique est annoncée 24h/24 et 7j/7, week-ends et jours fériés inclus. Le formulaire de contact prépare un e-mail ; il ne réserve aucun trajet.",
     },
     {
       type: "p",
@@ -3243,32 +3245,28 @@ const transfertHospitalierFr: BlogContent = {
   ],
   faqs: [
     {
-      q: "Qui décide d’un transfert entre deux établissements ?",
-      a: "L’équipe soignante et les établissements concernés décident du transfert et du mode de transport. TAMUDA INJAD organise le trajet qui lui est demandé, après confirmation.",
+      q: "Qui décide d’un transfert entre deux établissements de santé ?",
+      a: "L’équipe soignante et les établissements concernés décident du transfert et du mode de transport. TAMUDA INJAD organise le trajet demandé, après confirmation.",
     },
     {
-      q: "Combien coûte un transfert hospitalier ?",
-      a: "Aucun tarif n’est publié. Le prix ou les conditions sont confirmés par téléphone avant le départ, pour le trajet précis.",
+      q: "Comment coordonner l’heure de sortie entre l’établissement de départ et l’arrivée ?",
+      a: "Demandez au service qui libère la personne une heure de sortie, même approximative, et un interlocuteur ; à l’établissement d’arrivée, le service, l’entrée et la personne qui accueille. Communiquez ces deux points à l’entreprise lors de l’appel.",
     },
     {
-      q: "Quel est le délai d’intervention ?",
-      a: "Aucun délai n’est publié. La disponibilité est dite au téléphone, pour le créneau demandé.",
+      q: "Que faut-il préparer pour l’arrivée dans le second établissement ?",
+      a: "Le nom exact de l’établissement, l’entrée à utiliser, le service ou l’étage et un numéro joignable sur place. L’accès au bâtiment et la position du patient pendant le trajet (assis ou allongé) complètent la demande.",
     },
     {
-      q: "Faut-il fournir le dossier médical ou l’ordonnance ?",
-      a: "Non. Donnez les informations pratiques (lieux, heure, accès, position). Les documents relèvent de l’établissement.",
+      q: "Faut-il transmettre le dossier médical à l’entreprise de transport ?",
+      a: "Non. Donnez seulement les informations pratiques : lieux, heure, accès, position. Les documents médicaux relèvent des établissements et des soignants.",
     },
     {
-      q: "Peut-on demander un accompagnement médical ?",
-      a: "C’est l’une des cinq prestations annoncées. Les conditions exactes (qui accompagne, selon quel besoin) sont précisées par l’entreprise pendant l’échange.",
+      q: "Peut-on demander un accompagnement médical pour un transfert ?",
+      a: "C’est l’une des cinq prestations annoncées par TAMUDA INJAD. Le contenu exact n’est pas détaillé sur le site : demandez-le à l’appel, pour le transfert précis à organiser.",
     },
     {
-      q: "Le transfert peut-il se faire depuis Martil, M’diq ou Fnideq ?",
-      a: "Ces demandes sont étudiées au cas par cas, sans zone garantie. Posez la question à l’appel avec les adresses exactes.",
-    },
-    {
-      q: "Que faire si l’état de la personne s’aggrave avant le départ ?",
-      a: "Appelez le 15 (Protection civile) ou le 141 (SAMU). TAMUDA INJAD est une entreprise privée de transport sanitaire, pas un service public d’urgence.",
+      q: "Que faire si l’état de la personne s’aggrave avant le transfert ?",
+      a: "Appelez d’abord le 15 (Protection civile) ou le 141 (SAMU). TAMUDA INJAD est une entreprise privée de transport sanitaire, pas un service public d’urgence.",
     },
   ],
 };
@@ -3434,7 +3432,7 @@ const transportPatientsFr: BlogContent = {
   description:
     "Transport de patients à Tétouan : les cinq prestations annoncées, les informations à préparer, le déroulé d’une demande et ce que l’entreprise ne publie pas.",
   publishedAt: "2026-12-19",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-21",
   breadcrumb: "Transport de patients à Tétouan",
   lead: [
     "Le transport de patients à Tétouan recouvre des situations différentes : un rendez-vous, une sortie d’hôpital, une séance régulière ou un transfert entre deux établissements. Cette page rassemble les informations pratiques pour préparer la demande et savoir à quoi s’attendre.",
@@ -3544,7 +3542,7 @@ const transportPatientsFr: BlogContent = {
     { type: "h2", text: "Comment contacter TAMUDA INJAD à Tétouan ?" },
     {
       type: "p",
-      text: "TAMUDA INJAD est une entreprise privée de transport sanitaire à Tétouan. Trois numéros : 066 708 2907, 0539 96 23 23 et 0539 96 56 56. Adresse : Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030 ; e-mail : tamuda.injad@gmail.com. L’entreprise annonce une présence téléphonique 24h/24 et 7j/7, week-ends et jours fériés compris.",
+      text: "Le site publie trois lignes — +212 667 082 907, +212 539 962 323 et +212 539 965 656 —, l’adresse Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030, et le courriel tamuda.injad@gmail.com. La permanence téléphonique annoncée couvre 24h/24 et 7j/7, week-ends et jours fériés inclus.",
     },
     {
       type: "related",
@@ -3567,27 +3565,27 @@ const transportPatientsFr: BlogContent = {
       a: "Dans ce site, « ambulance privée » désigne l’entreprise privée de transport sanitaire, par opposition aux secours publics (SAMU, Protection civile). La prestation annoncée s’appelle « transport sanitaire ».",
     },
     {
+      q: "Quelles informations réunir avant d’appeler pour un transport de patient ?",
+      a: "Le motif général du déplacement (sans détail médical), l’adresse exacte de départ et d’arrivée avec l’accès, le jour et le créneau souhaités, la position de la personne pendant le trajet (assise ou allongée) et un numéro joignable le jour du trajet.",
+    },
+    {
+      q: "Un proche peut-il accompagner le patient ?",
+      a: "Demandez-le à l’appel : la présence d’un accompagnant dépend du transport et de la place disponible. Le site ne publie pas de règle générale.",
+    },
+    {
       q: "Faut-il un document médical pour demander un transport ?",
       a: "Aucun document médical n’est demandé par l’entreprise pour organiser le trajet. Les documents d’admission ou d’examen se préparent avec l’établissement.",
     },
     {
-      q: "Un proche peut-il accompagner le patient ?",
-      a: "Demandez-le à l’appel : les conditions dépendent du transport et de la place disponible ; le site ne publie pas de règle générale.",
-    },
-    {
-      q: "Combien coûte le transport ?",
-      a: "Aucun tarif n’est publié : le prix ou les conditions sont confirmés par téléphone avant le départ, pour le trajet demandé.",
-    },
-    {
-      q: "Quels sont les délais d’intervention ?",
-      a: "Aucun délai n’est publié. La disponibilité est dite au téléphone, pour le créneau demandé.",
+      q: "Le prix du transport est-il publié ?",
+      a: "Aucun tarif n’est publié sur le site : le prix ou les conditions sont confirmés par téléphone avant le départ, pour le trajet demandé.",
     },
     {
       q: "Peut-on organiser un transport la nuit ou le week-end ?",
-      a: "L’entreprise annonce une présence téléphonique 24h/24 et 7j/7, week-ends et jours fériés compris. La disponibilité est confirmée à l’appel.",
+      a: "L’entreprise annonce une présence téléphonique 24h/24 et 7j/7, week-ends et jours fériés compris. La disponibilité pour le trajet demandé est dite au téléphone.",
     },
     {
-      q: "Et à Martil, M’diq ou Fnideq ?",
+      q: "Les demandes au départ de Martil, M’diq ou Fnideq sont-elles prises en charge ?",
       a: "Ces demandes sont étudiées au cas par cas, sans zone garantie. Posez la question à l’appel avec l’adresse exacte.",
     },
     {

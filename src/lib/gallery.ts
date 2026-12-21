@@ -141,7 +141,7 @@ export const galleryPhotos = {
     },
     ar: {
       alt: "عضو من الفريق بزيّ TAMUDA INJAD أمام سيارة إسعاف تحمل كتابة بالعربية.",
-      caption: "سيارة إسعاف TAMUDA INJAD وكتابتها بالعربية.",
+      caption: "سيارة إسعاف تابعة لـ TAMUDA INJAD تحمل كتابة بالعربية.",
     },
   },
   pousseSeringue: {

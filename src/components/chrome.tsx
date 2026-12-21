@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, Outlet, useRouterState } from "@tanstack/react-router";
 import { Menu, X, ChevronDown, Phone } from "lucide-react";
 import { company, hasArVersion, services } from "@/lib/site";
-import { arLabels, servicesAr } from "@/lib/content-ar";
+import { arLabels, companyAr, servicesAr } from "@/lib/content-ar";
 import { WhatsAppLink, SmartImg } from "@/components/blocks";
 import { AnalyticsConsent, CookiePrefsButton } from "@/components/analytics-consent";
 
@@ -401,9 +401,9 @@ export function SiteFooter() {
             <p>
               {company.name}
               <br />
-              {company.street}
+              {ar ? companyAr.street : company.street}
               <br />
-              {company.city}, {company.country}
+              {ar ? `${companyAr.city}، ${companyAr.country}` : `${company.city}, ${company.country}`}
             </p>
             {company.phones.map((phone) => (
               <p key={phone.tel}>
