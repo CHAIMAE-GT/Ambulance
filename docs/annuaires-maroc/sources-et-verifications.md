@@ -99,3 +99,18 @@ Date des vérifications : **21 décembre 2026** (recherches publiques, sans conn
 - Aucun identifiant juridique (ICE, IF, RC, patente) n'est disponible dans le dépôt ; ils ne sont pas devinés ni recherchés dans des sources non autorisées.
 - Les tarifs cités (Telecontact, Kerix, Allo212, Charika) sont ceux affichés publiquement le 21/12/2026 ou absents (pas de grille publique) ; à confirmer avant toute souscription.
 - Aucune inscription, aucune soumission, aucun compte, aucun paiement n'a été réalisé pour ce dossier.
+
+---
+
+## 9. Canal officiel Telecontact — vérifié le 21/12/2026
+
+| Vérification | Source | Résultat constaté le 21/12/2026 |
+| --- | --- | --- |
+| Page de contact officielle | https://www.telecontact.ma/contactez-nous | Page « Contactez-nous » : « Une question sur une fiche, une information à corriger, une suggestion ou une réclamation ? Écrivez-nous : notre équipe vous répond du lundi au vendredi. » Formulaire : Nom, Prénom, Email, Téléphone, Établissement, Fonction (facultatif), Ville/Pays (facultatifs), Sujet, Message, case de consentement Edicom |
+| Téléphone | même page | **05 22 777 100** (tel:+212522777100), du lundi au vendredi de 8h30 à 17h30 |
+| E-mail affiché | même page | **commercial@telecontact.ma** (service commercial) ; **donnees.personnelles@edicom.ma** uniquement pour les droits loi 09-08 |
+| Adresse postale | même page | 203-205 Bd de la Résistance, Im. Villa la Rose, 2e étage, Mers Sultan, 20320 Casablanca |
+| Case de consentement du formulaire | même page | « J'autorise Edicom à utiliser mes données personnelles pour des fins d'affichage sur ses supports papiers et internet et que mes données soient publiées sur un annuaire susceptible d'être vendu à des tiers. » (loi 09-08, CNDP D-M-310/2015) — autorisation large, à trancher par le directeur |
+| Absence de mention « gratuit » (revérification) | Accueil, `/ajouter-entreprise`, `/trouver/inscription_etablissement.php`, `/conditions-generales-d-utilisation`, `/conditions-generales-de-vente`, `/telecontact-partenaire-strategie-commerciale`, `/application-mobile` | Aucune mention écrite de gratuité de l'inscription d'un établissement ; seul « L'ajout est gratuit » sur la page application mobile (raccourci, hors inscription) ; formulaire sans champ de paiement ; offres payantes séparées sans prix affiché ; CGV : tarifs des insertions publicitaires au recto du bon de commande |
+
+Aucun message n'a été envoyé, aucun appel passé, aucun formulaire soumis depuis ce dossier : le message préparé est dans `message-telecontact-gratuite.md`, à valider par hamza avant toute communication.
