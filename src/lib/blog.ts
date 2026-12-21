@@ -58,7 +58,7 @@ const transportSanitaireFr: BlogContent = {
   description:
     "Départ, destination, créneau, accès, position, contact : les six informations pour préparer un transport sanitaire à Tétouan, sans donnée médicale.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-21",
   breadcrumb: "Organiser un transport sanitaire à Tétouan",
   lead: [
     "Vous devez déplacer une personne vers un établissement de santé à Tétouan, ou l’en ramener. Ce qui fait gagner du temps au téléphone n’est pas un diagnostic : c’est la clarté de la demande. Voici les six informations à avoir sous la main avant d’appeler.",
@@ -171,7 +171,7 @@ const transportSanitaireAr: BlogContent = {
   description:
     "الانطلاق، الوصول، التوقيت، الولوج، وضعية الشخص، جهة الاتصال: ست معلومات تجعل طلب النقل الصحي بتطوان أوضح. دون أي معلومة طبية.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-21",
   breadcrumb: "تنظيم نقل صحي بتطوان",
   lead: [
     "تحتاجون إلى نقل شخص نحو مؤسسة صحية بتطوان، أو إعادته منها. ما يوفّر الوقت في الهاتف ليس التشخيص، بل وضوح الطلب. إليكم ست معلومات يجب أن تكون بين أيديكم قبل الاتصال.",
@@ -283,7 +283,7 @@ const sortieHopitalFr: BlogContent = {
   description:
     "Heure de sortie, service, documents, accès au domicile : ce qui rend un retour d’hôpital organisable à Tétouan. Le transport se confirme avec l’entreprise.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-21",
   breadcrumb: "Sortie d’hôpital à Tétouan",
   lead: [
     "Une hospitalisation se termine par une sortie qui n’est jamais totalement prévue : l’équipe fixe le moment, la famille s’organise. Le trajet du retour fait partie de cette organisation. Voici ce qui se prépare la veille, le jour même, et à l’arrivée.",
@@ -374,7 +374,7 @@ const sortieHopitalAr: BlogContent = {
   description:
     "ساعة الخروج، المصلحة، الوثائق التي تُسلَّم، الولوج إلى المنزل: ما يجعل العودة من المستشفى منظمة. النقل يُؤكَّد مع الشركة، لا في هذه الصفحة.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-21",
   breadcrumb: "الخروج من المستشفى بتطوان",
   lead: [
     "تنتهي الإقامة في المستشفى بخروج لا يكون محددًا تمامًا: المصلحة تحدد الوقت، والعائلة تنظّم. رحلة العودة جزء من هذا التنظيم. إليكم ما يُحضَّر في المساء السابق، وفي يوم الخروج، وعند الوصول.",
@@ -574,7 +574,7 @@ const dialyseFr: BlogContent = {
   description:
     "Séances régulières, mêmes horaires : comment décrire une demande récurrente, ce qui se confirme à chaque trajet, et pourquoi aucun tarif n’est publié ici.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-21",
   breadcrumb: "Transport pour dialyse à Tétouan",
   lead: [
     "Quand les séances reviennent chaque semaine aux mêmes horaires, la question n’est plus « comment organiser un trajet » mais « comment organiser le même trajet, plusieurs fois ». Voici comment décrire une demande récurrente et ce qui reste à confirmer à chaque fois.",
@@ -669,7 +669,7 @@ const dialyseAr: BlogContent = {
   description:
     "حصص منتظمة وفي التوقيت نفسه: كيف تصفون طلبًا متكررًا، وما يُؤكَّد في كل رحلة، ولماذا لا تُنشر أي تعريفة هنا.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-21",
   breadcrumb: "غسيل الكلى بتطوان",
   lead: [
     "عندما تتكرر الحصص كل أسبوع في التوقيت نفسه، لم يعد السؤال «كيف ننظّم رحلة؟» بل «كيف ننظّم الرحلة نفسها مرات عديدة؟». إليكم كيف تصفون طلبًا متكررًا وما يبقى للتأكيد في كل مرة.",
@@ -764,7 +764,7 @@ const personneAliteeFr: BlogContent = {
   description:
     "Allongée ou assise, étage, ascenseur, largeur de porte : les éléments qui déterminent le véhicule adapté, expliqués sans jargon et sans promesse de disponibilité.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-21",
   breadcrumb: "Personne alitée ou en fauteuil",
   lead: [
     "Une personne qui ne peut plus marcher, ou plus rester assise longtemps, ne se déplace pas comme les autres. La bonne question n’est pas « quel véhicule existe ? » mais « comment la personne voyagera-t-elle ? ». Voici ce qui aide à le dire clairement.",
@@ -850,7 +850,7 @@ const personneAliteeAr: BlogContent = {
   description:
     "مستلقيًا أم جالسًا، الطابق، المصعد، عرض الباب: العناصر التي تحدد السيارة المناسبة، بشرح بسيط ودون وعد بالتوفر.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-21",
   breadcrumb: "شخص طريح الفراش أو على كرسي متحرك",
   lead: [
     "من لم يعد قادرًا على المشي، أو على البقاء جالسًا طويلًا، لا ينتقل كغيره. السؤال الصحيح ليس «أي سيارة توجد؟» بل «كيف سينتقل الشخص؟». إليكم ما يساعد على قول ذلك بوضوح.",
@@ -1090,7 +1090,7 @@ const trajetsIntervillesFr: BlogContent = {
   description:
     "Ce qui change sur un long trajet : durée, attente, retour, confirmation. Aucun tarif ni délai publié, aucune ville annoncée comme desservie sans vérification.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-21",
   breadcrumb: "Trajets entre villes depuis Tétouan",
   lead: [
     "Un trajet entre Tétouan et une autre ville ne s’organise pas comme une course dans Tétouan : le temps de route, l’attente sur place, le retour éventuel et l’accès à l’arrivée pèsent davantage. Voici ce qui se prépare.",
@@ -1602,7 +1602,7 @@ const personneAgeeFr: BlogContent = {
   description:
     "Rendez-vous médical quand la marche devient difficile : taxi, véhicule adapté, ambulance. Ce qui se décide au téléphone et ce que le site ne décide pas.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-21",
   breadcrumb: "Transporter un parent âgé à Tétouan",
   lead: [
     "Un parent âgé qui marche de moins en moins bien garde souvent ses rendez-vous médicaux à Tétouan : consultation, contrôle, séance de soins. Quand la voiture de la famille ne suffit plus et qu’un taxi n’est pas adapté, la question devient très concrète : quel véhicule peut le prendre à sa porte et le déposer à l’entrée de l’établissement ?",
@@ -1727,7 +1727,7 @@ const personneAgeeAr: BlogContent = {
   description:
     "الخيارات الحقيقية لموعد طبي حين يصبح المشي صعبًا: سيارة أجرة، مركبة مناسبة، أو سيارة إسعاف. ما يُحسم هاتفيًا، وما لا يقرره الموقع.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-21",
   breadcrumb: "نقل شخص مسنّ بتطوان",
   lead: [
     "شخص مسنّ يتعب في المشي شيئًا فشيئًا، لكنه يحتفظ بمواعيده الطبية بتطوان: استشارة، مراقبة، حصة علاج. وحين لا تكفي سيارة العائلة ولا تصلح سيارة أجرة عادية، يصبح السؤال عمليًا جدًا: أي وسيلة تنقله من بابه إلى مدخل المؤسسة؟",
@@ -1852,7 +1852,7 @@ const ambulanceNuitFr: BlogContent = {
   description:
     "Trois numéros, une adresse, un e-mail : ce qui se passe quand on appelle à 2 h du matin, ce qu’il faut avoir sous la main, et pourquoi aucun délai n’est garanti.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-21",
   breadcrumb: "Ambulance de nuit à Tétouan",
   lead: [
     "La nuit, un week-end ou un jour férié, la plupart des interlocuteurs habituels sont fermés : cabinets, secrétariats, transporteurs. Pour une sortie d’hôpital tardive, un transfert entre deux établissements ou un trajet qui ne peut pas attendre le matin, la question devient simple : qui appeler à cette heure-là, et que dire ?",
@@ -1988,7 +1988,7 @@ const ambulanceNuitAr: BlogContent = {
   description:
     "ثلاثة أرقام وعنوان وبريد إلكتروني: ما يحدث عندما تتصلون في الثانية صباحًا، وما يجب أن يكون بين أيديكم، ولماذا لا تُضمن أي مدة.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-21",
   breadcrumb: "سيارة إسعاف ليلاً بتطوان",
   lead: [
     "في الليل، أو في نهاية الأسبوع، أو في يوم عطلة، تكون معظم الجهات المعتادة مغلقة: العيادات، الأمانات، شركات النقل. ولخروج متأخر من المستشفى أو نقل بين مؤسستين أو رحلة لا تحتمل الانتظار إلى الصباح، يصبح السؤال بسيطًا: من نتصل به في هذه الساعة، وماذا نقول؟",
@@ -2872,17 +2872,17 @@ const transportRendezVousMedicalFr: BlogContent = {
     },
     {
       type: "p",
-      text: "Le site ne donne aucun tarif : le prix éventuel et les conditions sont confirmés par téléphone avant le départ. Pour une commune hors de Tétouan — Martil, M’diq, Fnideq —, la demande s’étudie au cas par cas, sans engagement de zone.",
+      text: "Le site ne donne aucun tarif : le prix et les conditions sont confirmés par téléphone avant le départ. Pour une commune hors de Tétouan — Martil, M’diq, Fnideq —, la demande s’étudie au cas par cas, sans engagement de zone.",
     },
 
     { type: "h2", text: "Comment contacter TAMUDA INJAD à Tétouan ?" },
     {
       type: "p",
-      text: "Pour joindre l’entreprise au sujet d’un rendez-vous médical, appelez le +212 667 082 907, le +212 539 962 323 ou le +212 539 965 656. L’adresse publiée est Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030 ; l’e-mail tamuda.injad@gmail.com peut servir pour une question qui attend.",
+      text: "Pour joindre l’entreprise au sujet d’un rendez-vous médical, appelez le +212 667 082 907, le +212 539 962 323 ou le +212 539 965 656. L’adresse publiée est Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030 ; l’e-mail tamuda.injad@gmail.com peut servir pour une question qui peut attendre.",
     },
     {
       type: "p",
-      text: "Les trois lignes sont annoncées accessibles 24h/24 et 7j/7, week-ends et jours fériés compris : en dehors des horaires d’un secrétariat, le téléphone reste le canal prévu.",
+      text: "Les trois numéros sont annoncés joignables 24h/24 et 7j/7, week-ends et jours fériés compris : en dehors des horaires d’un secrétariat, le téléphone reste le canal prévu.",
     },
     {
       type: "related",
@@ -2915,7 +2915,7 @@ const transportRendezVousMedicalFr: BlogContent = {
       a: "Prévenez l’entreprise par téléphone dès que le changement est connu. Une heure non confirmée ne réserve rien : la confirmation vaut pour le trajet et le créneau indiqués.",
     },
     {
-      q: "Le secrétariat doit-il transmettre un document à l’entreprise de transport ?",
+      q: "Faut-il transmettre une ordonnance ou un dossier médical à l’entreprise de transport ?",
       a: "Non. Le dossier médical et les documents d’examen restent avec l’établissement. Pour le trajet, seules comptent les informations pratiques : lieux, heure, accès et position de la personne.",
     },
     {
@@ -3106,7 +3106,7 @@ const transportRendezVousMedicalAr: BlogContent = {
       a: "أبلغوا الشركة هاتفيًا بمجرد معرفة التغيير. الساعة التي لم تؤكّدها الشركة لا تحجز شيئًا: التأكيد يخصّ الرحلة والفترة المذكورتين.",
     },
     {
-      q: "هل على السكرتارية إرسال أي وثيقة إلى شركة النقل؟",
+      q: "هل يجب إرسال وصفة طبية أو ملف طبي إلى شركة النقل؟",
       a: "لا. الملف الطبي ووثائق الفحص تبقى لدى المؤسسة. لتنظيم الرحلة تهمّ المعلومات العملية فقط: الأماكن، الساعة، الولوج ووضعية الشخص.",
     },
     {
@@ -3542,7 +3542,7 @@ const transportPatientsFr: BlogContent = {
     { type: "h2", text: "Comment contacter TAMUDA INJAD à Tétouan ?" },
     {
       type: "p",
-      text: "Le site publie trois lignes — +212 667 082 907, +212 539 962 323 et +212 539 965 656 —, l’adresse Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030, et le courriel tamuda.injad@gmail.com. La permanence téléphonique annoncée couvre 24h/24 et 7j/7, week-ends et jours fériés inclus.",
+      text: "Le site publie trois numéros — +212 667 082 907, +212 539 962 323 et +212 539 965 656 —, l’adresse Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak, Tétouan 93030, et le courriel tamuda.injad@gmail.com. La permanence téléphonique annoncée couvre 24h/24 et 7j/7, week-ends et jours fériés inclus.",
     },
     {
       type: "related",
