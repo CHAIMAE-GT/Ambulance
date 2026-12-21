@@ -388,6 +388,14 @@ test("document title entities are not double-escaped on og:title", () => {
   assert.doesNotMatch(out, /Cats &amp;amp; Dogs/);
 });
 
+test("document title numeric apostrophe entity is not double-escaped on og:title", () => {
+  const out = injectGrokPwaHead(
+    "<html><head><title>Ambulance M&#x27;diq | TAMUDA INJAD</title></head></html>",
+  );
+  assert.match(out, /property="og:title" content="Ambulance M&#39;diq \| TAMUDA INJAD"/);
+  assert.doesNotMatch(out, /&amp;#x27;/);
+});
+
 test("site.json title wins over the host slug", () => {
   const out = injectGrokPwaHead("<html><head></head></html>", {
     host: "wild-race.grok.me",
