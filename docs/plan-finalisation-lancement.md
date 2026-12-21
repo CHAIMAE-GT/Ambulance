@@ -65,7 +65,7 @@ Tests de la branche de contenu au moment du commit `473253a` : typecheck 0, lint
 - 404 : `/blog/inconnu-xyz` et `/ambulance-tetouan` en 404 ; redirections avec/sans slash et casse vérifiées.
 - `llms.txt` : vérifié, cohérent (aucune modification nécessaire).
 - Non modifiés car non fautifs : `og:image` (règle de plateforme sur `*.vercel.app`), `robots.txt`, `sitemap` (déjà généré), design.
-- Aucune contradiction FR/AR détectée sur les faits contrôlés (horaires 24h/24–7j/7, coordonnées, zone Tétouan, 15/141, services). Point de forme connu et non bloquant : translittération arabe de l'adresse (`رياض وشناك` sur le site, cohérente dans tout le site).
+- Aucune contradiction FR/AR détectée sur les faits contrôlés (horaires 24h/24–7j/7, coordonnées, zone Tétouan, 15/141, services). Point de forme corrigé le 21/12/2026 : formulation arabe officielle du quartier retenue `حي رياض العشاق`, harmonisée sur le site et dans les documents de préparation (branches dédiées).
 
 ### PHASE 3 — GA4 et mesure (actif depuis le 20/12/2026, voir §9)
 
