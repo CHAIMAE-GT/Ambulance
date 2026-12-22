@@ -11,8 +11,8 @@ export const Route = createFileRoute("/_site/ar/avis")({
   loader: () => getApprovedReviews({ data: "ar" }),
   head: () =>
     pageMeta(
-      "آراء عملائنا | سيارة إسعاف تطوان | TAMUDA INJAD",
-      "آراء عملاء TAMUDA INJAD، النقل الصحي بتطوان. لا تُنشر إلا الآراء التي تحققت منها الشركة، ولا يكتب الموقع أي رأي.",
+      "آراء عملائنا | سيارة إسعاف تطوان | تمودة إنجاد",
+      "آراء عملاء تمودة إنجاد (TAMUDA INJAD)، النقل الصحي بتطوان. لا تُنشر إلا الآراء التي تحققت منها الشركة، ولا يكتب الموقع أي رأي.",
       "/ar/avis",
     ),
   component: AvisPageAr,
@@ -29,7 +29,7 @@ function AvisPageAr() {
         data={webPageJsonLd({
           path: "/ar/avis",
           name: copy.title,
-          description: "آراء عملاء تم التحقق منها لشركة TAMUDA INJAD، النقل الصحي بتطوان.",
+          description: "آراء عملاء تم التحقق منها لشركة تمودة إنجاد (TAMUDA INJAD)، النقل الصحي بتطوان.",
           breadcrumb: [
             { name: "الرئيسية", url: "/ar" },
             { name: "آراء عملائنا", url: "/ar/avis" },

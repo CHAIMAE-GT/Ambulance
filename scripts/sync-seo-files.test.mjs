@@ -70,9 +70,14 @@ test("sitemap keeps the FR/AR alternates instead of dropping them at build time"
       '<xhtml:link rel="alternate" hreflang="fr-MA" href="https://example.test/services" />',
     ),
   );
-  // Une page sans traduction ne porte aucun alternate.
+  // La paire FR/AR de la page À propos est déclarée et réciproque.
   const aPropos = sitemap.slice(sitemap.indexOf("<loc>https://example.test/a-propos</loc>"));
-  assert.doesNotMatch(aPropos.slice(0, 400), /xhtml:link/);
+  assert.match(aPropos.slice(0, 400), /hreflang="ar-MA" href="https:\/\/example\.test\/ar\/a-propos"/);
+  const aProposAr = sitemap.slice(sitemap.indexOf("<loc>https://example.test/ar/a-propos</loc>"));
+  assert.match(aProposAr.slice(0, 400), /hreflang="fr-MA" href="https:\/\/example\.test\/a-propos"/);
+  // Une page sans traduction ne porte aucun alternate.
+  const zone = sitemap.slice(sitemap.indexOf("<loc>https://example.test/zone-intervention</loc>"));
+  assert.doesNotMatch(zone.slice(0, 400), /xhtml:link/);
 });
 
 test("alternates are reciprocal for every declared pair", () => {

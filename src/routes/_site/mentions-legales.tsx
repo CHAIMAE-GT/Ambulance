@@ -27,7 +27,7 @@ function Mentions() {
       <div className="mt-8 space-y-4">
         <h2 className="text-2xl font-semibold text-navy">Éditeur</h2>
         <p>
-          {company.name}
+          {company.name} (<span lang="ar" dir="rtl">{company.nameAr}</span>)
           <br />
           {company.street}
           <br />

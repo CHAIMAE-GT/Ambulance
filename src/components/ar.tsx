@@ -19,7 +19,7 @@ export function ArCtaBand() {
             ثلاثة أرقام، عنوان واحد، بريد إلكتروني واحد.
           </h2>
           <p className="mt-4 max-w-md text-white/80">
-            صِف الرحلة. تؤكد TAMUDA INJAD ما يمكن تنظيمه. في حالة طارئة تهدد الحياة، اتصل أولًا بالرقم 15 أو 141.
+            صِف الرحلة. تؤكد تمودة إنجاد (TAMUDA INJAD) ما يمكن تنظيمه. في حالة طارئة تهدد الحياة، اتصل أولًا بالرقم 15 أو 141.
           </p>
         </div>
         <div>
@@ -54,7 +54,7 @@ export function ArMapBlock() {
     <div className="grid items-stretch gap-6 lg:grid-cols-12">
       <div className="card overflow-hidden lg:col-span-7">
         <iframe
-          title="الخريطة: TAMUDA INJAD، شارع الحسن الثاني، حي رياض العشاق، تطوان"
+          title="الخريطة: تمودة إنجاد (TAMUDA INJAD)، شارع الحسن الثاني، حي رياض العشاق، تطوان"
           src={mapEmbedUrl}
           className="h-80 w-full border-0 lg:h-full lg:min-h-96"
           loading="lazy"
@@ -191,7 +191,7 @@ export function ArServiceBody({ service }: { service: Service }) {
             <div className="p-5 text-sm text-muted">
               <p>{service.imageCaption ?? service.secondary?.caption ?? "صورة توضيحية، تختلف عن إمكانات الشركة."}</p>
               <div className="mt-4 border-t border-line pt-4">
-                <p className="font-semibold text-navy">الاتصال بـ TAMUDA INJAD</p>
+                <p className="font-semibold text-navy">الاتصال بتمودة إنجاد (TAMUDA INJAD)</p>
                 <ul className="mt-1 flex flex-col gap-1">
                   {company.phones.map((phone) => (
                     <li key={phone.tel}>

@@ -6,8 +6,8 @@ import { breadcrumbJsonLd, pageMeta, webPageJsonLd } from "@/lib/site";
 export const Route = createFileRoute("/_site/ar/blog/")({
   head: () =>
     pageMeta(
-      "المدونة | TAMUDA INJAD، النقل الصحي بتطوان",
-      "مقالات عملية حول النقل الصحي بتطوان: من تتصلون به، كيف تنظّمون الرحلة، وما تشمله سيارة الإسعاف الخاصة.",
+      "المدونة | تمودة إنجاد، النقل الصحي بتطوان",
+      "مقالات عملية من تمودة إنجاد (TAMUDA INJAD) حول النقل الصحي بتطوان: من تتصلون به، كيف تنظّمون الرحلة، وما تشمله سيارة الإسعاف الخاصة.",
       "/ar/blog",
     ),
   component: BlogIndexAr,
@@ -16,7 +16,7 @@ export const Route = createFileRoute("/_site/ar/blog/")({
 function BlogIndexAr() {
   return (
     <main id="contenu">
-      <JsonLd data={webPageJsonLd({ path: "/ar/blog", name: "المدونة", description: "مقالات عملية حول النقل الصحي بتطوان." })} />
+      <JsonLd data={webPageJsonLd({ path: "/ar/blog", name: "المدونة | تمودة إنجاد", description: "مقالات عملية من تمودة إنجاد (TAMUDA INJAD) حول النقل الصحي بتطوان." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "الرئيسية", url: "/ar" },

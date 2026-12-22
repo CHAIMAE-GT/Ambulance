@@ -10,8 +10,8 @@ import { company, pageMeta, webPageJsonLd } from "@/lib/site";
 export const Route = createFileRoute("/_site/ar/")({
   head: () =>
     pageMeta(
-      "سيارة إسعاف بتطوان | النقل الصحي | TAMUDA INJAD",
-      "TAMUDA INJAD، سيارة إسعاف ونقل صحي بتطوان. تدخل على مدار 24 ساعة، مرافقة طبية، نقل بين المؤسسات الاستشفائية، حالات طارئة وإنقاذ. شارع الحسن الثاني، حي رياض العشاق.",
+      "سيارة إسعاف بتطوان | تمودة إنجاد (TAMUDA INJAD)",
+      "تمودة إنجاد (TAMUDA INJAD)، شركة خاصة مستقلة متخصصة في الإسعاف والنقل الصحي بتطوان. تدخل 24 ساعة، مرافقة طبية، نقل بين المؤسسات، حالات طارئة وإنقاذ.",
       "/ar",
       [{ rel: "preload", as: "image", href: "/photos/ambulance-marquage-arabe.webp" }],
       "/photos/ambulance-marquage-arabe.jpg",
@@ -22,7 +22,7 @@ export const Route = createFileRoute("/_site/ar/")({
 function Home() {
   return (
     <main id="contenu">
-      <JsonLd data={webPageJsonLd({ path: "/ar", name: "سيارة إسعاف بتطوان | النقل الصحي | TAMUDA INJAD", description: "TAMUDA INJAD، سيارة إسعاف ونقل صحي بتطوان. تدخل على مدار 24 ساعة، مرافقة طبية، نقل بين المؤسسات الاستشفائية، حالات طارئة وإنقاذ. شارع الحسن الثاني، حي رياض العشاق." })} />
+      <JsonLd data={webPageJsonLd({ path: "/ar", name: "سيارة إسعاف بتطوان | تمودة إنجاد (TAMUDA INJAD)", description: "تمودة إنجاد (TAMUDA INJAD)، شركة خاصة مستقلة متخصصة في الإسعاف والنقل الصحي بتطوان. تدخل 24 ساعة، مرافقة طبية، نقل بين المؤسسات، حالات طارئة وإنقاذ." })} />
       <JsonLd data={businessJsonLdAr()} />
       <JsonLd data={websiteJsonLdAr()} />
       <section className="relative isolate min-h-[88vh] overflow-hidden bg-navy text-white">
@@ -57,7 +57,7 @@ function Home() {
           <div className="card inline-block p-6">
             <SmartImg
               src="/images/logo.png"
-              alt="شعار TAMUDA INJAD، سيارة إسعاف وجبال"
+              alt="شعار تمودة إنجاد (TAMUDA INJAD)، سيارة إسعاف وجبال"
               width={280}
               height={248}
               loading="lazy"

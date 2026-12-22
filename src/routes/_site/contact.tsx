@@ -17,7 +17,7 @@ export const Route = createFileRoute("/_site/contact")({
 function ContactPage() {
   return (
     <main id="contenu">
-      <JsonLd data={webPageJsonLd({ path: "/contact", name: "Contact ambulance Tétouan | TAMUDA INJAD", description: "Appelez TAMUDA INJAD au +212 667 082 907, +212 539 962 323 ou +212 539 965 656, ou écrivez à tamuda.injad@gmail.com. Avenue Hassan II, Riad Ouchak, Tétouan." })} />
+      <JsonLd data={webPageJsonLd({ path: "/contact", type: "ContactPage", name: "Contact ambulance Tétouan | TAMUDA INJAD", description: "Appelez TAMUDA INJAD au +212 667 082 907, +212 539 962 323 ou +212 539 965 656, ou écrivez à tamuda.injad@gmail.com. Avenue Hassan II, Riad Ouchak, Tétouan." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },

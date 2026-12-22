@@ -27,6 +27,7 @@ import { Route as SiteTemoignagesRouteImport } from './routes/_site/temoignages'
 import { Route as SiteZoneInterventionRouteImport } from './routes/_site/zone-intervention'
 import { Route as AdminAvisRouteImport } from './routes/admin/avis'
 import { Route as SiteArIndexRouteImport } from './routes/_site/ar/index'
+import { Route as SiteArAProposRouteImport } from './routes/_site/ar/a-propos'
 import { Route as SiteArAvisRouteImport } from './routes/_site/ar/avis'
 import { Route as SiteArContactRouteImport } from './routes/_site/ar/contact'
 import { Route as SiteArFaqRouteImport } from './routes/_site/ar/faq'
@@ -135,6 +136,11 @@ const AdminAvisRoute = AdminAvisRouteImport.update({
 const SiteArIndexRoute = SiteArIndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => SiteArRoute,
+} as any)
+const SiteArAProposRoute = SiteArAProposRouteImport.update({
+  id: '/a-propos',
+  path: '/a-propos',
   getParentRoute: () => SiteArRoute,
 } as any)
 const SiteArAvisRoute = SiteArAvisRouteImport.update({
@@ -257,6 +263,7 @@ export interface FileRoutesByFullPath {
   '/temoignages': typeof SiteTemoignagesRoute
   '/zone-intervention': typeof SiteZoneInterventionRoute
   '/admin/avis': typeof AdminAvisRoute
+  '/ar/a-propos': typeof SiteArAProposRoute
   '/ar/avis': typeof SiteArAvisRoute
   '/ar/contact': typeof SiteArContactRoute
   '/ar/faq': typeof SiteArFaqRoute
@@ -293,6 +300,7 @@ export interface FileRoutesByTo {
   '/zone-intervention': typeof SiteZoneInterventionRoute
   '/admin/avis': typeof AdminAvisRoute
   '/': typeof SiteIndexRoute
+  '/ar/a-propos': typeof SiteArAProposRoute
   '/ar/avis': typeof SiteArAvisRoute
   '/ar/contact': typeof SiteArContactRoute
   '/ar/faq': typeof SiteArFaqRoute
@@ -333,6 +341,7 @@ export interface FileRoutesById {
   '/_site/zone-intervention': typeof SiteZoneInterventionRoute
   '/admin/avis': typeof AdminAvisRoute
   '/_site/': typeof SiteIndexRoute
+  '/_site/ar/a-propos': typeof SiteArAProposRoute
   '/_site/ar/avis': typeof SiteArAvisRoute
   '/_site/ar/contact': typeof SiteArContactRoute
   '/_site/ar/faq': typeof SiteArFaqRoute
@@ -373,6 +382,7 @@ export interface FileRouteTypes {
     | '/temoignages'
     | '/zone-intervention'
     | '/admin/avis'
+    | '/ar/a-propos'
     | '/ar/avis'
     | '/ar/contact'
     | '/ar/faq'
@@ -409,6 +419,7 @@ export interface FileRouteTypes {
     | '/zone-intervention'
     | '/admin/avis'
     | '/'
+    | '/ar/a-propos'
     | '/ar/avis'
     | '/ar/contact'
     | '/ar/faq'
@@ -448,6 +459,7 @@ export interface FileRouteTypes {
     | '/_site/zone-intervention'
     | '/admin/avis'
     | '/_site/'
+    | '/_site/ar/a-propos'
     | '/_site/ar/avis'
     | '/_site/ar/contact'
     | '/_site/ar/faq'
@@ -603,6 +615,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteArIndexRouteImport
       parentRoute: typeof SiteArRoute
     }
+    '/_site/ar/a-propos': {
+      id: '/_site/ar/a-propos'
+      path: '/a-propos'
+      fullPath: '/ar/a-propos'
+      preLoaderRoute: typeof SiteArAProposRouteImport
+      parentRoute: typeof SiteArRoute
+    }
     '/_site/ar/avis': {
       id: '/_site/ar/avis'
       path: '/avis'
@@ -740,6 +759,7 @@ declare module '@tanstack/react-router' {
 }
 
 interface SiteArRouteChildren {
+  SiteArAProposRoute: typeof SiteArAProposRoute
   SiteArAvisRoute: typeof SiteArAvisRoute
   SiteArContactRoute: typeof SiteArContactRoute
   SiteArFaqRoute: typeof SiteArFaqRoute
@@ -751,6 +771,7 @@ interface SiteArRouteChildren {
 }
 
 const SiteArRouteChildren: SiteArRouteChildren = {
+  SiteArAProposRoute: SiteArAProposRoute,
   SiteArAvisRoute: SiteArAvisRoute,
   SiteArContactRoute: SiteArContactRoute,
   SiteArFaqRoute: SiteArFaqRoute,
