@@ -20,7 +20,7 @@ export const Route = createFileRoute("/_site/ar/contact")({
 function ContactPageAr() {
   return (
     <main id="contenu">
-      <JsonLd data={webPageJsonLd({ path: "/ar/contact", name: "الاتصال بسيارة إسعاف بتطوان | تمودة إنجاد (TAMUDA INJAD)", description: "اتصل بتمودة إنجاد (TAMUDA INJAD) على ‎+212 667 082 907 أو ‎+212 539 962 323 أو ‎+212 539 965 656، أو اكتب إلى tamuda.injad@gmail.com." })} />
+      <JsonLd data={webPageJsonLd({ path: "/ar/contact", type: "ContactPage", name: "الاتصال بسيارة إسعاف بتطوان | تمودة إنجاد (TAMUDA INJAD)", description: "اتصل بتمودة إنجاد (TAMUDA INJAD) على ‎+212 667 082 907 أو ‎+212 539 962 323 أو ‎+212 539 965 656، أو اكتب إلى tamuda.injad@gmail.com." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "الرئيسية", url: `${siteUrl}/ar` },

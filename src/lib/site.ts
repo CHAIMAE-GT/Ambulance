@@ -41,8 +41,10 @@ function absolute(path: string) {
 export const companyIdentity = {
   nameAr: "تمودة إنجاد",
   disambiguationFr:
-    "TAMUDA INJAD est une entreprise privée indépendante spécialisée dans le transport sanitaire à Tétouan, au Maroc.",
-  // URL exacte de la fiche Google Maps (place_id), portée par hasMap — jamais par sameAs.
+    "Entreprise privée indépendante de transport sanitaire et de service ambulancier à Tétouan ; sans lien avec les secours publics (15, 141), les contrats d’assistance médicale « Injad » proposés par des banques ou des assureurs, ni avec le site archéologique ou la zone de Tamuda.",
+  disambiguationAr:
+    "شركة خاصة مستقلة للنقل الصحي وخدمة الإسعاف بتطوان؛ لا صلة لها بخدمات الإنقاذ العمومية (15 و141)، ولا بعقود المساعدة الطبية «إنجاد» التي تقدّمها البنوك أو شركات التأمين، ولا بموقع تمودة الأثري أو منطقته.",
+  // URL exacte de la fiche Google Maps (place_id) : portée par hasMap et sameAs.
   mapsPlaceUrl: "https://www.google.com/maps/place/?q=place_id:ChIJVV9dCHhDCw0RjV1fu3EiaYs",
 } as const;
 
@@ -702,6 +704,12 @@ export const faqs: Faq[] = [
     q: "Une prise en charge est-elle promise ?",
     a: "Non. Le site ne dit rien d’un remboursement, d’une assurance ou d’une convention. Ces questions se posent à l’organisme qui vous couvre, et les conditions du transport se demandent à l’entreprise.",
   },
+  {
+    q: "TAMUDA INJAD est-il lié aux contrats d’assistance « Injad » des banques ?",
+    a: "Non. TAMUDA INJAD est une entreprise privée indépendante de transport sanitaire à Tétouan. Elle n’a aucun lien avec les contrats d’assistance médicale proposés par des banques ou des assureurs sous le nom « Injad », ni avec les secours publics (15, 141), ni avec le site archéologique ou la zone de Tamuda.",
+    to: "/a-propos",
+    toLabel: "À propos de TAMUDA INJAD",
+  },
 ];
 
 export const reasons = [
@@ -828,12 +836,14 @@ export function webPageJsonLd(options: {
   path: string;
   name: string;
   description: string;
+  type?: "WebPage" | "AboutPage" | "ContactPage";
   breadcrumb?: { name: string; url: string }[];
 }) {
   const url = pageUrl(options.path);
+  const pageType = options.type ?? "WebPage";
   return {
     "@context": "https://schema.org",
-    "@type": "WebPage",
+    "@type": pageType,
     "@id": `${url}#webpage`,
     url,
     name: options.name,
@@ -841,6 +851,7 @@ export function webPageJsonLd(options: {
     inLanguage: options.path === "/ar" || options.path.startsWith("/ar/") ? "ar-MA" : "fr-MA",
     isPartOf: { "@id": `${siteUrl}/#website` },
     about: { "@id": `${siteUrl}/#business` },
+    ...(pageType !== "WebPage" ? { mainEntity: { "@id": `${siteUrl}/#business` } } : {}),
     ...(options.breadcrumb
       ? {
           // Fil d'Ariane imbriqué : sans @context interne, il hérite de celui
@@ -860,8 +871,8 @@ export function webPageJsonLd(options: {
 }
 
 export function businessJsonLd() {
-  // sameAs : uniquement des profils officiels vérifiés. Aucun profil social officiel
-  // n'est identifié au 22/12/2026 ; l'URL Google Maps est portée par hasMap, pas par sameAs.
+  // sameAs : uniquement des URL officielles vérifiées. Au 22/12/2026, seul le lien
+  // de la fiche Google Maps existe ; aucun réseau social officiel n'est identifié.
   return {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "EmergencyService"],
@@ -869,6 +880,7 @@ export function businessJsonLd() {
     name: company.name,
     alternateName: companyIdentity.nameAr,
     url: `${siteUrl}/`,
+    sameAs: [companyIdentity.mapsPlaceUrl],
     hasMap: companyIdentity.mapsPlaceUrl,
     image: [`${siteUrl}/photos/ambulance-devant-agence.jpg`, `${siteUrl}/images/logo.png`],
     logo: `${siteUrl}/images/logo.png`,

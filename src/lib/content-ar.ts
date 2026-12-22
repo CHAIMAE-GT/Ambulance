@@ -1,9 +1,9 @@
 import { galleryPhotos } from "./gallery";
-import { siteUrl, type Faq, type Service } from "./site";
+import { companyIdentity, siteUrl, type Faq, type Service } from "./site";
 
 // Version arabe (ar standard, lisible au Maroc). Règle inchangée : rien n'est
-// inventé. Le nom de la marque reste en lettres latines tant que l'orthographe
-// arabe officielle n'a pas été confirmée par l'entreprise.
+// inventé. Graphie arabe officielle confirmée par l'entreprise le 22/12/2026 :
+// « تمودة إنجاد » ; le nom latin reste TAMUDA INJAD.
 
 export const servicesAr: Service[] = [
   {
@@ -611,6 +611,12 @@ export const faqsAr: Faq[] = [
     q: "هل يُوعد بتولي الحالة؟",
     a: "لا. الموقع لا يقول شيئًا عن استرجاع المصاريف، أو التأمين، أو اتفاقية. هذه الأسئلة تُطرح على الجهة التي تغطيك، وشروط النقل تُطلَب من الشركة.",
   },
+  {
+    q: "هل ترتبط تمودة إنجاد بعقود المساعدة «إنجاد» التي تقدّمها البنوك؟",
+    a: "لا. تمودة إنجاد (TAMUDA INJAD) شركة خاصة مستقلة للنقل الصحي بتطوان. لا صلة لها بعقود المساعدة الطبية التي تقدّمها البنوك أو شركات التأمين تحت اسم «إنجاد»، ولا بخدمات الإنقاذ العمومية (15 و141)، ولا بموقع تمودة الأثري أو منطقته.",
+    to: "/ar/a-propos",
+    toLabel: "من نحن",
+  },
 ];
 
 export const reasonsAr = [
@@ -703,7 +709,9 @@ export const aboutAr = {
   eyebrow: "من نحن",
   h1: "شركة نقل صحي بتطوان.",
   intro:
-    "تمودة إنجاد (TAMUDA INJAD) شركة خاصة مستقلة متخصصة في النقل الصحي بتطوان، المغرب. تتلقى طلبات النقل الصحي والتدخل نهارًا كما ليلًا، والمرافقة الطبية، والنقل بين المؤسسات الاستشفائية، والحالات الطارئة والإنقاذ. المقر المعلَن عنه هو عمارة متلسي، رقم 2، شارع الحسن الثاني، حي رياض العشاق.",
+    "تمودة إنجاد (TAMUDA INJAD) شركة خاصة مستقلة للنقل الصحي وخدمة الإسعاف بتطوان، المغرب. تعلن خمس خدمات: النقل الصحي، التدخل 24 ساعة/24 و7 أيام/7، المرافقة الطبية، النقل بين المؤسسات الاستشفائية، الحالات الطارئة والإنقاذ. المقر المعلَن عنه هو عمارة متلسي، رقم 2، شارع الحسن الثاني، حي رياض العشاق.",
+  disambiguation:
+    "وهي مستقلة، ولا تربطها أي صلة بخدمات الإنقاذ العمومية (15 و141)، ولا بعقود المساعدة الطبية التي تقدّمها البنوك أو شركات التأمين تحت اسم «إنجاد»، ولا بموقع تمودة الأثري ولا بمنطقته.",
   photoAlt: "واجهة مقر تمودة إنجاد في تطوان، مع لافتة الشركة وأفراد من الفريق.",
   whatTitle: "ما يمكن تأكيده",
   whatP1:
@@ -824,9 +832,10 @@ export function businessJsonLdAr() {
     "@type": ["LocalBusiness", "EmergencyService"],
     "@id": `${siteUrl}/#business`,
     name: "TAMUDA INJAD",
-    alternateName: "تمودة إنجاد",
+    alternateName: companyIdentity.nameAr,
     url: `${siteUrl}/`,
-    hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJVV9dCHhDCw0RjV1fu3EiaYs",
+    sameAs: [companyIdentity.mapsPlaceUrl],
+    hasMap: companyIdentity.mapsPlaceUrl,
     image: [`${siteUrl}/photos/ambulance-devant-agence.jpg`, `${siteUrl}/images/logo.png`],
     logo: `${siteUrl}/images/logo.png`,
     telephone: ["+212667082907", "+212539962323", "+212539965656"],
@@ -878,8 +887,7 @@ export function businessJsonLdAr() {
     },
     description:
       "تمودة إنجاد (TAMUDA INJAD) شركة نقل صحي بتطوان: تدخل على مدار 24 ساعة و7 أيام في الأسبوع، مرافقة طبية، نقل بين المؤسسات الاستشفائية، حالات طارئة وإنقاذ. تختلف عن خدمات الإنقاذ العمومية (15 و141).",
-    disambiguatingDescription:
-      "تمودة إنجاد شركة خاصة مستقلة متخصصة في النقل الصحي بتطوان، المغرب.",
+    disambiguatingDescription: companyIdentity.disambiguationAr,
   };
 }
 

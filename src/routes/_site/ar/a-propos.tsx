@@ -25,7 +25,7 @@ export const Route = createFileRoute("/_site/ar/a-propos")({
 function AboutAr() {
   return (
     <main id="contenu">
-      <JsonLd data={webPageJsonLd({ path: "/ar/a-propos", name: TITLE, description: DESCRIPTION })} />
+      <JsonLd data={webPageJsonLd({ path: "/ar/a-propos", type: "AboutPage", name: TITLE, description: DESCRIPTION })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "الرئيسية", url: `${siteUrl}/ar` },
@@ -39,6 +39,7 @@ function AboutAr() {
             <p className="eyebrow">{aboutAr.eyebrow}</p>
             <h1 className="display mt-3 text-5xl text-navy md:text-6xl">{aboutAr.h1}</h1>
             <p className="mt-5 text-lg text-ink">{aboutAr.intro}</p>
+            <p className="mt-4 text-lg text-ink">{aboutAr.disambiguation}</p>
           </div>
           <SmartImg
             src="/photos/agence-tamuda.jpg"
