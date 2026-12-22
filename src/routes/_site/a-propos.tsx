@@ -7,8 +7,8 @@ import { businessJsonLd, company, pageMeta, services, breadcrumbJsonLd, webPageJ
 export const Route = createFileRoute("/_site/a-propos")({
   head: () =>
     pageMeta(
-      "À propos de TAMUDA INJAD | Ambulance à Tétouan",
-      "TAMUDA INJAD est une entreprise de transport sanitaire établie avenue Hassan II, Riad Ouchak, à Tétouan. Cinq prestations annoncées, trois téléphones, un e-mail.",
+      "À propos de TAMUDA INJAD (تمودة إنجاد) | Ambulance à Tétouan",
+      "TAMUDA INJAD (تمودة إنجاد), entreprise privée indépendante de transport sanitaire à Tétouan. Cinq prestations, trois téléphones, un e-mail.",
       "/a-propos",
       [],
       "/photos/agence-vue-aerienne.jpg",
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/_site/a-propos")({
 function About() {
   return (
     <main id="contenu">
-      <JsonLd data={webPageJsonLd({ path: "/a-propos", name: "À propos de TAMUDA INJAD | Ambulance à Tétouan", description: "TAMUDA INJAD est une entreprise de transport sanitaire établie avenue Hassan II, Riad Ouchak, à Tétouan. Cinq prestations annoncées, trois téléphones, un e-mail." })} />
+      <JsonLd data={webPageJsonLd({ path: "/a-propos", name: "À propos de TAMUDA INJAD (تمودة إنجاد) | Ambulance à Tétouan", description: "TAMUDA INJAD (تمودة إنجاد), entreprise privée indépendante de transport sanitaire à Tétouan. Cinq prestations, trois téléphones, un e-mail." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Accueil", url: "/" },
@@ -31,11 +31,13 @@ function About() {
         <div className="wrap grid items-center gap-10 py-16 lg:grid-cols-2">
           <div>
             <p className="eyebrow">À propos</p>
-            <h1 className="display mt-3 text-5xl text-navy md:text-6xl">Une entreprise de transport, à Tétouan.</h1>
+            <h1 className="display mt-3 text-5xl text-navy md:text-6xl">Une entreprise de transport sanitaire, à Tétouan.</h1>
             <p className="mt-5 text-lg text-ink">
-              TAMUDA INJAD reçoit des demandes de transport sanitaire, d’intervention de jour comme de nuit,
-              d’accompagnement médical, de transfert hospitalier et d’urgences et secours. Le siège annoncé est
-              l’immeuble Mtalssi, n° 2, avenue Hassan II, quartier Riad Ouchak.
+              TAMUDA INJAD (en arabe&nbsp;: <span lang="ar" dir="rtl">تمودة إنجاد</span>) est une entreprise privée
+              indépendante spécialisée dans le transport sanitaire à Tétouan, au Maroc. Elle reçoit des demandes de
+              transport sanitaire, d’intervention de jour comme de nuit, d’accompagnement médical, de transfert
+              hospitalier et d’urgences et secours. Le siège annoncé est l’immeuble Mtalssi, n° 2, avenue Hassan II,
+              quartier Riad Ouchak.
             </p>
           </div>
           <SmartImg

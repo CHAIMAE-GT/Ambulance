@@ -7,8 +7,8 @@ import { breadcrumbJsonLd, pageMeta, siteUrl, webPageJsonLd } from "@/lib/site";
 export const Route = createFileRoute("/_site/ar/faq")({
   head: () =>
     pageMeta(
-      "الأسئلة الشائعة حول النقل بتطوان | TAMUDA INJAD",
-      "أجوبة واضحة: كيف تتواصل مع سيارة إسعاف بتطوان، كيف تنظّم نقلًا صحيًا أو نقلًا استشفائيًا أو مرافقة، ومن تتصل به في حالة طارئة تهدد الحياة.",
+      "الأسئلة الشائعة حول النقل بتطوان | تمودة إنجاد (TAMUDA INJAD)",
+      "أجوبة واضحة حول خدمات تمودة إنجاد (TAMUDA INJAD) بتطوان: كيف تتواصل مع سيارة إسعاف، كيف تنظّم نقلًا صحيًا أو استشفائيًا أو مرافقة، ومتى تتصلون بـ 15 أو 141.",
       "/ar/faq",
     ),
   component: FaqPageAr,
@@ -17,7 +17,7 @@ export const Route = createFileRoute("/_site/ar/faq")({
 function FaqPageAr() {
   return (
     <main id="contenu">
-      <JsonLd data={webPageJsonLd({ path: "/ar/faq", name: "الأسئلة الشائعة حول النقل بتطوان | TAMUDA INJAD", description: "أجوبة واضحة: كيف تتواصل مع سيارة إسعاف بتطوان، كيف تنظّم نقلًا صحيًا أو نقلًا استشفائيًا أو مرافقة، ومن تتصل به في حالة طارئة تهدد الحياة." })} />
+      <JsonLd data={webPageJsonLd({ path: "/ar/faq", name: "الأسئلة الشائعة حول النقل بتطوان | تمودة إنجاد (TAMUDA INJAD)", description: "أجوبة واضحة حول خدمات تمودة إنجاد (TAMUDA INJAD) بتطوان: كيف تتواصل مع سيارة إسعاف، كيف تنظّم نقلًا صحيًا أو استشفائيًا أو مرافقة، ومتى تتصلون بـ 15 أو 141." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "الرئيسية", url: `${siteUrl}/ar` },

@@ -36,8 +36,19 @@ function absolute(path: string) {
   return `${siteUrl}${path}`;
 }
 
+// Identité bilingue confirmée par l'entreprise le 22/12/2026 :
+// la graphie arabe officielle est « تمودة إنجاد » ; ne pas utiliser d'autre variante.
+export const companyIdentity = {
+  nameAr: "تمودة إنجاد",
+  disambiguationFr:
+    "TAMUDA INJAD est une entreprise privée indépendante spécialisée dans le transport sanitaire à Tétouan, au Maroc.",
+  // URL exacte de la fiche Google Maps (place_id), portée par hasMap — jamais par sameAs.
+  mapsPlaceUrl: "https://www.google.com/maps/place/?q=place_id:ChIJVV9dCHhDCw0RjV1fu3EiaYs",
+} as const;
+
 export const company = {
   name: "TAMUDA INJAD",
+  nameAr: companyIdentity.nameAr,
   tagline: "Transport sanitaire à Tétouan",
   email: "tamuda.injad@gmail.com",
   street: "Avenue Hassan II, Imm. Mtalssi, N° 2, Riad Ouchak",
@@ -849,14 +860,16 @@ export function webPageJsonLd(options: {
 }
 
 export function businessJsonLd() {
-  // sameAs : à ajouter uniquement avec des profils réels (Facebook, Instagram, etc.).
-  // Rien n'est publié tant que l'entreprise ne fournit pas d'URL vérifiée.
+  // sameAs : uniquement des profils officiels vérifiés. Aucun profil social officiel
+  // n'est identifié au 22/12/2026 ; l'URL Google Maps est portée par hasMap, pas par sameAs.
   return {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "EmergencyService"],
     "@id": `${siteUrl}/#business`,
     name: company.name,
+    alternateName: companyIdentity.nameAr,
     url: `${siteUrl}/`,
+    hasMap: companyIdentity.mapsPlaceUrl,
     image: [`${siteUrl}/photos/ambulance-devant-agence.jpg`, `${siteUrl}/images/logo.png`],
     logo: `${siteUrl}/images/logo.png`,
     telephone: company.phones.map((phone) => phone.tel),
@@ -905,6 +918,7 @@ export function businessJsonLd() {
     },
     description:
       "Entreprise de transport sanitaire à Tétouan : intervention 24h/24 et 7j/7, accompagnement médical, transfert hospitalier, urgences et secours. Distincte des secours publics (15 et 141).",
+    disambiguatingDescription: companyIdentity.disambiguationFr,
   };
 }
 

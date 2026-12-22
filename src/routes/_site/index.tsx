@@ -54,8 +54,9 @@ function Home() {
             Ambulance à Tétouan, joignable à toute heure.
           </h1>
           <p className="hero-rise-3 mt-5 max-w-xl text-lg text-white/85">
-            TAMUDA INJAD organise le transport sanitaire, l’accompagnement médical, les transferts hospitaliers et les
-            demandes d’intervention, de jour comme de nuit. L’entreprise est établie à Riad Ouchak, avenue Hassan II.
+            TAMUDA INJAD (en arabe&nbsp;: <span lang="ar" dir="rtl">تمودة إنجاد</span>) organise le transport sanitaire,
+            l’accompagnement médical, les transferts hospitaliers et les demandes d’intervention, de jour comme de nuit.
+            L’entreprise est établie à Riad Ouchak, avenue Hassan II.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href={`tel:${company.phones[0].tel}`} className="btn btn-red magnetic" data-magnetic>

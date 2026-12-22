@@ -7,8 +7,8 @@ import { breadcrumbJsonLd, pageMeta, siteUrl, webPageJsonLd } from "@/lib/site";
 export const Route = createFileRoute("/_site/ar/services/")({
   head: () =>
     pageMeta(
-      "خدمات سيارة الإسعاف بتطوان | TAMUDA INJAD",
-      "الخدمات الخمس لـ TAMUDA INJAD بتطوان: النقل الصحي، التدخل 24 ساعة/24، المرافقة الطبية، النقل بين المؤسسات الاستشفائية، الحالات الطارئة والإنقاذ.",
+      "خدمات النقل الصحي بتطوان | تمودة إنجاد (TAMUDA INJAD)",
+      "الخدمات الخمس لتمودة إنجاد (TAMUDA INJAD) بتطوان: النقل الصحي، التدخل 24 ساعة/24، المرافقة الطبية، النقل بين المؤسسات الاستشفائية، الحالات الطارئة والإنقاذ.",
       "/ar/services",
     ),
   component: ServicesIndexAr,
@@ -17,7 +17,7 @@ export const Route = createFileRoute("/_site/ar/services/")({
 function ServicesIndexAr() {
   return (
     <main id="contenu">
-      <JsonLd data={webPageJsonLd({ path: "/ar/services", name: "خدمات سيارة الإسعاف بتطوان | TAMUDA INJAD", description: "الخدمات الخمس لـ TAMUDA INJAD بتطوان: النقل الصحي، التدخل 24 ساعة/24، المرافقة الطبية، النقل بين المؤسسات الاستشفائية، الحالات الطارئة والإنقاذ." })} />
+      <JsonLd data={webPageJsonLd({ path: "/ar/services", name: "خدمات النقل الصحي بتطوان | تمودة إنجاد (TAMUDA INJAD)", description: "الخدمات الخمس لتمودة إنجاد (TAMUDA INJAD) بتطوان: النقل الصحي، التدخل 24 ساعة/24، المرافقة الطبية، النقل بين المؤسسات الاستشفائية، الحالات الطارئة والإنقاذ." })} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "الرئيسية", url: `${siteUrl}/ar` },

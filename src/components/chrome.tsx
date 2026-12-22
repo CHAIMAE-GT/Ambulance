@@ -94,11 +94,12 @@ export function SiteHeader() {
           <Link to={ar ? "/ar" : "/"} className={navLinkClass(isActive(path, ar ? "/ar" : "/"))}>
             {ar ? arLabels.home : "Accueil"}
           </Link>
-          {!ar ? (
-            <Link to="/a-propos" className={navLinkClass(isActive(path, "/a-propos"))}>
-              À propos
-            </Link>
-          ) : null}
+          <Link
+            to={ar ? "/ar/a-propos" : "/a-propos"}
+            className={navLinkClass(isActive(path, ar ? "/ar/a-propos" : "/a-propos"))}
+          >
+            {ar ? arLabels.about : "À propos"}
+          </Link>
           <div className="group relative">
             <Link
               to={ar ? "/ar/services" : "/services"}
@@ -181,11 +182,9 @@ export function SiteHeader() {
             <Link to={ar ? "/ar" : "/"} className="min-h-11 py-2 font-semibold text-navy">
               {ar ? arLabels.home : "Accueil"}
             </Link>
-            {!ar ? (
-              <Link to="/a-propos" className="min-h-11 py-2 font-semibold text-navy">
-                À propos
-              </Link>
-            ) : null}
+            <Link to={ar ? "/ar/a-propos" : "/a-propos"} className="min-h-11 py-2 font-semibold text-navy">
+              {ar ? arLabels.about : "À propos"}
+            </Link>
             <button
               type="button"
               className="flex min-h-11 items-center justify-between py-2 text-left font-semibold text-navy"
@@ -304,6 +303,11 @@ export function SiteFooter() {
                   </Link>
                 </li>
                 <li>
+                  <Link to="/ar/a-propos" className="hover:text-white/70">
+                    {arLabels.about}
+                  </Link>
+                </li>
+                <li>
                   <Link to="/ar/services" className="hover:text-white/70">
                     {arLabels.services}
                   </Link>
@@ -327,6 +331,19 @@ export function SiteFooter() {
                   <Link to="/ar/contact" className="hover:text-white/70">
                     {arLabels.contact}
                   </Link>
+                </li>
+                <li>
+                  <Link to="/mentions-legales" className="hover:text-white/70">
+                    {arLabels.legal}
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/politique-confidentialite" className="hover:text-white/70">
+                    {arLabels.privacy}
+                  </Link>
+                </li>
+                <li className="text-xs leading-5 text-white/60">
+                  الصفحتان القانونيتان متوفّرتان بالفرنسية فقط حاليًا.
                 </li>
                 <li>
                   <Link to="/" className="hover:text-white/70">
@@ -399,7 +416,15 @@ export function SiteFooter() {
           <h2 className="text-sm font-semibold tracking-wide text-white/70">{ar ? arLabels.footerContact : "Contact"}</h2>
           <address className="mt-3 space-y-2 text-sm not-italic">
             <p>
-              {company.name}
+              {ar ? (
+                <>
+                  {company.nameAr} <span dir="ltr">({company.name})</span>
+                </>
+              ) : (
+                <>
+                  {company.name} <span lang="ar" dir="rtl">({company.nameAr})</span>
+                </>
+              )}
               <br />
               {ar ? companyAr.street : company.street}
               <br />
