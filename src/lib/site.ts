@@ -2,10 +2,10 @@ import siteConfig from "../../site.config.json";
 import seoPages from "../../seo-pages.json";
 
 // URL de base du site, définie à UN SEUL endroit :
-// 1. variable d'environnement SITE_URL (à définir dans Vercel après l'achat du domaine),
-// 2. sinon champ siteUrl de site.config.json,
-// 3. sinon valeur par défaut provisoire (sous-domaine Vercel).
-const FALLBACK_SITE_URL = "https://ambulancetamuda.vercel.app";
+// 1. variable d'environnement SITE_URL (si définie dans Vercel),
+// 2. sinon champ siteUrl de site.config.json (domaine officiel depuis le 24/12/2026),
+// 3. sinon valeur par défaut (domaine officiel).
+const FALLBACK_SITE_URL = "https://tamudainjad.com";
 
 function normalizeSiteUrl(value: string | undefined | null): string {
   if (!value) return "";

@@ -6,9 +6,8 @@ import seoPages from "../seo-pages.json" with { type: "json" };
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
-// URL provisoire tant que le domaine propre n'est pas acheté.
-// Après achat : définir SITE_URL dans Vercel (ou site.config.json) puis redéployer.
-const FALLBACK_SITE_URL = "https://ambulancetamuda.vercel.app";
+// Domaine officiel depuis le 24/12/2026 (site.config.json / SITE_URL prioritaires).
+const FALLBACK_SITE_URL = "https://tamudainjad.com";
 
 // Paires de traduction FR/AR déclarées dans seo-pages.json : le sitemap et les
 // hreflang du site lisent la même source, sinon les deux divergent au premier
