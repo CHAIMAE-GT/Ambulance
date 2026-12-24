@@ -1,5 +1,5 @@
 # TAMUDA INJAD
-Site: https://ambulancetamuda.vercel.app
+Site: https://tamudainjad.com
 
 > Service d'ambulance et de transport sanitaire privé à Tétouan, Maroc. Intervention 24h/24 et 7j/7 : transport sanitaire, accompagnement médical, transfert hospitalier, urgences et secours. Entreprise établie à Tétouan ; les demandes au départ ou à destination de Martil, M'diq ou Fnideq sont étudiées au cas par cas, sans zone garantie.
 
@@ -18,19 +18,19 @@ TAMUDA INJAD est une entreprise privée, pas le SAMU. En urgence vitale au Maroc
 
 ## Services
 
-- [Transport sanitaire](https://ambulancetamuda.vercel.app/services/transport-sanitaire) : trajet en ambulance entre une adresse et un établissement de santé, confirmé par téléphone.
-- [Intervention 24h/24](https://ambulancetamuda.vercel.app/services/intervention-24h) : trois numéros joignables à toute heure, 7j/7.
-- [Accompagnement médical](https://ambulancetamuda.vercel.app/services/accompagnement-medical) : présence prévue pendant le transport, modalités confirmées par téléphone.
-- [Transfert hospitalier](https://ambulancetamuda.vercel.app/services/transfert-hospitalier) : trajet entre deux établissements ou vers une adresse.
-- [Urgences et secours](https://ambulancetamuda.vercel.app/services/urgences-secours) : cadre d'intervention et numéros publics.
+- [Transport sanitaire](https://tamudainjad.com/services/transport-sanitaire) : trajet en ambulance entre une adresse et un établissement de santé, confirmé par téléphone.
+- [Intervention 24h/24](https://tamudainjad.com/services/intervention-24h) : trois numéros joignables à toute heure, 7j/7.
+- [Accompagnement médical](https://tamudainjad.com/services/accompagnement-medical) : présence prévue pendant le transport, modalités confirmées par téléphone.
+- [Transfert hospitalier](https://tamudainjad.com/services/transfert-hospitalier) : trajet entre deux établissements ou vers une adresse.
+- [Urgences et secours](https://tamudainjad.com/services/urgences-secours) : cadre d'intervention et numéros publics.
 
 ## Avis clients
 
-- [Avis de nos clients](https://ambulancetamuda.vercel.app/avis) : seuls les avis vérifiés par l'entreprise sont publiés ; aucun avis n'est rédigé par le site. Page arabe : /ar/avis.
+- [Avis de nos clients](https://tamudainjad.com/avis) : seuls les avis vérifiés par l'entreprise sont publiés ; aucun avis n'est rédigé par le site. Page arabe : /ar/avis.
 
 ## Zone d'intervention
 
-- [Tétouan et zone d'intervention](https://ambulancetamuda.vercel.app/zone-intervention) : siège avenue Hassan II, Riad Ouchak ; les trajets hors de Tétouan sont étudiés au cas par cas, sans liste de communes garantie.
+- [Tétouan et zone d'intervention](https://tamudainjad.com/zone-intervention) : siège avenue Hassan II, Riad Ouchak ; les trajets hors de Tétouan sont étudiés au cas par cas, sans liste de communes garantie.
 
 ## Informations pratiques (contenu citable)
 
