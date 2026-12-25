@@ -60,15 +60,20 @@ let scriptInjected = false;
  */
 export function loadAnalytics(id: string): void {
   if (typeof window === "undefined" || typeof document === "undefined") return;
+
+  const w = window as unknown as Record<string, unknown>;
+  // Réactive la mesure à chaque consentement, y compris quand gtag.js est déjà
+  // injecté (cas Accepter → Refuser → Accepter).
+  w[`ga-disable-${id}`] = false;
   if (scriptInjected) return;
   scriptInjected = true;
 
-  const w = window as unknown as Record<string, unknown>;
-  // Désactivé tant que le consentement n'est pas donné : ceinture et bretelles.
-  w[`ga-disable-${id}`] = false;
   w.dataLayer = (w.dataLayer as unknown[] | undefined) ?? [];
-  const gtag = (...args: unknown[]) => {
-    (w.dataLayer as unknown[]).push(args);
+  // gtag.js n'interprète comme commandes que les objets `arguments` ; un tableau
+  // poussé ici serait ignoré et aucune requête /g/collect ne serait envoyée.
+  const gtag = function (..._args: unknown[]): void {
+    // eslint-disable-next-line prefer-rest-params -- gtag.js exige un objet `arguments`.
+    (w.dataLayer as unknown[]).push(arguments);
   };
   w.gtag = gtag;
 

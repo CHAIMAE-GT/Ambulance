@@ -26,18 +26,18 @@ La CSP de `vercel.json` autorise déjà `https://www.googletagmanager.com` (scri
 | Fichier | Rôle |
 | --- | --- |
 | `src/lib/analytics.ts` | Lecture/écriture du consentement, validation de l'identifiant, chargement idempotent de `gtag.js` |
-| `src/lib/analytics.test.ts` | Tests unitaires (validation d'identifiant, stockage, stockage cassé) |
+| `src/lib/analytics.test.ts` | Tests unitaires (validation d'identifiant, stockage, stockage cassé, format `arguments` des commandes gtag, réactivation après refus) |
 | `src/components/analytics-consent.tsx` | Bannière et lien « Gérer les cookies » |
 | `src/components/chrome.tsx` | Montage dans `Shell` et le pied de page |
 | `src/routes/_site/politique-confidentialite.tsx` | Section « Mesure d'audience » |
 
-## Étapes côté Google (rappel)
+## Configuration GA4 en place (25 décembre 2026)
 
-1. https://analytics.google.com → *Créer une propriété* : nom `TAMUDA INJAD`, fuseau **Casablanca (GMT+1)**, devise **MAD**.
-2. Créer un **flux de données Web** avec l'URL du site (`https://ambulancetamuda.vercel.app` aujourd'hui, puis `https://tamudainjad.com` après migration).
-3. Copier l'**identifiant de mesure** `G-…` dans la variable `VITE_GA_MEASUREMENT_ID`.
-4. Définir les événements clés (conversions) : les clics sur les liens `tel:` et le bouton « Appeler ».
-5. Après quelques jours de trafic, vérifier dans GA4 → Rapports → Temps réel que les visites arrivent, et l'absence de données avant acceptation dans un test privé.
+1. Propriété GA4 **TAMUDA INJAD** (Property ID `571527190`), fuseau Maroc (GMT+00:00) proposé par GA4, devise **MAD**, secteur Health, taille 1–10, objectifs Générer des prospects + Comprendre le trafic web.
+2. Flux Web **Site TAMUDA INJAD** (Stream ID `16621386436`), URL `https://tamudainjad.com`, identifiant de mesure **`G-M86Q1CV158`**.
+3. `VITE_GA_MEASUREMENT_ID` (Vercel, Production et Preview) à passer à **`G-M86Q1CV158`** lors du déploiement du correctif (§ « État au 25 décembre 2026 »).
+4. Événements clés à déclarer dans GA4 : `clic_telephone` et `ouverture_mailto` (puis `clic_email`, `clic_whatsapp` quand le canal existera).
+5. Vérifier dans GA4 → Rapports → Temps réel que les visites arrivent uniquement après acceptation ; le test réseau `POST https://www.google-analytics.com/g/collect?...tid=G-…` (réponse 204) est la preuve d'envoi.
 
 ## Point juridique
 
@@ -58,7 +58,7 @@ Remarques :
 
 - Le formulaire n'envoie rien à un serveur : `ouverture_mailto` marque l'ouverture d'un e-mail, pas une demande reçue. Un événement de véritable soumission (`demande_envoyee`) est réservé pour le jour où un endpoint serveur existera.
 - À déclarer comme événements clés dans GA4 : `clic_telephone` et `ouverture_mailto` (puis `clic_whatsapp` quand le canal existera).
-- Vérification : dans GA4 → Temps réel et DebugView, événements visibles après acceptation et absents sans consentement.
+- Vérification : dans GA4 → Temps réel et DebugView, événements visibles après acceptation et absents sans consentement. Contrôle réseau obligatoire : après « Accepter », une requête `POST https://www.google-analytics.com/g/collect?...tid=G-…` doit partir et répondre 204 ; la seule présence de `gtag` et d'entrées `dataLayer` ne prouve rien (un mauvais format de commande est ignoré par gtag.js).
 
 ## Vérification Search Console / Bing (variables d'environnement)
 
@@ -79,27 +79,28 @@ Sans variable, aucune balise n'est rendue (`src/lib/site-verification.ts`). Les 
 **État Bing au 20 décembre 2026** : Bing Webmaster Tools a **importé le site depuis Google Search Console** (aucune balise `msvalidate.01` nécessaire, `VITE_BING_SITE_VERIFICATION` non fournie) ; le sitemap y est connu : **61 URL découvertes, 0 erreur, 0 avertissement**, statut Processing.
 
 
-## État au 20 décembre 2026 — GA4 configuré et actif
+## État au 25 décembre 2026 — correctif gtag GA4 (préparé, en attente de déploiement)
 
-**Configuration**
-- `VITE_GA_MEASUREMENT_ID` configurée dans Vercel (**Production et Preview**), identifiant de mesure **`G-CK0M7ZKTQ4`** (identifiant public, ce n'est pas un secret).
-- Déploiement Vercel de production `8KTZXsMVG` (Ready / Current), puis rebuild après fusion `main` = `f189aa5` ; `VITE_GROK_EXTENSIONS=0` actif (script `grok.com/.../extensions.js` absent, plus d'erreur console CSP).
-- `VITE_GOOGLE_SITE_VERIFICATION` présente (balise `google-site-verification` dans le `<head>` SSR).
+**Cause de l'absence de données (diagnostic du 24 décembre 2026)**
+- Le stub `gtag` de `src/lib/analytics.ts` poussait un **tableau** dans `dataLayer` (`dataLayer.push(args)`) au lieu d'un objet `arguments`. gtag.js ignore les commandes qui ne sont pas des `arguments` : `config` n'était pas exécutée et **aucune requête `/g/collect`** n'était émise (le script `gtag.js` se chargeait pourtant, et `dataLayer` contenait bien `["js"]` / `["config"]` — d'où l'apparence trompeuse de fonctionnement).
+- L'identifiant utilisé jusqu'ici, `G-CK0M7ZKTQ4`, était celui d'une autre propriété (`groupcia.com`, flux `Groupcia - Site Web`, URL `https://groupcia.com`), sans rapport avec TAMUDA INJAD ; elle a été laissée intacte.
 
-**Comportement vérifié en production (20 décembre 2026)**
-- Bannière de consentement bilingue **opérationnelle** sur un visiteur neuf.
-- **Aucun chargement Google avant acceptation** : 0 requête vers `googletagmanager.com` / `google-analytics.com` avant le clic « Accepter » ; `gtag` absent.
-- Après « Accepter » : `gtag/js` chargé, `gtag` présent, `dataLayer` contient `config` avec `anonymize_ip: true`.
-- **Refus respecté** : après « Refuser », 0 requête Google, `gtag` absent, choix `denied` enregistré ; le lien « Gérer les cookies » du pied de page reste disponible.
-- **Événements opérationnels** (vérifiés dans `dataLayer` en production) :
-  - `clic_telephone` — clic sur un lien `tel:` ;
-  - `clic_email` — clic sur un lien `mailto:` ;
-  - `ouverture_mailto` — validation du formulaire de contact (ouverture du client e-mail).
-- `clic_whatsapp` : **conditionnel et actuellement inactif** — aucun numéro WhatsApp officiel n'est configuré (`whatsappPhone` vide dans `site.config.json`), donc aucun lien `wa.me` n'est affiché et l'événement ne peut pas se déclencher.
-- Aucune erreur console sur les pages testées (10 pages clés, mobile 390 et desktop 1280).
+**Correctif (branche locale, non déployé au 25/12/2026)**
+- `src/lib/analytics.ts` : `gtag` est une fonction classique qui pousse `arguments` dans `dataLayer` ; `loadAnalytics()` remet `ga-disable-<id>` à `false` avant le retour anticipé `if (scriptInjected) return;`, ce qui réactive la mesure après **Accepter → Refuser → Accepter**.
+- `src/lib/analytics.test.ts` : test de régression vérifiant que les entrées `dataLayer` sont des objets `arguments` (pas des tableaux), que le script n'est injecté qu'une fois et que la mesure est réactivée après un refus.
+- Nouvelle propriété dédiée : **TAMUDA INJAD** (Property ID `571527190`), flux **Site TAMUDA INJAD** (Stream ID `16621386436`), URL `https://tamudainjad.com`, **Measurement ID `G-M86Q1CV158`**. Aucune donnée historique à préserver dans l'ancienne propriété (0 donnée).
 
-**Limite à garder en tête** : ces tests valident le déclenchement technique côté navigateur. La **collecte réelle des statistiques** (sessions, sources, événements dans les rapports) doit encore être suivie dans GA4 → Rapports → Temps réel puis dans les rapports standards après quelques jours de trafic ; aucune conclusion sur les volumes n'est possible à ce jour.
+**Changements Vercel prévus (non appliqués)**
+- Projet `ambulancetamuda` uniquement (le projet `ambulance` n'est pas touché) : `VITE_GA_MEASUREMENT_ID` = **`G-M86Q1CV158`** en **Production** et **Preview**, puis redéploiement. Aucun autre réglage Vercel (build, domaines, variables) n'est modifié.
 
-**À faire côté GA4 (étape hamza)** : déclarer comme événements clés `clic_telephone` et `ouverture_mailto` (puis `clic_whatsapp` si un numéro officiel est ajouté un jour) ; vérifier dans GA4 → Temps réel que les données arrivent uniquement après acceptation. Après migration vers `tamudainjad.com`, mettre à jour l'URL du flux de données Web.
+**Comportement attendu après déploiement (vérifié en test navigateur local sur le build corrigé)**
+- Avant « Accepter » : 0 requête vers `googletagmanager.com` / `google-analytics.com`, `gtag` absent, `dataLayer` absent.
+- Après « Accepter » : `gtag/js?id=G-M86Q1CV158` chargé, puis `POST https://www.google-analytics.com/g/collect?...tid=G-M86Q1CV158` (204) avec `en=page_view` ; `dataLayer` reçoit `js`, `config`.
+- Navigation SPA : un `page_view` par page (`/services`, `/contact`…), sans doublon (Enhanced Measurement du flux).
+- Événements : `clic_telephone`, `clic_email`, `ouverture_mailto` (formulaire valide uniquement), `clic_whatsapp` **inactif** tant qu'aucun numéro WhatsApp officiel n'est configuré (`whatsappPhone` vide).
+- Refus : 0 requête, `ga-disable-G-M86Q1CV158` = `true`, choix `denied` enregistré. Après Accepter → Refuser → Accepter, la mesure repart (`ga-disable` remis à `false`).
+- Aucun double comptage (1 script, 1 `page_view` par page, 1 événement par clic) ; aucune erreur console/CSP.
 
-**Rappel de la procédure de création (déjà effectuée)** : propriété `TAMUDA INJAD`, fuseau **Casablanca**, devise **MAD**, flux Web `Site TAMUDA INJAD` sur `https://ambulancetamuda.vercel.app`.
+**Limite à garder en tête** : ces tests valident le déclenchement technique et l'envoi réseau côté navigateur. La **réception réelle** doit être confirmée dans GA4 → Rapports → Temps réel de la propriété `TAMUDA INJAD` après déploiement, puis dans les rapports standards après quelques jours de trafic.
+
+**À faire côté GA4 (étape hamza)** : déclarer comme événements clés `clic_telephone` et `ouverture_mailto` (puis `clic_email`, `clic_whatsapp` si un numéro officiel est ajouté) ; lier `sc-domain:tamudainjad.com` dans Admin → Liens produit → Liens Search Console ; passer éventuellement la conservation des événements à 14 mois.
