@@ -2,8 +2,13 @@
 /**
  * Contrôle post-déploiement du site TAMUDA INJAD.
  *
- *   node scripts/check-live.mjs https://ambulancetamuda.vercel.app
- *   npm run check:live -- https://ambulancetamuda.vercel.app
+ *   node scripts/check-live.mjs https://tamudainjad.com
+ *   npm run check:live -- https://tamudainjad.com
+ *
+ * L'ancien host `https://ambulancetamuda.vercel.app` ne sert plus le site : il
+ * redirige en 301 vers le domaine canonique. Passer cet hôte lance donc la
+ * batterie dédiée `scripts/check-redirects-domaine.mjs` (301 → même chemin en
+ * 200, query préservée, URL héritées) au lieu des contrôles 200.
  *
  * Sans dépendance (fetch natif de Node 22). Sortie lisible et code retour 1
  * dès qu'un contrôle échoue, pour être lancé tel quel après une mise en
@@ -14,6 +19,9 @@ if (!base) {
   console.error("usage: node scripts/check-live.mjs <https://...>");
   process.exit(2);
 }
+
+const LEGACY_HOST = "ambulancetamuda.vercel.app";
+const CANONICAL_ORIGIN = "https://tamudainjad.com";
 
 let failures = 0;
 let checks = 0;
@@ -33,6 +41,18 @@ async function get(path, init = {}) {
 const REDIRECTS = new Set([301, 302, 307, 308]);
 
 async function main() {
+  if (new URL(base).hostname === LEGACY_HOST) {
+    // Hôte hérité : plus de 200 par design, tout part en 301 vers le domaine canonique.
+    const { runRedirectChecks } = await import("./check-redirects-domaine.mjs");
+    console.log(`Hôte hérité ${LEGACY_HOST} : vérification des 301 vers ${CANONICAL_ORIGIN}\n`);
+    const { checks, failures } = await runRedirectChecks({
+      oldBase: base,
+      newBase: CANONICAL_ORIGIN,
+    });
+    console.log(`\n${checks - failures}/${checks} vérifications réussies.`);
+    process.exit(failures === 0 ? 0 : 1);
+  }
+
   console.log(`Contrôle de ${base}\n`);
 
   // 1. En-têtes et page d'accueil
