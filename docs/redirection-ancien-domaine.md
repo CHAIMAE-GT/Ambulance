@@ -93,7 +93,14 @@ Le script (sans dépendance, code retour 1 au premier échec) contrôle :
 7. **chemins inconnus** → `301` vers le même chemin, `404` inchangé ;
 8. **`http` → `https`** : `308` Vercel puis `301` vers le domaine canonique, sans boucle ;
 9. **62/62 URL du nouveau domaine en 200**, redirections historiques (`/AR`, `/blog/`, `/Temoignages`) et `404` (`/page-qui-nexiste-pas`, `/blog/article-inexistant`) inchangés ;
-10. **www → apex** en `301` vers `https://tamudainjad.com/faq`.
+10. **www → apex** en `301` vers `https://tamudainjad.com/faq` ;
+11. **page d'accueil de l'ancien host** (avec/sans slash, query conservée) : `301` direct vers `https://tamudainjad.com/`, un seul saut puis `200`, sans boucle ; même résultat avec un User-Agent Googlebot ;
+12. **`/robots.txt` et `/sitemap.xml`** de l'ancien host → `301` vers le même chemin sur le domaine canonique ;
+13. information sur `www.ambulancetamuda.vercel.app` : non joignable (certificat `*.vercel.app`), hors périmètre, ne fait pas échouer la batterie.
+
+La batterie compte **27 contrôles** (27/27 le 27/12/2026 après le déploiement de `d541de2`).
+L'échec de validation de l'outil Changement d'adresse Search Console du 27/12/2026 et la procédure
+de nouvelle tentative sont documentés dans `docs/changement-adresse-gsc.md`.
 
 Puis lancer le contrôle complet du site canonique :
 

@@ -55,6 +55,7 @@ Aucune valeur secrète n'est stockée dans le dépôt. Voir `docs/mise-en-produc
 - `docs/benchmark.md` — concurrents réels et tableau comparatif (relevé du 17 décembre 2026).
 - `docs/mise-en-production.md` — procédure de déploiement Vercel et retour arrière.
 - `docs/redirection-ancien-domaine.md` — 301 de `ambulancetamuda.vercel.app` vers `https://tamudainjad.com` : règles, tests, batterie post-déploiement.
+- `docs/changement-adresse-gsc.md` — outil Changement d'adresse Search Console : pré-vérifications, échec de validation du 27/12/2026 et procédure manuelle de nouvelle tentative.
 - `docs/rapport-executif-master-2026-12-17.md`, `docs/rapport-technique-master-2026-12-17.md`, `docs/plan-execution-master-2026-12-17.md` — mission master : réponses aux 10 questions, audit vérifié, plan P0–P3.
 
 ## Vidéos

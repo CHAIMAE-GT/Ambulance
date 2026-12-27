@@ -245,3 +245,51 @@ test("http n'ajoute pas de boucle : la cible https de l'ancien host part bien ve
   assert.equal(target.hostname, NEW_HOST);
   assert.equal(resolveRedirect(target.hostname, target.pathname + target.search), null);
 });
+
+test("la page d'accueil de l'ancien host est la première règle host et part en 301 direct vers le nouveau domaine", () => {
+  const firstHostRule = redirects.find((rule) =>
+    (rule.has ?? []).some((condition) => condition.type === "host"),
+  );
+  assert.equal(firstHostRule?.source, "/");
+  assert.equal(firstHostRule?.statusCode, 301);
+  assert.equal(firstHostRule?.destination, `${NEW_ORIGIN}/`);
+  const resolved = resolveRedirect(OLD_HOST, "/");
+  assert.equal(resolved?.statusCode, 301);
+  assert.equal(resolved?.location, `${NEW_ORIGIN}/`);
+  assertServedDirectly("/");
+});
+
+test("la page d'accueil de l'ancien host conserve la query string", () => {
+  const resolved = resolveRedirect(
+    OLD_HOST,
+    "/?utm_source=change-adresse&utm_medium=check",
+  );
+  assert.equal(resolved?.statusCode, 301);
+  assert.equal(
+    resolved?.location,
+    `${NEW_ORIGIN}/?utm_source=change-adresse&utm_medium=check`,
+  );
+});
+
+test("les fichiers techniques de l'ancien host (robots.txt, sitemap.xml) gardent le même chemin", () => {
+  for (const pathname of ["/robots.txt", "/sitemap.xml"]) {
+    const resolved = resolveRedirect(OLD_HOST, pathname);
+    assert.ok(resolved, `${pathname} : aucune règle sur ${OLD_HOST}`);
+    assert.equal(resolved.statusCode, 301);
+    assert.equal(resolved.location, `${NEW_ORIGIN}${pathname}`);
+    assertServedDirectly(pathname);
+  }
+});
+
+test("la variante www de l'ancien host ne matche aucune règle host (hors périmètre, certificat *.vercel.app)", () => {
+  // www.ambulancetamuda.vercel.app est un sous-domaine à deux niveaux sous *.vercel.app :
+  // certificat absent côté Vercel, aucune règle du dépôt ne doit prétendre le couvrir.
+  for (const pathname of ["/", "/faq", "/Temoignages", "/AR"]) {
+    const resolved = resolveRedirect(`www.${OLD_HOST}`, pathname);
+    if (!resolved) continue;
+    const matchedOldHost = (resolved.rule.has ?? []).some(
+      (condition) => condition.type === "host" && condition.value.toLowerCase() === OLD_HOST,
+    );
+    assert.equal(matchedOldHost, false, `${pathname} a matché une règle de l'ancien host`);
+  }
+});

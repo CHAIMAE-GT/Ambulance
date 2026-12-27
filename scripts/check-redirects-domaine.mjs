@@ -63,8 +63,13 @@ export async function runRedirectChecks({
     log(`${ok ? "OK  " : "FAIL"} ${label}${detail ? ` — ${detail}` : ""}`);
   }
 
-  async function request(url) {
-    const response = await fetch(url, { redirect: "manual" });
+  const GOOGLEBOT_UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
+
+  async function request(url, { userAgent } = {}) {
+    const response = await fetch(url, {
+      redirect: "manual",
+      headers: userAgent ? { "User-Agent": userAgent } : undefined,
+    });
     const text = await response.text();
     return { status: response.status, headers: response.headers, text };
   }
@@ -72,17 +77,20 @@ export async function runRedirectChecks({
   /** Suit les redirections à la main et renvoie la chaîne des sauts (status, location). */
   async function follow(url, maxHops = 4) {
     const hops = [];
+    const visited = new Set();
     let current = url;
     for (let i = 0; i < maxHops; i += 1) {
+      if (visited.has(current)) return { hops, loop: true, finalStatus: null, finalUrl: current };
+      visited.add(current);
       const response = await request(current);
       if (!REDIRECTS.has(response.status))
-        return { hops, finalStatus: response.status, finalUrl: current };
+        return { hops, loop: false, finalStatus: response.status, finalUrl: current };
       const location = response.headers.get("location") ?? "";
       hops.push({ status: response.status, location });
-      if (!location) return { hops, finalStatus: response.status, finalUrl: current };
+      if (!location) return { hops, loop: false, finalStatus: response.status, finalUrl: current };
       current = new URL(location, current).toString();
     }
-    return { hops, finalStatus: null, finalUrl: current };
+    return { hops, loop: false, finalStatus: null, finalUrl: current };
   }
 
   const mismatchSummary = (items) => items.slice(0, 5).join(", ");
@@ -213,6 +221,76 @@ export async function runRedirectChecks({
     badLegacy.length === 0,
     mismatchSummary(badLegacy.map((row) => `${row.source} → ${row.location || "(vide)"}`)),
   );
+
+  // 5 bis. Page d'accueil de l'ancien host (exigence de l'outil Changement d'adresse
+  // Search Console : un 301 direct vers la page d'accueil du nouveau domaine, un seul saut).
+  const homeCases = [
+    { label: "/ (avec slash)", url: `${old}/`, expected: `${newOrigin}/` },
+    { label: "/ (sans slash)", url: old, expected: `${newOrigin}/` },
+    {
+      label: "/?utm_source=change-adresse&utm_medium=check",
+      url: `${old}/?utm_source=change-adresse&utm_medium=check`,
+      expected: `${newOrigin}/?utm_source=change-adresse&utm_medium=check`,
+    },
+  ];
+  for (const row of homeCases) {
+    const response = await request(row.url);
+    const location = response.headers.get("location") ?? "";
+    check(
+      `page d'accueil de l'ancien host : ${row.label} → 301 direct vers ${newOrigin}/`,
+      response.status === 301 && location === row.expected,
+      `${response.status} → ${location || "(vide)"}`,
+    );
+  }
+  const homeChain = await follow(`${old}/`);
+  check(
+    "page d'accueil de l'ancien host : un seul saut 301 puis 200 sur le nouveau domaine, aucune boucle",
+    homeChain.hops.length === 1 &&
+      homeChain.hops[0].status === 301 &&
+      homeChain.hops[0].location === `${newOrigin}/` &&
+      homeChain.loop === false &&
+      homeChain.finalStatus === 200 &&
+      homeChain.finalUrl === `${newOrigin}/`,
+    homeChain.hops.map((hop) => `${hop.status} ${hop.location}`).join(" → ") || "aucun saut",
+  );
+  const homeGooglebot = await request(`${old}/`, { userAgent: GOOGLEBOT_UA });
+  const homeGooglebotLocation = homeGooglebot.headers.get("location") ?? "";
+  check(
+    `page d'accueil, User-Agent Googlebot : même 301 direct vers ${newOrigin}/`,
+    homeGooglebot.status === 301 && homeGooglebotLocation === `${newOrigin}/`,
+    `${homeGooglebot.status} → ${homeGooglebotLocation || "(vide)"}`,
+  );
+  const googlebotFaq = await request(`${old}/faq`, { userAgent: GOOGLEBOT_UA });
+  const googlebotFaqLocation = googlebotFaq.headers.get("location") ?? "";
+  check(
+    `page interne /faq, User-Agent Googlebot : même 301 vers ${newOrigin}/faq`,
+    googlebotFaq.status === 301 && googlebotFaqLocation === `${newOrigin}/faq`,
+    `${googlebotFaq.status} → ${googlebotFaqLocation || "(vide)"}`,
+  );
+
+  // 5 ter. Fichiers techniques de l'ancien host : même chemin sur le nouveau domaine.
+  for (const pathname of ["/robots.txt", "/sitemap.xml"]) {
+    const response = await request(`${old}${pathname}`);
+    const location = response.headers.get("location") ?? "";
+    check(
+      `ancien host ${pathname} : 301 vers ${newOrigin}${pathname}`,
+      response.status === 301 && location === `${newOrigin}${pathname}`,
+      `${response.status} → ${location || "(vide)"}`,
+    );
+  }
+
+  // 5 quater. Variante www de l'ancien host : hors périmètre technique documenté
+  // (sous-domaine à deux niveaux sous *.vercel.app, non couvert par le certificat Vercel).
+  // Contrôle informatif seulement : ne fait pas échouer la batterie.
+  const wwwOld = `https://www.${oldHost}/`;
+  try {
+    const response = await fetch(wwwOld, { redirect: "manual" });
+    log(`INFO www.${oldHost} : réponse HTTP ${response.status} (hors périmètre — certificat *.vercel.app)`);
+  } catch (error) {
+    log(
+      `INFO www.${oldHost} : non joignable (${error.cause?.code ?? error.message}) — hors périmètre, certificat *.vercel.app`,
+    );
+  }
 
   // 6. 404 inchangés : chemin inconnu → même chemin sur le nouveau domaine → 404
   for (const pathname of ["/page-qui-nexiste-pas", "/blog/article-inexistant"]) {
