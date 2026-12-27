@@ -59,10 +59,11 @@ Ce qui ne peut pas être vérifié d'ici : la Preview elle-même (protégée par
 ## 6. Contrôles après promotion
 
 ```bash
-node scripts/check-live.mjs https://ambulancetamuda.vercel.app
+node scripts/check-live.mjs https://tamudainjad.com
+npm run check:redirects
 ```
 
-Le script vérifie statuts, hreflang, canonicals, JSON-LD, sitemap, robots, redirections, 404 et en-têtes ; code retour 1 au premier échec.
+Le premier script vérifie statuts, hreflang, canonicals, JSON-LD, sitemap, robots, redirections, 404 et en-têtes sur le domaine canonique ; code retour 1 au premier échec. Lancé sur `https://ambulancetamuda.vercel.app`, il détecte l'hôte hérité et rejoue la batterie de redirections. Le second contrôle les 301 de l'ancien host vers `https://tamudainjad.com` (62 URL, Location exacte, cible 200, query, URL héritées, www, 404, absence de boucle) — voir `docs/redirection-ancien-domaine.md`.
 
 Puis, à la main :
 1. Search Console : soumettre `sitemap.xml`, suivre « Pages » pendant quelques jours.

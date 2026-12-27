@@ -3,6 +3,204 @@
   "installCommand": "npm install --omit=dev --no-audit --no-fund",
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/",
+      "statusCode": 301
+    },
+    {
+      "source": "/temoignages",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/avis",
+      "statusCode": 301
+    },
+    {
+      "source": "/temoignages/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/avis",
+      "statusCode": 301
+    },
+    {
+      "source": "/Temoignages",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/avis",
+      "statusCode": 301
+    },
+    {
+      "source": "/Temoignages/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/avis",
+      "statusCode": 301
+    },
+    {
+      "source": "/tarifs-devis",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/tarifs-devis/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/Tarifs-Devis",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/Tarifs-Devis/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/AR",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/AR/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/Ar",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/Ar/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/aR",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/aR/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/favicon.ico",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/favicon.svg",
+      "statusCode": 301
+    },
+    {
+      "source": "/(.*)/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/$1",
+      "statusCode": 301
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "ambulancetamuda.vercel.app"
+        }
+      ],
+      "destination": "https://tamudainjad.com/$1",
+      "statusCode": 301
+    },
+    {
       "source": "/services/",
       "destination": "/services",
       "statusCode": 301
